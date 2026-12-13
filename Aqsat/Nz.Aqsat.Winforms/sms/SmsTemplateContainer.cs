@@ -25,13 +25,15 @@ namespace Nz.Aqsat.Winforms.sms
 			NsAqsatMandeTabPage.LoadTemplate += LoadTemplateMande;
 			NsAqsatMandeTabPage.SetTemplateFunction += () => SetTemplateMande;
 			//============================================
+			NsAnnualRememberTabPage.LoadTemplate += LoadTemplateAnnual;
+			NsAnnualRememberTabPage.SetTemplateFunction += () => SetTemplateAnnual;
 		}
 
-		public NsSmsTemplateTabPage[] TemplateTabPage => new[] { NsSarResidTabPage , NsAqsatMandeTabPage };
+		public NsSmsTemplateTabPage[] TemplateTabPage => new[] { NsSarResidTabPage , NsAqsatMandeTabPage ,NsAnnualRememberTabPage};
 
 		#region سر رسید اقساط
 
-		private async Task LoadTemplateSarResid(IEnumerable<SmsTemplate> templates)
+		private async Task			LoadTemplateSarResid(IEnumerable<SmsTemplate> templates)
 		{
 			var template = templates.FirstOrDefault(x => x.Kind == (byte)Enums.NsSmsTemplateKind.AqsatSarresid);
 			if (template == null)
@@ -39,7 +41,7 @@ namespace Nz.Aqsat.Winforms.sms
 
 			NsMessageSarResid.Text = template.Message;
 		}
-		private SmsTemplate SetTemplateSarResid
+		private SmsTemplate			SetTemplateSarResid
 		{
 			get
 			{
@@ -55,7 +57,7 @@ namespace Nz.Aqsat.Winforms.sms
 					};
 			}
 		}
-		private void ButtonVariablesSarResid_Click(object sender, EventArgs e)
+		private void				ButtonVariablesSarResid_Click(object sender, EventArgs e)
 		{
 			var btn = sender as MS_Button_GridX;
 			NsMessageSarResid.SelectedText = "#" + btn.Tag.ToString() + "#";
@@ -94,5 +96,38 @@ namespace Nz.Aqsat.Winforms.sms
 			NsMessageMande.SelectedText = "#" + btn.Tag.ToString() + "#";
 		}
 		#endregion
+
+		#region یادآوری سالیانه
+		private SmsTemplate SetTemplateAnnual
+		{
+			get
+			{
+				if (NsMessageAnnual.TextLength == 0 || string.IsNullOrWhiteSpace(NsMessageAnnual.Text))
+					return null;
+
+				return
+					new SmsTemplate()
+					{
+						Id = 0,
+						Kind = (byte)Enums.NsSmsTemplateKind.AnnualAqsat,
+						Message = string.Join("\n", NsMessageAnnual.Lines),
+					};
+			}
+		}
+		private async Task LoadTemplateAnnual(IEnumerable<SmsTemplate> templates)
+		{
+			var template = templates.FirstOrDefault(x => x.Kind == (byte)Enums.NsSmsTemplateKind.AnnualAqsat);
+			if (template == null)
+				return;
+
+			NsMessageAnnual.Text = template.Message;
+		}
+		private void NsAnnualVariable_Click(object sender, EventArgs e)
+		{
+			var btn = sender as MS_Button_GridX;
+			NsMessageAnnual.SelectedText = "#" + btn.Tag.ToString() + "#";
+		}
+		#endregion
+
 	}
 }

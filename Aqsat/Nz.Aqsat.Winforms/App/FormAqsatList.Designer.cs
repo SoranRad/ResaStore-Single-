@@ -71,6 +71,7 @@
 			this.mS_Panel2 = new MS_Control.Controls.MS_Panel();
 			this.NzGridItems = new MS_Control.Controls.MS_GridX();
 			this.uiTabPage14 = new Janus.Windows.UI.Tab.UITabPage();
+			this.NsAnnualAlarm = new System.Windows.Forms.ToolStripButton();
 			((System.ComponentModel.ISupportInitialize)(this.Tab_Control_Main)).BeginInit();
 			this.Tab_Control_Main.SuspendLayout();
 			this.uiTabPage12.SuspendLayout();
@@ -229,30 +230,30 @@
 			// 
 			// Splitter1
 			// 
-			this.Splitter1.BackColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(101)))), ((int)(((byte)(147)))), ((int)(((byte)(207)))));
+			this.Splitter1.BackColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(70)))), ((int)(((byte)(136)))), ((int)(((byte)(237)))));
 			this.Splitter1.BackColor2SchemePart = DevComponents.DotNetBar.eColorSchemePart.PanelBorder;
 			this.Splitter1.BackColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.PanelBackground;
 			this.Splitter1.Dock = System.Windows.Forms.DockStyle.Bottom;
 			this.Splitter1.ExpandActionClick = false;
-			this.Splitter1.ExpandFillColor = System.Drawing.Color.FromArgb(((int)(((byte)(101)))), ((int)(((byte)(147)))), ((int)(((byte)(207)))));
+			this.Splitter1.ExpandFillColor = System.Drawing.Color.FromArgb(((int)(((byte)(70)))), ((int)(((byte)(136)))), ((int)(((byte)(237)))));
 			this.Splitter1.ExpandFillColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.PanelBorder;
 			this.Splitter1.ExpandLineColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
 			this.Splitter1.ExpandLineColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.ItemText;
 			this.Splitter1.GripDarkColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
 			this.Splitter1.GripDarkColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.ItemText;
-			this.Splitter1.GripLightColor = System.Drawing.Color.FromArgb(((int)(((byte)(227)))), ((int)(((byte)(239)))), ((int)(((byte)(255)))));
+			this.Splitter1.GripLightColor = System.Drawing.Color.FromArgb(((int)(((byte)(215)))), ((int)(((byte)(236)))), ((int)(((byte)(255)))));
 			this.Splitter1.GripLightColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.BarBackground;
-			this.Splitter1.HotBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(252)))), ((int)(((byte)(151)))), ((int)(((byte)(61)))));
-			this.Splitter1.HotBackColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(184)))), ((int)(((byte)(94)))));
+			this.Splitter1.HotBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(140)))), ((int)(((byte)(96)))));
+			this.Splitter1.HotBackColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(175)))), ((int)(((byte)(139)))));
 			this.Splitter1.HotBackColor2SchemePart = DevComponents.DotNetBar.eColorSchemePart.ItemPressedBackground2;
 			this.Splitter1.HotBackColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.ItemPressedBackground;
-			this.Splitter1.HotExpandFillColor = System.Drawing.Color.FromArgb(((int)(((byte)(101)))), ((int)(((byte)(147)))), ((int)(((byte)(207)))));
+			this.Splitter1.HotExpandFillColor = System.Drawing.Color.FromArgb(((int)(((byte)(70)))), ((int)(((byte)(136)))), ((int)(((byte)(237)))));
 			this.Splitter1.HotExpandFillColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.PanelBorder;
 			this.Splitter1.HotExpandLineColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
 			this.Splitter1.HotExpandLineColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.ItemText;
-			this.Splitter1.HotGripDarkColor = System.Drawing.Color.FromArgb(((int)(((byte)(101)))), ((int)(((byte)(147)))), ((int)(((byte)(207)))));
+			this.Splitter1.HotGripDarkColor = System.Drawing.Color.FromArgb(((int)(((byte)(70)))), ((int)(((byte)(136)))), ((int)(((byte)(237)))));
 			this.Splitter1.HotGripDarkColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.PanelBorder;
-			this.Splitter1.HotGripLightColor = System.Drawing.Color.FromArgb(((int)(((byte)(227)))), ((int)(((byte)(239)))), ((int)(((byte)(255)))));
+			this.Splitter1.HotGripLightColor = System.Drawing.Color.FromArgb(((int)(((byte)(215)))), ((int)(((byte)(236)))), ((int)(((byte)(255)))));
 			this.Splitter1.HotGripLightColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.BarBackground;
 			this.Splitter1.Location = new System.Drawing.Point(0, 348);
 			this.Splitter1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
@@ -288,15 +289,16 @@
             this.NzRefreshList,
             this.NsPrint,
             this.toolStripSeparator1,
-            this.NzAddItem});
-			this.mS_Tool_Strip1.Location = new System.Drawing.Point(1190, 0);
+            this.NzAddItem,
+            this.NsAnnualAlarm});
+			this.mS_Tool_Strip1.Location = new System.Drawing.Point(1152, 0);
 			this.mS_Tool_Strip1.MS_BorderColor = System.Drawing.Color.SkyBlue;
 			this.mS_Tool_Strip1.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
 			this.mS_Tool_Strip1.MS_Color_End = System.Drawing.Color.LightBlue;
 			this.mS_Tool_Strip1.MS_Color_Start = System.Drawing.Color.AliceBlue;
 			this.mS_Tool_Strip1.Name = "mS_Tool_Strip1";
 			this.mS_Tool_Strip1.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-			this.mS_Tool_Strip1.Size = new System.Drawing.Size(171, 28);
+			this.mS_Tool_Strip1.Size = new System.Drawing.Size(209, 31);
 			this.mS_Tool_Strip1.TabIndex = 709;
 			this.mS_Tool_Strip1.Text = "mS_Tool_Strip1";
 			// 
@@ -308,7 +310,7 @@
 			this.NzItems.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.NzItems.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
 			this.NzItems.Name = "NzItems";
-			this.NzItems.Size = new System.Drawing.Size(28, 28);
+			this.NzItems.Size = new System.Drawing.Size(28, 31);
 			this.NzItems.Text = "مشاهده ردیف ها";
 			this.NzItems.Click += new System.EventHandler(this.NzItems_Click);
 			// 
@@ -319,7 +321,7 @@
 			this.NzRefreshList.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.NzRefreshList.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
 			this.NzRefreshList.Name = "NzRefreshList";
-			this.NzRefreshList.Size = new System.Drawing.Size(28, 28);
+			this.NzRefreshList.Size = new System.Drawing.Size(28, 31);
 			this.NzRefreshList.Text = "بروز رســانی لیست";
 			this.NzRefreshList.Click += new System.EventHandler(this.NzRefreshList_Click);
 			// 
@@ -330,7 +332,7 @@
 			this.NsPrint.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.NsPrint.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
 			this.NsPrint.Name = "NsPrint";
-			this.NsPrint.Size = new System.Drawing.Size(28, 28);
+			this.NsPrint.Size = new System.Drawing.Size(28, 31);
 			this.NsPrint.Text = "چاپ برگه اقساط";
 			this.NsPrint.ToolTipText = "چاپ برگه اقساط";
 			this.NsPrint.Click += new System.EventHandler(this.NsPrint_Click);
@@ -339,7 +341,7 @@
 			// 
 			this.toolStripSeparator1.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
 			this.toolStripSeparator1.Name = "toolStripSeparator1";
-			this.toolStripSeparator1.Size = new System.Drawing.Size(6, 28);
+			this.toolStripSeparator1.Size = new System.Drawing.Size(6, 31);
 			// 
 			// NzAddItem
 			// 
@@ -348,7 +350,7 @@
 			this.NzAddItem.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.NzAddItem.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
 			this.NzAddItem.Name = "NzAddItem";
-			this.NzAddItem.Size = new System.Drawing.Size(28, 28);
+			this.NzAddItem.Size = new System.Drawing.Size(28, 31);
 			this.NzAddItem.Text = "صدور قسط جدید";
 			this.NzAddItem.Click += new System.EventHandler(this.NzAdd_Click);
 			// 
@@ -385,7 +387,6 @@
 			this.ms_mah.TabsStateStyles.DisabledFormatStyle.BackColorGradient = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.ms_mah.TabsStateStyles.FormatStyle.BackColor = System.Drawing.Color.LightBlue;
 			this.ms_mah.TabsStateStyles.SelectedFormatStyle.BackColor = System.Drawing.Color.Gold;
-			this.ms_mah.TabsStateStyles.SelectedFormatStyle.Font = new System.Drawing.Font("Tahoma", 9.5F, System.Drawing.FontStyle.Bold);
 			this.ms_mah.UseThemes = false;
 			this.ms_mah.VisualStyle = Janus.Windows.UI.Tab.TabVisualStyle.Office2003;
 			// 
@@ -587,6 +588,17 @@
 			this.uiTabPage14.TabStop = true;
 			this.uiTabPage14.Text = "پرسش و پاسخ";
 			// 
+			// NsAnnualAlarm
+			// 
+			this.NsAnnualAlarm.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+			this.NsAnnualAlarm.Image = ((System.Drawing.Image)(resources.GetObject("NsAnnualAlarm.Image")));
+			this.NsAnnualAlarm.ImageTransparentColor = System.Drawing.Color.Magenta;
+			this.NsAnnualAlarm.Margin = new System.Windows.Forms.Padding(5, 1, 5, 2);
+			this.NsAnnualAlarm.Name = "NsAnnualAlarm";
+			this.NsAnnualAlarm.Size = new System.Drawing.Size(28, 28);
+			this.NsAnnualAlarm.Text = "یادآوری سالانه اقساط";
+			this.NsAnnualAlarm.Click += new System.EventHandler(this.NsAnnualAlarm_Click);
+			// 
 			// FormAqsatList
 			// 
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
@@ -648,5 +660,6 @@
         private MS_Control.Controls.MS_Panel mS_Panel2;
         private MS_Control.Controls.MS_GridX NzGridItems;
         private Janus.Windows.UI.Tab.UITabPage uiTabPage14;
-    }
+		private System.Windows.Forms.ToolStripButton NsAnnualAlarm;
+	}
 }

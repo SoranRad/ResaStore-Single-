@@ -30,6 +30,8 @@ LTRIM(RTRIM(ta_zamen.title)) AS ZamenTitle,
 LTRIM(RTRIM(ta_zamen.mobile)) AS ZamenMobile,
 LTRIM(RTRIM(tam.Sharh)) AS Sharh,
 tam.TedadAqsat,
+tam.AnnualRemember,	
+tam.AnnualRememberDay,
 Riz.Pardaxti AS TedadPardaxti,
 Riz.MablaqPardaxti AS MablaqPardaxti
 

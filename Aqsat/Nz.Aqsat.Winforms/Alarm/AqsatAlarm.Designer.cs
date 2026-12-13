@@ -37,6 +37,8 @@
 			Janus.Windows.Common.Layouts.JanusLayoutReference mS_GridX1_Layout_0_Reference_0 = new Janus.Windows.Common.Layouts.JanusLayoutReference("GridEXLayoutData.RootTable.Columns.Column0.ButtonImage");
 			Janus.Windows.Common.Layouts.JanusLayoutReference mS_GridX1_Layout_0_Reference_1 = new Janus.Windows.Common.Layouts.JanusLayoutReference("GridEXLayoutData.RootTable.Columns.Column0.HeaderImage");
 			Janus.Windows.Common.Layouts.JanusLayoutReference mS_GridX1_Layout_0_Reference_2 = new Janus.Windows.Common.Layouts.JanusLayoutReference("GridEXLayoutData.RootTable.Columns.Column12.ButtonImage");
+			Janus.Windows.GridEX.GridEXLayout NsGridAnnual_Layout_0 = new Janus.Windows.GridEX.GridEXLayout();
+			Janus.Windows.Common.Layouts.JanusLayoutReference NsGridAnnual_Layout_0_Reference_0 = new Janus.Windows.Common.Layouts.JanusLayoutReference("GridEXLayoutData.RootTable.Columns.Column0.ButtonImage");
 			this.NzTabs = new Janus.Windows.UI.Tab.UITab();
 			this.NzTabAlarm = new Janus.Windows.UI.Tab.UITabPage();
 			this.NzGridFuture = new MS_Control.Controls.MS_GridX();
@@ -47,6 +49,8 @@
 			this.NzRefresh = new System.Windows.Forms.ToolStripButton();
 			this.NsMoedTab = new Janus.Windows.UI.Tab.UITabPage();
 			this.mS_GridX1 = new MS_Control.Controls.MS_GridX();
+			this.AnnualTabPage = new Janus.Windows.UI.Tab.UITabPage();
+			this.NsGridAnnual = new MS_Control.Controls.MS_GridX();
 			((System.ComponentModel.ISupportInitialize)(this.NzTabs)).BeginInit();
 			this.NzTabs.SuspendLayout();
 			this.NzTabAlarm.SuspendLayout();
@@ -54,6 +58,8 @@
 			this.mS_Tool_Strip2.SuspendLayout();
 			this.NsMoedTab.SuspendLayout();
 			((System.ComponentModel.ISupportInitialize)(this.mS_GridX1)).BeginInit();
+			this.AnnualTabPage.SuspendLayout();
+			((System.ComponentModel.ISupportInitialize)(this.NsGridAnnual)).BeginInit();
 			this.SuspendLayout();
 			// 
 			// NzTabs
@@ -73,12 +79,13 @@
 			this.NzTabs.TabIndex = 712;
 			this.NzTabs.TabPages.AddRange(new Janus.Windows.UI.Tab.UITabPage[] {
             this.NzTabAlarm,
-            this.NsMoedTab});
+            this.NsMoedTab,
+            this.AnnualTabPage});
 			this.NzTabs.TabsStateStyles.DisabledFormatStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.NzTabs.TabsStateStyles.DisabledFormatStyle.BackColorGradient = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.NzTabs.TabsStateStyles.FormatStyle.BackColor = System.Drawing.Color.LightBlue;
 			this.NzTabs.TabsStateStyles.SelectedFormatStyle.BackColor = System.Drawing.Color.Gold;
-			this.NzTabs.TabsStateStyles.SelectedFormatStyle.Font = new System.Drawing.Font("Tahoma", 9.5F, System.Drawing.FontStyle.Bold);
+			this.NzTabs.TabsStateStyles.SelectedFormatStyle.FontBold = Janus.Windows.UI.TriState.True;
 			this.NzTabs.UseThemes = false;
 			this.NzTabs.VisualStyle = Janus.Windows.UI.Tab.TabVisualStyle.Office2003;
 			// 
@@ -281,6 +288,72 @@
 			this.mS_GridX1.VisualStyle = Janus.Windows.GridEX.VisualStyle.Office2007;
 			this.mS_GridX1.ColumnButtonClick += new Janus.Windows.GridEX.ColumnActionEventHandler(this.mS_GridX1_ColumnButtonClick);
 			// 
+			// AnnualTabPage
+			// 
+			this.AnnualTabPage.Controls.Add(this.NsGridAnnual);
+			this.AnnualTabPage.Location = new System.Drawing.Point(0, 27);
+			this.AnnualTabPage.Name = "AnnualTabPage";
+			this.AnnualTabPage.Size = new System.Drawing.Size(889, 377);
+			this.AnnualTabPage.TabStop = true;
+			this.AnnualTabPage.Text = "سررسید سالانه اقساط";
+			// 
+			// NsGridAnnual
+			// 
+			this.NsGridAnnual.AllowEdit = Janus.Windows.GridEX.InheritableBoolean.False;
+			this.NsGridAnnual.AllowRemoveColumns = Janus.Windows.GridEX.InheritableBoolean.True;
+			this.NsGridAnnual.AlternatingColors = true;
+			this.NsGridAnnual.AlternatingRowFormatStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+			this.NsGridAnnual.BackColor = System.Drawing.Color.WhiteSmoke;
+			this.NsGridAnnual.BorderStyle = Janus.Windows.GridEX.BorderStyle.RaisedLight3D;
+			this.NsGridAnnual.ColumnAutoResize = true;
+			this.NsGridAnnual.ColumnSetNavigation = Janus.Windows.GridEX.ColumnSetNavigation.ColumnSet;
+			this.NsGridAnnual.Cursor = System.Windows.Forms.Cursors.Arrow;
+			this.NsGridAnnual.DefaultFilterRowComparison = Janus.Windows.GridEX.FilterConditionOperator.Contains;
+			this.NsGridAnnual.Dock = System.Windows.Forms.DockStyle.Fill;
+			this.NsGridAnnual.DynamicFiltering = true;
+			this.NsGridAnnual.EnterKeyBehavior = Janus.Windows.GridEX.EnterKeyBehavior.None;
+			this.NsGridAnnual.FilterMode = Janus.Windows.GridEX.FilterMode.Automatic;
+			this.NsGridAnnual.FilterRowButtonStyle = Janus.Windows.GridEX.FilterRowButtonStyle.ConditionOperatorDropDown;
+			this.NsGridAnnual.FilterRowFormatStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+			this.NsGridAnnual.FilterRowUpdateMode = Janus.Windows.GridEX.FilterRowUpdateMode.WhenValueChanges;
+			this.NsGridAnnual.FocusCellDisplayMode = Janus.Windows.GridEX.FocusCellDisplayMode.UseSelectedFormatStyle;
+			this.NsGridAnnual.FocusStyle = Janus.Windows.GridEX.FocusStyle.Solid;
+			this.NsGridAnnual.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
+			this.NsGridAnnual.GridLineColor = System.Drawing.Color.Black;
+			this.NsGridAnnual.GridLines = Janus.Windows.GridEX.GridLines.Vertical;
+			this.NsGridAnnual.GridLineStyle = Janus.Windows.GridEX.GridLineStyle.Solid;
+			this.NsGridAnnual.GroupByBoxVisible = false;
+			this.NsGridAnnual.HeaderFormatStyle.BackColorGradient = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(192)))), ((int)(((byte)(255)))));
+			this.NsGridAnnual.HeaderFormatStyle.ForeColor = System.Drawing.Color.Black;
+			this.NsGridAnnual.HideSelection = Janus.Windows.GridEX.HideSelection.HighlightInactive;
+			NsGridAnnual_Layout_0.IsCurrentLayout = true;
+			NsGridAnnual_Layout_0.Key = "Transfer";
+			NsGridAnnual_Layout_0_Reference_0.Instance = ((object)(resources.GetObject("NsGridAnnual_Layout_0_Reference_0.Instance")));
+			NsGridAnnual_Layout_0.LayoutReferences.AddRange(new Janus.Windows.Common.Layouts.JanusLayoutReference[] {
+            NsGridAnnual_Layout_0_Reference_0});
+			NsGridAnnual_Layout_0.LayoutString = resources.GetString("NsGridAnnual_Layout_0.LayoutString");
+			this.NsGridAnnual.Layouts.AddRange(new Janus.Windows.GridEX.GridEXLayout[] {
+            NsGridAnnual_Layout_0});
+			this.NsGridAnnual.Location = new System.Drawing.Point(0, 0);
+			this.NsGridAnnual.Name = "NsGridAnnual";
+			this.NsGridAnnual.Office2007ColorScheme = Janus.Windows.GridEX.Office2007ColorScheme.Custom;
+			this.NsGridAnnual.Office2007CustomColor = System.Drawing.SystemColors.HotTrack;
+			this.NsGridAnnual.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+			this.NsGridAnnual.RowHeaderContent = Janus.Windows.GridEX.RowHeaderContent.RowIndex;
+			this.NsGridAnnual.SelectedFormatStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(224)))), ((int)(((byte)(192)))));
+			this.NsGridAnnual.SelectedFormatStyle.ForeColor = System.Drawing.Color.Black;
+			this.NsGridAnnual.SelectedInactiveFormatStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(224)))), ((int)(((byte)(192)))));
+			this.NsGridAnnual.SelectionMode = Janus.Windows.GridEX.SelectionMode.MultipleSelectionSameTable;
+			this.NsGridAnnual.SelectOnExpand = false;
+			this.NsGridAnnual.Size = new System.Drawing.Size(889, 377);
+			this.NsGridAnnual.TabIndex = 9;
+			this.NsGridAnnual.TotalRow = Janus.Windows.GridEX.InheritableBoolean.True;
+			this.NsGridAnnual.TotalRowFormatStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+			this.NsGridAnnual.TotalRowPosition = Janus.Windows.GridEX.TotalRowPosition.BottomFixed;
+			this.NsGridAnnual.TreeLineColor = System.Drawing.Color.Black;
+			this.NsGridAnnual.VisualStyle = Janus.Windows.GridEX.VisualStyle.Office2007;
+			this.NsGridAnnual.ColumnButtonClick += new Janus.Windows.GridEX.ColumnActionEventHandler(this.NsGridAnnual_ColumnButtonClick);
+			// 
 			// AqsatAlarm
 			// 
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
@@ -297,6 +370,8 @@
 			this.mS_Tool_Strip2.PerformLayout();
 			this.NsMoedTab.ResumeLayout(false);
 			((System.ComponentModel.ISupportInitialize)(this.mS_GridX1)).EndInit();
+			this.AnnualTabPage.ResumeLayout(false);
+			((System.ComponentModel.ISupportInitialize)(this.NsGridAnnual)).EndInit();
 			this.ResumeLayout(false);
 
         }
@@ -313,5 +388,7 @@
         private System.Windows.Forms.ToolStripButton NzRefresh;
         private Janus.Windows.UI.Tab.UITabPage NsMoedTab;
         private MS_Control.Controls.MS_GridX mS_GridX1;
-    }
+		private Janus.Windows.UI.Tab.UITabPage AnnualTabPage;
+		private MS_Control.Controls.MS_GridX NsGridAnnual;
+	}
 }

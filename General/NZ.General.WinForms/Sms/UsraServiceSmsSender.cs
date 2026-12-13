@@ -126,6 +126,12 @@ namespace NZ.General.WinForms.Sms
 				return false;
 			}
 		}
+		public async Task<bool>				SendAqsatAnnual		(long PhoneNumber, string Customer, string AGHSATTITLE, string Date, int DayRemain)
+		{
+
+			return false;
+		}
+
 		public async Task<SmsCustomerInfo>	GetAccountInfo		(string username)
 		{
 			var SmsApi = new FastSmsApi(HttpClientFactory.Generate());

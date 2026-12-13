@@ -20,6 +20,9 @@ namespace Nz.Aqsat.Model.Report
 		public string		ZamenTitle				{ get; set; }
 		public string		ZamenMobile				{ get; set; }
 		public string		Sharh					{ get; set; }
+		public bool			AnnualRemember			{ get; set; }
+		public byte			AnnualRememberDay		{ get; set; }
+
 
 		public byte			TedadAqsat				{ get; set; }
 		public byte			TedadPardaxti			{ get; set; }
