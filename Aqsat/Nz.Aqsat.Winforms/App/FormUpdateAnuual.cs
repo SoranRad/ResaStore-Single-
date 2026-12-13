@@ -43,7 +43,7 @@ namespace Nz.Aqsat.Winforms.App
 			{
 				var mgr = new ReportManager();
 				var whereClause = string.Join(" , ", _ids);
-				mgr.GetItem<AnnualReportUpdate>(null, " ( " +whereClause+ ")");
+				mgr.GetItem<AnnualReportUpdate>(new { AnnualRemember = NzAnnualAlarm.Checked , AnnualRememberDay = (byte)NsAnnualDayAlarm.MS_Decimal}, " ( " +whereClause+ ")");
 				new Form_Notify("ذخـیـره سـازی", "اطـلاعـات بـا مـوفـقـیـت ثـبـت شـــد.",
 						Form_Notify.FarsiMessageBoxIcon.اضافه)
 					.Popup(Form_Notify.Direction_Show.Right_To_Left, 1000);

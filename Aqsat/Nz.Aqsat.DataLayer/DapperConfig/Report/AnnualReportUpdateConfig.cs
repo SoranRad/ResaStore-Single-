@@ -17,9 +17,7 @@ UPDATE Aqsat.tbl_Aqsat_Main
 SET
     AnnualRemember		= @AnnualRemember,
     AnnualRememberDay	= @AnnualRememberDay
-WHERE ID --IN()
-
-");
+WHERE ID IN ");
 		}
 	}
 }
