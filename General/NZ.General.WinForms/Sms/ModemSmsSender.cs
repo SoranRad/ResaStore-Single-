@@ -153,6 +153,24 @@ namespace NZ.General.WinForms.Sms
 			return i > 0;
 		}
 
+		public async Task<bool> SendAqsatAnnual(long PhoneNumber, string Customer, string AGHSATTITLE, string Date, int DayRemain)
+		{
+			var template = _templates.FirstOrDefault(x => x.Kind == (byte)Enums.NsSmsTemplateKind.AnnualAqsat);
+			if (template == null)
+				return false;
+
+			var message = template.Message.Replace("#" + nameof(PhoneNumber) + "#", PhoneNumber.ToString());
+			message = message.Replace("#" + nameof(Customer) + "#", Customer);
+			message = message.Replace("#" + nameof(DayRemain) + "#", DayRemain.ToString());
+			message = message.Replace("#" + nameof(AGHSATTITLE) + "#", AGHSATTITLE);
+			message = message.Replace("#" + nameof(Date) + "#", Date);
+
+			message = message.Replace("\n", "\r");
+
+			var i = _service.Enqueue(PhoneNumber.ToString(), message, SmsPriority.Normal);
+			return i > 0;
+		}
+
 		public async Task<bool> SendFactorAlarm
 		(
 			long PhoneNumber, string NAME, string SERIAL,

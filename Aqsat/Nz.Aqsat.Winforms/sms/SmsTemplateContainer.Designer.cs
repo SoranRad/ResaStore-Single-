@@ -51,12 +51,24 @@
 			this.mS_Lable_Ex3 = new MS_Control.Controls.MS_Lable_Ex();
 			this.mS_Lable_Ex4 = new MS_Control.Controls.MS_Lable_Ex();
 			this.NsMessageMande = new System.Windows.Forms.RichTextBox();
+			this.NsAnnualRememberTabPage = new ShareLib.Component.NsSmsTemplateTabPage();
+			this.flowLayoutPanel3 = new System.Windows.Forms.FlowLayoutPanel();
+			this.NsAnnualNumber = new MS_Control.Controls.MS_Button_GridX();
+			this.NsCustomerAnnual = new MS_Control.Controls.MS_Button_GridX();
+			this.NsTitleAqsatAnnual = new MS_Control.Controls.MS_Button_GridX();
+			this.NsAnuualSarresid = new MS_Control.Controls.MS_Button_GridX();
+			this.mS_Lable_Ex5 = new MS_Control.Controls.MS_Lable_Ex();
+			this.mS_Lable_Ex6 = new MS_Control.Controls.MS_Lable_Ex();
+			this.NsMessageAnnual = new System.Windows.Forms.RichTextBox();
+			this.NsRemainDay = new MS_Control.Controls.MS_Button_GridX();
 			((System.ComponentModel.ISupportInitialize)(this.NzTabs)).BeginInit();
 			this.NzTabs.SuspendLayout();
 			this.NsSarResidTabPage.SuspendLayout();
 			this.flowLayoutPanel1.SuspendLayout();
 			this.NsAqsatMandeTabPage.SuspendLayout();
 			this.flowLayoutPanel2.SuspendLayout();
+			this.NsAnnualRememberTabPage.SuspendLayout();
+			this.flowLayoutPanel3.SuspendLayout();
 			this.SuspendLayout();
 			// 
 			// NzTabs
@@ -76,7 +88,8 @@
 			this.NzTabs.TabIndex = 712;
 			this.NzTabs.TabPages.AddRange(new Janus.Windows.UI.Tab.UITabPage[] {
             this.NsSarResidTabPage,
-            this.NsAqsatMandeTabPage});
+            this.NsAqsatMandeTabPage,
+            this.NsAnnualRememberTabPage});
 			this.NzTabs.TabsStateStyles.DisabledFormatStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.NzTabs.TabsStateStyles.DisabledFormatStyle.BackColorGradient = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.NzTabs.TabsStateStyles.FormatStyle.BackColor = System.Drawing.Color.LightBlue;
@@ -572,6 +585,220 @@
 			this.NsMessageMande.TabIndex = 826;
 			this.NsMessageMande.Text = "";
 			// 
+			// NsAnnualRememberTabPage
+			// 
+			this.NsAnnualRememberTabPage.Controls.Add(this.flowLayoutPanel3);
+			this.NsAnnualRememberTabPage.Controls.Add(this.mS_Lable_Ex5);
+			this.NsAnnualRememberTabPage.Controls.Add(this.mS_Lable_Ex6);
+			this.NsAnnualRememberTabPage.Controls.Add(this.NsMessageAnnual);
+			this.NsAnnualRememberTabPage.Location = new System.Drawing.Point(0, 27);
+			this.NsAnnualRememberTabPage.Name = "NsAnnualRememberTabPage";
+			this.NsAnnualRememberTabPage.PanelFormatStyle.Alpha = 70;
+			this.NsAnnualRememberTabPage.PanelFormatStyle.BackColor = System.Drawing.Color.SkyBlue;
+			this.NsAnnualRememberTabPage.PanelFormatStyle.BackColorAlphaMode = Janus.Windows.UI.AlphaMode.UseAlpha;
+			this.NsAnnualRememberTabPage.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+			this.NsAnnualRememberTabPage.Size = new System.Drawing.Size(542, 465);
+			this.NsAnnualRememberTabPage.TabStop = true;
+			this.NsAnnualRememberTabPage.Text = "  یادآوری سالانه اقساط   ";
+			// 
+			// flowLayoutPanel3
+			// 
+			this.flowLayoutPanel3.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+			this.flowLayoutPanel3.AutoScroll = true;
+			this.flowLayoutPanel3.BackColor = System.Drawing.Color.Transparent;
+			this.flowLayoutPanel3.Controls.Add(this.NsAnnualNumber);
+			this.flowLayoutPanel3.Controls.Add(this.NsCustomerAnnual);
+			this.flowLayoutPanel3.Controls.Add(this.NsTitleAqsatAnnual);
+			this.flowLayoutPanel3.Controls.Add(this.NsAnuualSarresid);
+			this.flowLayoutPanel3.Controls.Add(this.NsRemainDay);
+			this.flowLayoutPanel3.Location = new System.Drawing.Point(3, 255);
+			this.flowLayoutPanel3.Margin = new System.Windows.Forms.Padding(10);
+			this.flowLayoutPanel3.Name = "flowLayoutPanel3";
+			this.flowLayoutPanel3.Padding = new System.Windows.Forms.Padding(5);
+			this.flowLayoutPanel3.Size = new System.Drawing.Size(537, 208);
+			this.flowLayoutPanel3.TabIndex = 833;
+			// 
+			// NsAnnualNumber
+			// 
+			this.NsAnnualNumber.Cursor = System.Windows.Forms.Cursors.Hand;
+			this.NsAnnualNumber.FlatBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
+			this.NsAnnualNumber.Font = new System.Drawing.Font("IRANSans(Small)", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(178)));
+			this.NsAnnualNumber.ImageHorizontalAlignment = Janus.Windows.EditControls.ImageHorizontalAlignment.Far;
+			this.NsAnnualNumber.Location = new System.Drawing.Point(431, 8);
+			this.NsAnnualNumber.MS_BorderColor = System.Drawing.Color.SteelBlue;
+			this.NsAnnualNumber.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
+			this.NsAnnualNumber.MS_Change_Border_Color_On_Enter = false;
+			this.NsAnnualNumber.MS_Change_Color_On_Enter = false;
+			this.NsAnnualNumber.MS_Enter_Border_Color = System.Drawing.Color.Empty;
+			this.NsAnnualNumber.MS_Enter_Color = System.Drawing.Color.Empty;
+			this.NsAnnualNumber.Name = "NsAnnualNumber";
+			this.NsAnnualNumber.Office2007ColorScheme = Janus.Windows.UI.Office2007ColorScheme.Silver;
+			this.NsAnnualNumber.Office2007CustomColor = System.Drawing.Color.DodgerBlue;
+			this.NsAnnualNumber.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+			this.NsAnnualNumber.ShowFocusRectangle = false;
+			this.NsAnnualNumber.Size = new System.Drawing.Size(93, 30);
+			this.NsAnnualNumber.TabIndex = 826;
+			this.NsAnnualNumber.Tag = "PhoneNumber";
+			this.NsAnnualNumber.Text = "شماره مشتری";
+			this.NsAnnualNumber.UseThemes = false;
+			this.NsAnnualNumber.VisualStyle = Janus.Windows.UI.VisualStyle.Office2007;
+			this.NsAnnualNumber.WordWrap = false;
+			this.NsAnnualNumber.Click += new System.EventHandler(this.NsAnnualVariable_Click);
+			// 
+			// NsCustomerAnnual
+			// 
+			this.NsCustomerAnnual.Cursor = System.Windows.Forms.Cursors.Hand;
+			this.NsCustomerAnnual.FlatBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
+			this.NsCustomerAnnual.Font = new System.Drawing.Font("IRANSans(Small)", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(178)));
+			this.NsCustomerAnnual.ImageHorizontalAlignment = Janus.Windows.EditControls.ImageHorizontalAlignment.Far;
+			this.NsCustomerAnnual.Location = new System.Drawing.Point(304, 8);
+			this.NsCustomerAnnual.MS_BorderColor = System.Drawing.Color.SteelBlue;
+			this.NsCustomerAnnual.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
+			this.NsCustomerAnnual.MS_Change_Border_Color_On_Enter = false;
+			this.NsCustomerAnnual.MS_Change_Color_On_Enter = false;
+			this.NsCustomerAnnual.MS_Enter_Border_Color = System.Drawing.Color.Empty;
+			this.NsCustomerAnnual.MS_Enter_Color = System.Drawing.Color.Empty;
+			this.NsCustomerAnnual.Name = "NsCustomerAnnual";
+			this.NsCustomerAnnual.Office2007ColorScheme = Janus.Windows.UI.Office2007ColorScheme.Silver;
+			this.NsCustomerAnnual.Office2007CustomColor = System.Drawing.Color.DodgerBlue;
+			this.NsCustomerAnnual.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+			this.NsCustomerAnnual.ShowFocusRectangle = false;
+			this.NsCustomerAnnual.Size = new System.Drawing.Size(121, 30);
+			this.NsCustomerAnnual.TabIndex = 827;
+			this.NsCustomerAnnual.Tag = "Customer";
+			this.NsCustomerAnnual.Text = "نام و نام خانوادگی";
+			this.NsCustomerAnnual.UseThemes = false;
+			this.NsCustomerAnnual.VisualStyle = Janus.Windows.UI.VisualStyle.Office2007;
+			this.NsCustomerAnnual.WordWrap = false;
+			this.NsCustomerAnnual.Click += new System.EventHandler(this.NsAnnualVariable_Click);
+			// 
+			// NsTitleAqsatAnnual
+			// 
+			this.NsTitleAqsatAnnual.Cursor = System.Windows.Forms.Cursors.Hand;
+			this.NsTitleAqsatAnnual.FlatBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
+			this.NsTitleAqsatAnnual.Font = new System.Drawing.Font("IRANSans(Small)", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(178)));
+			this.NsTitleAqsatAnnual.ImageHorizontalAlignment = Janus.Windows.EditControls.ImageHorizontalAlignment.Far;
+			this.NsTitleAqsatAnnual.Location = new System.Drawing.Point(220, 8);
+			this.NsTitleAqsatAnnual.MS_BorderColor = System.Drawing.Color.SteelBlue;
+			this.NsTitleAqsatAnnual.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
+			this.NsTitleAqsatAnnual.MS_Change_Border_Color_On_Enter = false;
+			this.NsTitleAqsatAnnual.MS_Change_Color_On_Enter = false;
+			this.NsTitleAqsatAnnual.MS_Enter_Border_Color = System.Drawing.Color.Empty;
+			this.NsTitleAqsatAnnual.MS_Enter_Color = System.Drawing.Color.Empty;
+			this.NsTitleAqsatAnnual.Name = "NsTitleAqsatAnnual";
+			this.NsTitleAqsatAnnual.Office2007ColorScheme = Janus.Windows.UI.Office2007ColorScheme.Silver;
+			this.NsTitleAqsatAnnual.Office2007CustomColor = System.Drawing.Color.DodgerBlue;
+			this.NsTitleAqsatAnnual.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+			this.NsTitleAqsatAnnual.ShowFocusRectangle = false;
+			this.NsTitleAqsatAnnual.Size = new System.Drawing.Size(78, 30);
+			this.NsTitleAqsatAnnual.TabIndex = 829;
+			this.NsTitleAqsatAnnual.Tag = "AGHSATTITLE";
+			this.NsTitleAqsatAnnual.Text = "عنوان قسط";
+			this.NsTitleAqsatAnnual.UseThemes = false;
+			this.NsTitleAqsatAnnual.VisualStyle = Janus.Windows.UI.VisualStyle.Office2007;
+			this.NsTitleAqsatAnnual.WordWrap = false;
+			this.NsTitleAqsatAnnual.Click += new System.EventHandler(this.NsAnnualVariable_Click);
+			// 
+			// NsAnuualSarresid
+			// 
+			this.NsAnuualSarresid.Cursor = System.Windows.Forms.Cursors.Hand;
+			this.NsAnuualSarresid.FlatBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
+			this.NsAnuualSarresid.Font = new System.Drawing.Font("IRANSans(Small)", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(178)));
+			this.NsAnuualSarresid.ImageHorizontalAlignment = Janus.Windows.EditControls.ImageHorizontalAlignment.Far;
+			this.NsAnuualSarresid.Location = new System.Drawing.Point(95, 8);
+			this.NsAnuualSarresid.MS_BorderColor = System.Drawing.Color.SteelBlue;
+			this.NsAnuualSarresid.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
+			this.NsAnuualSarresid.MS_Change_Border_Color_On_Enter = false;
+			this.NsAnuualSarresid.MS_Change_Color_On_Enter = false;
+			this.NsAnuualSarresid.MS_Enter_Border_Color = System.Drawing.Color.Empty;
+			this.NsAnuualSarresid.MS_Enter_Color = System.Drawing.Color.Empty;
+			this.NsAnuualSarresid.Name = "NsAnuualSarresid";
+			this.NsAnuualSarresid.Office2007ColorScheme = Janus.Windows.UI.Office2007ColorScheme.Silver;
+			this.NsAnuualSarresid.Office2007CustomColor = System.Drawing.Color.DodgerBlue;
+			this.NsAnuualSarresid.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+			this.NsAnuualSarresid.ShowFocusRectangle = false;
+			this.NsAnuualSarresid.Size = new System.Drawing.Size(119, 30);
+			this.NsAnuualSarresid.TabIndex = 830;
+			this.NsAnuualSarresid.Tag = "Date";
+			this.NsAnuualSarresid.Text = "تاریخ رسید سالانه";
+			this.NsAnuualSarresid.UseThemes = false;
+			this.NsAnuualSarresid.VisualStyle = Janus.Windows.UI.VisualStyle.Office2007;
+			this.NsAnuualSarresid.WordWrap = false;
+			this.NsAnuualSarresid.Click += new System.EventHandler(this.NsAnnualVariable_Click);
+			// 
+			// mS_Lable_Ex5
+			// 
+			this.mS_Lable_Ex5.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+			this.mS_Lable_Ex5.AutoSize = true;
+			this.mS_Lable_Ex5.BackColor = System.Drawing.Color.Transparent;
+			this.mS_Lable_Ex5.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
+			this.mS_Lable_Ex5.Location = new System.Drawing.Point(239, 226);
+			this.mS_Lable_Ex5.MS_BorderColor = System.Drawing.Color.Tan;
+			this.mS_Lable_Ex5.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.None;
+			this.mS_Lable_Ex5.MS_Color_End = System.Drawing.Color.Empty;
+			this.mS_Lable_Ex5.MS_Color_Start = System.Drawing.Color.Empty;
+			this.mS_Lable_Ex5.Name = "mS_Lable_Ex5";
+			this.mS_Lable_Ex5.Size = new System.Drawing.Size(293, 23);
+			this.mS_Lable_Ex5.TabIndex = 832;
+			this.mS_Lable_Ex5.Text = "متغیرهایی که در  متن پیامک می توانید استفاده کنید :";
+			this.mS_Lable_Ex5.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+			// 
+			// mS_Lable_Ex6
+			// 
+			this.mS_Lable_Ex6.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+			this.mS_Lable_Ex6.AutoSize = true;
+			this.mS_Lable_Ex6.BackColor = System.Drawing.Color.Transparent;
+			this.mS_Lable_Ex6.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
+			this.mS_Lable_Ex6.Location = new System.Drawing.Point(347, 24);
+			this.mS_Lable_Ex6.MS_BorderColor = System.Drawing.Color.Tan;
+			this.mS_Lable_Ex6.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.None;
+			this.mS_Lable_Ex6.MS_Color_End = System.Drawing.Color.Empty;
+			this.mS_Lable_Ex6.MS_Color_Start = System.Drawing.Color.Empty;
+			this.mS_Lable_Ex6.Name = "mS_Lable_Ex6";
+			this.mS_Lable_Ex6.Size = new System.Drawing.Size(184, 23);
+			this.mS_Lable_Ex6.TabIndex = 831;
+			this.mS_Lable_Ex6.Text = "قالب پیامک برای یادآوری سالانه :";
+			this.mS_Lable_Ex6.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+			// 
+			// NsMessageAnnual
+			// 
+			this.NsMessageAnnual.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+			this.NsMessageAnnual.Location = new System.Drawing.Point(7, 50);
+			this.NsMessageAnnual.Name = "NsMessageAnnual";
+			this.NsMessageAnnual.Size = new System.Drawing.Size(521, 169);
+			this.NsMessageAnnual.TabIndex = 830;
+			this.NsMessageAnnual.Text = "";
+			// 
+			// NsRemainDay
+			// 
+			this.NsRemainDay.Cursor = System.Windows.Forms.Cursors.Hand;
+			this.NsRemainDay.FlatBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
+			this.NsRemainDay.Font = new System.Drawing.Font("IRANSans(Small)", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(178)));
+			this.NsRemainDay.ImageHorizontalAlignment = Janus.Windows.EditControls.ImageHorizontalAlignment.Far;
+			this.NsRemainDay.Location = new System.Drawing.Point(405, 44);
+			this.NsRemainDay.MS_BorderColor = System.Drawing.Color.SteelBlue;
+			this.NsRemainDay.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
+			this.NsRemainDay.MS_Change_Border_Color_On_Enter = false;
+			this.NsRemainDay.MS_Change_Color_On_Enter = false;
+			this.NsRemainDay.MS_Enter_Border_Color = System.Drawing.Color.Empty;
+			this.NsRemainDay.MS_Enter_Color = System.Drawing.Color.Empty;
+			this.NsRemainDay.Name = "NsRemainDay";
+			this.NsRemainDay.Office2007ColorScheme = Janus.Windows.UI.Office2007ColorScheme.Silver;
+			this.NsRemainDay.Office2007CustomColor = System.Drawing.Color.DodgerBlue;
+			this.NsRemainDay.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+			this.NsRemainDay.ShowFocusRectangle = false;
+			this.NsRemainDay.Size = new System.Drawing.Size(119, 30);
+			this.NsRemainDay.TabIndex = 831;
+			this.NsRemainDay.Tag = "DayRemain";
+			this.NsRemainDay.Text = "تعداد روز مانده";
+			this.NsRemainDay.UseThemes = false;
+			this.NsRemainDay.VisualStyle = Janus.Windows.UI.VisualStyle.Office2007;
+			this.NsRemainDay.WordWrap = false;
+			this.NsRemainDay.Click += new System.EventHandler(this.NsAnnualVariable_Click);
+			// 
 			// SmsTemplateContainer
 			// 
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
@@ -586,6 +813,9 @@
 			this.NsAqsatMandeTabPage.ResumeLayout(false);
 			this.NsAqsatMandeTabPage.PerformLayout();
 			this.flowLayoutPanel2.ResumeLayout(false);
+			this.NsAnnualRememberTabPage.ResumeLayout(false);
+			this.NsAnnualRememberTabPage.PerformLayout();
+			this.flowLayoutPanel3.ResumeLayout(false);
 			this.ResumeLayout(false);
 
 		}
@@ -615,5 +845,15 @@
 		private MS_Control.Controls.MS_Button_GridX NsTitleMande;
 		private MS_Control.Controls.MS_Button_GridX NsTarikhMande;
 		private MS_Control.Controls.MS_Button_GridX NsMablaqMande;
+		private ShareLib.Component.NsSmsTemplateTabPage NsAnnualRememberTabPage;
+		private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel3;
+		private MS_Control.Controls.MS_Button_GridX NsAnnualNumber;
+		private MS_Control.Controls.MS_Button_GridX NsCustomerAnnual;
+		private MS_Control.Controls.MS_Button_GridX NsTitleAqsatAnnual;
+		private MS_Control.Controls.MS_Button_GridX NsAnuualSarresid;
+		private MS_Control.Controls.MS_Lable_Ex mS_Lable_Ex5;
+		private MS_Control.Controls.MS_Lable_Ex mS_Lable_Ex6;
+		private System.Windows.Forms.RichTextBox NsMessageAnnual;
+		private MS_Control.Controls.MS_Button_GridX NsRemainDay;
 	}
 }

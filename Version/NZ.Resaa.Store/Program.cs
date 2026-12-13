@@ -80,8 +80,8 @@ namespace NZ.Resaa.Store
         }
         private static void     LoadGeneral                 ()
         {
-            SystemConstant.IsDemo = true;
-            SystemConstant.DemoCount = 20;
+            //SystemConstant.IsDemo = true;
+            //SystemConstant.DemoCount = 20;
             // امکان تصب برنامه برای کلاینت ها بدون نصب
             SystemConstant.OurAccount = true;
             // نمایش زیر منوهای گزارشات عمومی

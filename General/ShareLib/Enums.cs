@@ -247,6 +247,7 @@ namespace ShareLib
             AqsatMande,
             ErsalSefaresh,
             KharidMahsoul,
+            AnnualAqsat,
         }
     }
 }

@@ -21,12 +21,18 @@ namespace ShareLib.Interfaces
 			string AGHSATTITLE, string Date, string Amount,
 			string CardNumber, string phoneBill
 		);
+		Task<bool> SendAqsatAnnual
+		(
+			long PhoneNumber, string Customer,  
+			string AGHSATTITLE, string Date, int DayRemain
+		);
 		Task<bool> SendFactorAlarm
 		(
 			long PhoneNumber, string NAME, string SERIAL,
 			decimal PRICE, string DATE, string MANDE_HESAB = null,
 			string TARIKH_TASVIEH = null
 		);
+
 
 		Task<SmsCustomerInfo>	GetAccountInfo			(string username);
 		Task<bool>				SendRemainAlarm			(long PhoneNumber, string NAME, decimal MONY);

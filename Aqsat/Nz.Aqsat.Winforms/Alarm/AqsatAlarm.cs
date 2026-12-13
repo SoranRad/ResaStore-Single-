@@ -26,8 +26,9 @@ namespace Nz.Aqsat.Winforms.Alarm
 				    (System.Reflection.MethodBase.GetCurrentMethod().DeclaringType);
 
 	    #endregion
-		private IEnumerable<SarResidAqsat> _List =new List<SarResidAqsat>();
-	    private IEnumerable<AqsatMoedGozashte> _List2 =new List<AqsatMoedGozashte>();
+		private IEnumerable<SarResidAqsat>			_List  = new List<SarResidAqsat>();
+	    private IEnumerable<AqsatMoedGozashte>		_List2 = new List<AqsatMoedGozashte>();
+	    private IEnumerable<AnnualAqsatSarResid>	_List3 = new List<AnnualAqsatSarResid>();
 
 	    public AqsatAlarm()
         {
@@ -39,14 +40,19 @@ namespace Nz.Aqsat.Winforms.Alarm
 			{
 
 				var mgr = new ReportManager();
-				_List = mgr.GetReport<SarResidAqsat>(new { ruz = Convert.ToInt16(NzFutureDays.TextBox.Text ?? "0") }, null);
+
+				_List  = mgr.GetReport<SarResidAqsat>(new { ruz = Convert.ToInt16(NzFutureDays.TextBox.Text ?? "0") }, null);
 				_List2 = mgr.GetReport<AqsatMoedGozashte>(null, null);
+				_List3 = mgr.GetReport<AnnualAqsatSarResid>(null, null);
 
 				if (_List != null && _List.Any())
 					NzTabAlarm.Text += @" [ " + _List.Count() + @" ]";
 
 				if (_List2 != null && _List2.Any())
 					NsMoedTab.Text += @" [ " + _List2.Count() + @" ]";
+
+				if(_List3 != null && _List3.Any())
+					AnnualTabPage.Text += @" [ " + _List3.Count() + @" ]";
 			}
 			catch (Exception ex)
 			{
@@ -70,6 +76,11 @@ namespace Nz.Aqsat.Winforms.Alarm
 		        yield return NsMoedTab;
 	        }
 
+	        if (_List3 != null && _List3.Any())
+	        {
+		        NsGridAnnual.DataSource = _List3?.ToList();
+		        yield return AnnualTabPage;
+	        }
 		}
 
 		private void NzRefresh_Click(object sender, EventArgs e)
@@ -133,5 +144,22 @@ namespace Nz.Aqsat.Winforms.Alarm
 		        );
 			}
         }
-    }
+
+		private async void NsGridAnnual_ColumnButtonClick(object sender, Janus.Windows.GridEX.ColumnActionEventArgs e)
+		{
+			var dataRow = NsGridAnnual.CurrentRow.DataRow as AnnualAqsatSarResid;
+			var cell = mS_GridX1.CurrentRow.Cells["S"];
+
+			var msg = new Messaging();
+
+			await msg.SendAqsatAnnual(
+				cell,
+				Convert.ToInt64(dataRow.Mobile),
+				dataRow.Shaxs,
+				dataRow.KindTitle,
+				dataRow.TarixEnd,
+				dataRow.DaysRemaining
+			);
+		}
+	}
 }
