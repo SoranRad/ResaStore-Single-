@@ -111,18 +111,6 @@ GO
 /****** Object:  Schema [General]    Script Date: 23/11/2025 6:47:28 PM ******/
 CREATE SCHEMA [General]
 GO
-/****** Object:  Schema [Machine]    Script Date: 23/11/2025 6:47:28 PM ******/
-CREATE SCHEMA [Machine]
-GO
-/****** Object:  Schema [Shoraka]    Script Date: 23/11/2025 6:47:28 PM ******/
-CREATE SCHEMA [Shoraka]
-GO
-/****** Object:  Schema [SMS]    Script Date: 23/11/2025 6:47:28 PM ******/
-CREATE SCHEMA [SMS]
-GO
-/****** Object:  Schema [Tajmihi]    Script Date: 23/11/2025 6:47:28 PM ******/
-CREATE SCHEMA [Tajmihi]
-GO
 /****** Object:  Schema [Xazane]    Script Date: 23/11/2025 6:47:28 PM ******/
 CREATE SCHEMA [Xazane]
 GO
@@ -1155,38 +1143,6 @@ CREATE TABLE [General].[tbl_User](
 	[user_name] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [FG_General] TEXTIMAGE_ON [FG_ImageData]
-GO
-/****** Object:  Table [SMS].[SmsPanel]    Script Date: 23/11/2025 6:47:28 PM ******/
-SET ANSI_NULLS ON
-GO
-SET QUOTED_IDENTIFIER ON
-GO
-CREATE TABLE [SMS].[SmsPanel](
-	[ID] [tinyint] NOT NULL,
-	[Number] [nchar](50) NULL,
-	[userName] [nchar](150) NULL,
-	[userPass] [nchar](150) NULL,
-	[Title] [nchar](400) NULL,
- CONSTRAINT [PK_SmsPanel_1] PRIMARY KEY CLUSTERED 
-(
-	[ID] ASC
-)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
-) ON [PRIMARY]
-GO
-/****** Object:  Table [SMS].[SmsReady]    Script Date: 23/11/2025 6:47:28 PM ******/
-SET ANSI_NULLS ON
-GO
-SET QUOTED_IDENTIFIER ON
-GO
-CREATE TABLE [SMS].[SmsReady](
-	[ID] [int] IDENTITY(1,1) NOT NULL,
-	[Title] [nchar](150) NULL,
-	[Detiles] [nchar](500) NULL,
- CONSTRAINT [PK_SmsReady] PRIMARY KEY CLUSTERED 
-(
-	[ID] ASC
-)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
-) ON [PRIMARY]
 GO
 /****** Object:  Table [Xazane].[tbl_Amaliat_Check]    Script Date: 23/11/2025 6:47:28 PM ******/
 SET ANSI_NULLS ON

@@ -70,12 +70,12 @@ namespace NZ.Resaa.Store
 	        ConnectionManager.ConStr = _config.ConStr;
 
             var loadingMadul = LoadGeneral  (_config);
-            loadingMadul = LoadStorage      (_config);
-            loadingMadul = LoadBar          (_config); 
-            loadingMadul = LoadXazane       (_config); 
-            loadingMadul = LoadAqsat        (_config); 
-            loadingMadul = LoadWebSite      (_config);
-            loadingMadul = LoadOrder        (_config);
+            loadingMadul = LoadStorage(_config);
+            loadingMadul = LoadBar(_config);
+            loadingMadul = LoadXazane(_config);
+            loadingMadul = LoadAqsat        (_config);
+            loadingMadul = LoadWebSite(_config);
+            loadingMadul = LoadOrder(_config);
             return true;
         }
         private bool    LoadGeneral                 (Config config)
@@ -100,14 +100,16 @@ namespace NZ.Resaa.Store
                 .AddRange(tmp.GetMenu(Enums.MenuKind.Settings)
                     .OfType<ToolStripItem>()
                     .ToArray());
+            if (SystemConstant.LoadGeneralReport)
+            {
+	            NzReports
+		            .DropDownItems
+		            .AddRange(tmp.GetMenu(Enums.MenuKind.Reports)
+			        .OfType<ToolStripItem>()
+			        .ToArray());
+			}
 
-            NzReports
-                .DropDownItems
-                .AddRange(tmp.GetMenu(Enums.MenuKind.Reports)
-                    .OfType<ToolStripItem>()
-                    .ToArray());
-
-            NzSidebar
+			NzSidebar
                 .Items
                 .AddRange(
                             tmp

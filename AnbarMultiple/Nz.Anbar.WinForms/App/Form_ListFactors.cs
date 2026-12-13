@@ -132,9 +132,10 @@ namespace Nz.Anbar.WinForms.App
                         Year = SystemConstant.ActiveYear.Salmali,
                         Kind = (byte) _Kind,
                         Anbar ,
-                        Month
+                        Month,
+                        KindAssign = (byte)Enums.NzChequeStateFlag.Vagozari
 
-                    }, null);
+					}, null);
 
                 NzGridHeads.DataSource = list?.ToList();
             }

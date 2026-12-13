@@ -93,7 +93,8 @@ namespace NZ.General.WinForms.Misc
 
             SystemConstant.ActiveUser       = User;
             SystemConstant.ActiveYear       = NzSalmali.SelectedItem.DataRow as Year;
-            CurrectErrors();
+            if(SystemConstant.LoadGeneralReport)
+                CurrectErrors();
         }
         private Company GetCompany             ()
         {

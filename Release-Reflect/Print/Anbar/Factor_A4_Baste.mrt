@@ -30,7 +30,7 @@
     <DataSources isList="true" count="0" />
     <Relations isList="true" count="0" />
     <Report isRef="0" />
-    <Variables isList="true" count="35">
+    <Variables isList="true" count="36">
       <value>,company,company,System.String,,False,False</value>
       <value>,serial,serial,System.String,,False,False</value>
       <value>,tarikh,tarikh,System.String,,False,False</value>
@@ -66,6 +66,7 @@
       <value>,RemaindShaxs,RemaindShaxs,System.String,,False,False</value>
       <value>,VisitorMobile,VisitorMobile,System.String,,False,False</value>
       <value>,VisitorTitle,VisitorTitle,System.String,,False,False</value>
+      <value>,user,user,System.String,,False,False</value>
     </Variables>
   </Dictionary>
   <EngineVersion>EngineV2</EngineVersion>
@@ -1962,10 +1963,10 @@
     <value>Stimulsoft.Report.Dll</value>
   </ReferencedAssemblies>
   <ReportAlias>Report</ReportAlias>
-  <ReportChanged>10/12/2026 11:10:14 PM</ReportChanged>
+  <ReportChanged>11/25/2026 8:21:48 AM</ReportChanged>
   <ReportCreated>9/16/2014 9:44:57 AM</ReportCreated>
   <ReportFile>E:\_Workspace_Project_\_ResaStore_Single_\Output\Print\Anbar\Factor_A4_Baste.mrt</ReportFile>
-  <ReportGuid>104f696192e34f419e2b99713ad09462</ReportGuid>
+  <ReportGuid>c15bb713d5114b028f2ed3e86c049807</ReportGuid>
   <ReportName>Report</ReportName>
   <ReportUnit>Centimeters</ReportUnit>
   <ReportVersion>2015.2.0</ReportVersion>

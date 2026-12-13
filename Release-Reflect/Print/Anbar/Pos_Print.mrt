@@ -27,7 +27,7 @@
     <DataSources isList="true" count="0" />
     <Relations isList="true" count="0" />
     <Report isRef="0" />
-    <Variables isList="true" count="31">
+    <Variables isList="true" count="32">
       <value>,company,company,System.String,,False,False</value>
       <value>,serial,serial,System.String,,False,False</value>
       <value>,tarikh,tarikh,System.String,,False,False</value>
@@ -59,6 +59,7 @@
       <value>,mobile_1,mobile_1,System.String,,False,False</value>
       <value>,mobile_2,mobile_2,System.String,,False,False</value>
       <value>,Saat,Saat,System.String,,False,False</value>
+      <value>,user,user,System.String,,False,False</value>
     </Variables>
   </Dictionary>
   <EngineVersion>EngineV2</EngineVersion>
@@ -1073,10 +1074,10 @@
     <value>Stimulsoft.Report.Dll</value>
   </ReferencedAssemblies>
   <ReportAlias>Report</ReportAlias>
-  <ReportChanged>3/12/2026 11:36:10 AM</ReportChanged>
+  <ReportChanged>11/25/2026 8:24:34 AM</ReportChanged>
   <ReportCreated>8/21/2014 7:32:51 PM</ReportCreated>
   <ReportFile>E:\_Workspace_Project_\_ResaStore_Single_\Output\Print\Anbar\Pos_Print.mrt</ReportFile>
-  <ReportGuid>8f1379d51aa74dd39a410810f1004289</ReportGuid>
+  <ReportGuid>fd7dd14d16ff49baaa04799612f49d4d</ReportGuid>
   <ReportName>Report</ReportName>
   <ReportUnit>Centimeters</ReportUnit>
   <ReportVersion>2015.2.0</ReportVersion>

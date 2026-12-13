@@ -34,7 +34,7 @@ namespace ShareLib.Utils
         public static bool          HasVahedFari = true;
         public static bool          AllowMultipleDatabase= false;
 
-        //public static bool          ShowCustomerRemain   = true;
+        public static bool          LoadGeneralReport   = true;
 
 
         #endregion

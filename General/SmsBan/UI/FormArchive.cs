@@ -57,7 +57,7 @@ namespace SmsBan.UI
 		private readonly SmsConversationService _conversation;
 		private readonly SmsContactService _contactService;
 
-		private readonly List<ChatBubble> _bubbles = new List<ChatBubble>();
+		//private readonly List<ChatBubble> _bubbles = new List<ChatBubble>();
 
 		private List<SmsContact> _contacts = new List<SmsContact>();
 		private SmsContact _selectedContact;
@@ -65,6 +65,8 @@ namespace SmsBan.UI
 
 		private bool _contactsColumnsReady;
 		private bool _suppressSelection;
+
+		private SmsDirection _KinDirection = SmsDirection.Both;
 		#endregion
 
 		public FormArchive(SmsBanService service)
@@ -80,11 +82,12 @@ namespace SmsBan.UI
 			NsProirity.SelectedIndex = 0;
 		}
 		#region Methods
-		private void LoadContacts()
+		private void LoadALLContacts()
 		{
 			try
 			{
-				_contacts = _contactService.GetContactsOrderedByLastMessage().OrderByDescending(x=>x.LastActivity).ToList();
+				//_contacts = _contactService.GetContactsOrderedByLastMessage().OrderByDescending(x=>x.LastActivity).ToList();
+				_contacts = _contactService.GetContactsByDirection(SmsDirection.Both, true, true);
 				FillContacts();
 			}
 			catch (Exception ex)
@@ -212,11 +215,12 @@ namespace SmsBan.UI
 
 		private void FormArchive_Shown(object sender, EventArgs e)
 		{
-			LoadContacts();
+			LoadALLContacts();
 		}
 		private void NsRefresh_Click(object sender, EventArgs e)
 		{
-			LoadContacts();
+			_KinDirection = SmsDirection.Both;
+			LoadALLContacts();
 		}
 		
 		#region Send Message
@@ -324,6 +328,23 @@ namespace SmsBan.UI
 
 			FillContacts(filtered);
 
+		}
+
+		private void NsSearch_TextChanged(object sender, EventArgs e)
+		{
+
+		}
+
+		private void NsOutGoing_CheckedChanged(object sender, EventArgs e)
+		{
+			_contacts  = _contactService.GetContactsByDirection(SmsDirection.Outgoing, true, true);
+			FillContacts();
+		}
+
+		private void NsInCome_CheckedChanged_1(object sender, EventArgs e)
+		{
+			_contacts = _contactService.GetContactsByDirection(SmsDirection.Incoming, true, true);
+			FillContacts();
 		}
 	}
 }

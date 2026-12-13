@@ -136,17 +136,17 @@ CreateTable(
         
         public override void Down()
         {
-            DropIndex("SmsBan.tbl_SmsRateCounter", new[] { "PeriodType", "PeriodKey" });
-            DropIndex("SmsBan.tbl_SmsOutbox", new[] { "Status", "SortOrder" });
-            DropIndex("SmsBan.tbl_SmsInbox", new[] { "ReceivedAt" });
-            DropIndex("SmsBan.tbl_SmsInbox", new[] { "DedupHash" });
-            DropIndex("SmsBan.tbl_SmsArchive", new[] { "SentAt" });
-            DropIndex("SmsBan.tbl_SmsArchive", new[] { "Status", "SentAt" });
-            DropTable("SmsBan.tbl_SmsWorkerState");
-            DropTable("SmsBan.tbl_SmsRateCounter");
-            DropTable("SmsBan.tbl_SmsOutbox");
-            DropTable("SmsBan.tbl_SmsInbox");
-            DropTable("SmsBan.tbl_SmsArchive");
+            //DropIndex("SmsBan.tbl_SmsRateCounter", new[] { "PeriodType", "PeriodKey" });
+            //DropIndex("SmsBan.tbl_SmsOutbox", new[] { "Status", "SortOrder" });
+            //DropIndex("SmsBan.tbl_SmsInbox", new[] { "ReceivedAt" });
+            //DropIndex("SmsBan.tbl_SmsInbox", new[] { "DedupHash" });
+            //DropIndex("SmsBan.tbl_SmsArchive", new[] { "SentAt" });
+            //DropIndex("SmsBan.tbl_SmsArchive", new[] { "Status", "SentAt" });
+            //DropTable("SmsBan.tbl_SmsWorkerState");
+            //DropTable("SmsBan.tbl_SmsRateCounter");
+            //DropTable("SmsBan.tbl_SmsOutbox");
+            //DropTable("SmsBan.tbl_SmsInbox");
+            //DropTable("SmsBan.tbl_SmsArchive");
         }
     }
 }

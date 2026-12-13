@@ -636,6 +636,12 @@
     <Compile Include="Setting\TabSettingContainer.Designer.cs">
       <DependentUpon>TabSettingContainer.cs</DependentUpon>
     </Compile>
+    <Compile Include="Sms\FormSendSms.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sms\FormSendSms.Designer.cs">
+      <DependentUpon>FormSendSms.cs</DependentUpon>
+    </Compile>
     <Compile Include="Sms\FormSmsTemplate.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -875,6 +881,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Setting\TabSettingContainer.resx">
       <DependentUpon>TabSettingContainer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sms\FormSendSms.resx">
+      <DependentUpon>FormSendSms.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Sms\FormSmsTemplate.resx">
       <DependentUpon>FormSmsTemplate.cs</DependentUpon>

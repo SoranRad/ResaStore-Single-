@@ -27,7 +27,7 @@
     <DataSources isList="true" count="0" />
     <Relations isList="true" count="0" />
     <Report isRef="0" />
-    <Variables isList="true" count="31">
+    <Variables isList="true" count="32">
       <value>,company,company,System.String,,False,False</value>
       <value>,serial,serial,System.String,,False,False</value>
       <value>,tarikh,tarikh,System.String,,False,False</value>
@@ -59,6 +59,7 @@
       <value>,mobile_1,mobile_1,System.String,,False,False</value>
       <value>,mobile_2,mobile_2,System.String,,False,False</value>
       <value>,Saat,Saat,System.String,,False,False</value>
+      <value>,user,user,System.String,,False,False</value>
     </Variables>
   </Dictionary>
   <EngineVersion>EngineV2</EngineVersion>
@@ -529,6 +530,7 @@
           </Components>
           <Conditions isList="true" count="0" />
           <DataRelationName isNull="true" />
+          <DataSourceName isNull="true" />
           <Filters isList="true" count="0" />
           <Guid>f7127c552b0a4174b1286cbc4ea1c388</Guid>
           <Name>DataBand2</Name>
@@ -1203,10 +1205,10 @@
     <value>Stimulsoft.Report.Dll</value>
   </ReferencedAssemblies>
   <ReportAlias>Report</ReportAlias>
-  <ReportChanged>5/24/2026 11:53:22 AM</ReportChanged>
+  <ReportChanged>11/25/2026 8:24:58 AM</ReportChanged>
   <ReportCreated>8/21/2014 7:32:51 PM</ReportCreated>
   <ReportFile>E:\_Workspace_Project_\_ResaStore_Single_\Output\Print\Anbar\Pos_Print1.mrt</ReportFile>
-  <ReportGuid>ca61ebc241cd4157976b1b60a8ed9f4a</ReportGuid>
+  <ReportGuid>a32e33d0bd924e8dbd7453bbd3f58e8d</ReportGuid>
   <ReportName>Report</ReportName>
   <ReportUnit>Centimeters</ReportUnit>
   <ReportVersion>2015.2.0</ReportVersion>

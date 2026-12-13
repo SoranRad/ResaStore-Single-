@@ -29,7 +29,7 @@
     <DataSources isList="true" count="0" />
     <Relations isList="true" count="0" />
     <Report isRef="0" />
-    <Variables isList="true" count="34">
+    <Variables isList="true" count="35">
       <value>,company,company,System.String,,False,False</value>
       <value>,serial,serial,System.String,,False,False</value>
       <value>,tarikh,tarikh,System.String,,False,False</value>
@@ -64,6 +64,7 @@
       <value>,RemaindShaxs,RemaindShaxs,System.String,,False,False</value>
       <value>,VisitorTitle,VisitorTitle,System.String,,False,False</value>
       <value>,VisitorMobile,VisitorMobile,System.String,,False,False</value>
+      <value>,user,user,System.String,,False,False</value>
     </Variables>
   </Dictionary>
   <EngineVersion>EngineV2</EngineVersion>
@@ -706,7 +707,7 @@
         </PageHeaderBand2>
         <PageFooterBand1 Ref="44" type="PageFooterBand" isKey="true">
           <Brush>Transparent</Brush>
-          <ClientRectangle>0,18.52,20,0.8</ClientRectangle>
+          <ClientRectangle>0,13,20,0.8</ClientRectangle>
           <Components isList="true" count="3">
             <Text56 Ref="45" type="Text" isKey="true">
               <Border>AdvBlack;1;None;Black;2;None;Black;1;None;Black;1;None;False;4;Black</Border>
@@ -2047,10 +2048,10 @@
     <value>Stimulsoft.Report.Dll</value>
   </ReferencedAssemblies>
   <ReportAlias>Report</ReportAlias>
-  <ReportChanged>10/12/2026 11:42:53 PM</ReportChanged>
+  <ReportChanged>11/25/2026 8:22:35 AM</ReportChanged>
   <ReportCreated>9/16/2014 9:44:57 AM</ReportCreated>
   <ReportFile>E:\_Workspace_Project_\_ResaStore_Single_\Output\Print\Anbar\Factor_A5_Baste.mrt</ReportFile>
-  <ReportGuid>77d95cbbe37c40c8976f0e4654aaa556</ReportGuid>
+  <ReportGuid>c3699c18a8a747ed9604816abbc7d213</ReportGuid>
   <ReportName>Report</ReportName>
   <ReportUnit>Centimeters</ReportUnit>
   <ReportVersion>2015.2.0</ReportVersion>

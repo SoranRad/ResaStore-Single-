@@ -138,7 +138,18 @@ namespace Nz.Aqsat.Winforms.App
         }
         private void NzAdd_Click					(object sender, EventArgs e)
         {
-	        new Form_Aqsat_Jadid().ShowDialog(this);
+			 
+
+			var Mgr = new ReportManager();
+			var count = Mgr.GetItem<AqsatHeadCount>(new { }, null);
+
+			if (SystemConstant.IsDemo && count.ItemsCount >= SystemConstant.DemoCount)
+			{
+				MS_Message.Show("نسخه برنامه شما آزمایشی می باشد لطفا آن را ارتقا دهید", "خطا", MessageBoxButtons.OK);
+				return ;
+			}
+
+			new Form_Aqsat_Jadid().ShowDialog(this);
 	        RefreshGrid();
         }
 

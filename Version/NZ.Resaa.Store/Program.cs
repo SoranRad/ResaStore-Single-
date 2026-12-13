@@ -80,10 +80,13 @@ namespace NZ.Resaa.Store
         }
         private static void     LoadGeneral                 ()
         {
-            //SystemConstant.IsDemo = true; 
-            //SystemConstant.DemoCount = 100;
+            SystemConstant.IsDemo = true;
+            SystemConstant.DemoCount = 20;
+            // امکان تصب برنامه برای کلاینت ها بدون نصب
             SystemConstant.OurAccount = true;
-
+            // نمایش زیر منوهای گزارشات عمومی
+            // برای بیمه ها لازم نیست
+            SystemConstant.LoadGeneralReport = false;
 
             var asm         = Assembly.LoadFrom("NZ.General.WinForms.dll");
             var i           = asm
@@ -96,8 +99,6 @@ namespace NZ.Resaa.Store
             
             Form_Factory._Form_Factory_General = c as IEntryProvider;
             Form_Factory.SystemList.Add(Form_Factory._Form_Factory_General);
-
-            
 
         }
     }

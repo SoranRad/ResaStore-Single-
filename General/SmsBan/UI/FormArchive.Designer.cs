@@ -35,7 +35,9 @@
 			Janus.Windows.EditControls.UIComboBoxItem uiComboBoxItem7 = new Janus.Windows.EditControls.UIComboBoxItem();
 			Janus.Windows.EditControls.UIComboBoxItem uiComboBoxItem8 = new Janus.Windows.EditControls.UIComboBoxItem();
 			this.panel1 = new System.Windows.Forms.Panel();
+			this.NsInCome = new MS_Control.Controls.MS_RadioBox();
 			this.NsUsersPanel = new System.Windows.Forms.Panel();
+			this.NsOutGoing = new MS_Control.Controls.MS_RadioBox();
 			this.NsRefresh = new MS_Control.Controls.MS_Button_GridX();
 			this.NsSearch = new MS_Control.Controls.MS_TextBox();
 			this.Splitter1 = new DevComponents.DotNetBar.ExpandableSplitter();
@@ -59,16 +61,53 @@
 			// 
 			// panel1
 			// 
+			this.panel1.Controls.Add(this.NsInCome);
 			this.panel1.Controls.Add(this.NsUsersPanel);
+			this.panel1.Controls.Add(this.NsOutGoing);
 			this.panel1.Controls.Add(this.NsRefresh);
 			this.panel1.Controls.Add(this.NsSearch);
 			this.panel1.Dock = System.Windows.Forms.DockStyle.Right;
-			this.panel1.Location = new System.Drawing.Point(794, 0);
+			this.panel1.Location = new System.Drawing.Point(680, 0);
 			this.panel1.MinimumSize = new System.Drawing.Size(228, 46);
 			this.panel1.Name = "panel1";
 			this.panel1.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-			this.panel1.Size = new System.Drawing.Size(284, 629);
+			this.panel1.Size = new System.Drawing.Size(350, 571);
 			this.panel1.TabIndex = 0;
+			// 
+			// NsInCome
+			// 
+			this.NsInCome.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+			this.NsInCome.Appearance = System.Windows.Forms.Appearance.Button;
+			this.NsInCome.Cursor = System.Windows.Forms.Cursors.Hand;
+			this.NsInCome.Image = ((System.Drawing.Image)(resources.GetObject("NsInCome.Image")));
+			this.NsInCome.ImageAlignment = Janus.Windows.EditControls.ImageHorizontalAlignment.Center;
+			this.NsInCome.ImageSize = new System.Drawing.Size(32, 32);
+			this.NsInCome.ImageVerticalAlignment = Janus.Windows.EditControls.ImageAlignment.Top;
+			this.NsInCome.Location = new System.Drawing.Point(37, 2);
+			this.NsInCome.MS_BorderColor = System.Drawing.Color.Empty;
+			this.NsInCome.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
+			this.NsInCome.MS_Change_Border_Color_On_Enter = false;
+			this.NsInCome.MS_Change_Color_On_Checked = false;
+			this.NsInCome.MS_Change_Color_On_Enter = false;
+			this.NsInCome.MS_Checked_Color = System.Drawing.Color.Empty;
+			this.NsInCome.MS_Enter_Border_Color = System.Drawing.Color.Empty;
+			this.NsInCome.MS_Enter_Color = System.Drawing.Color.Empty;
+			this.NsInCome.MS_Exit_By_Down = true;
+			this.NsInCome.MS_Exit_By_Enter = true;
+			this.NsInCome.MS_Exit_By_Up = true;
+			this.NsInCome.MS_Last_Control = null;
+			this.NsInCome.MS_Next_Control = null;
+			this.NsInCome.MS_UnChecked_Color = System.Drawing.Color.Empty;
+			this.NsInCome.Name = "NsInCome";
+			this.NsInCome.Office2007ColorScheme = Janus.Windows.UI.Office2007ColorScheme.Blue;
+			this.NsInCome.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+			this.NsInCome.ShowFocusRectangle = false;
+			this.NsInCome.Size = new System.Drawing.Size(32, 31);
+			this.NsInCome.TabIndex = 3;
+			this.NsInCome.TextVerticalAlignment = Janus.Windows.EditControls.TextAlignment.Near;
+			this.NsInCome.ToolTipText = "پیامک های دریافتی";
+			this.NsInCome.VisualStyle = Janus.Windows.UI.VisualStyle.Office2007;
+			this.NsInCome.CheckedChanged += new System.EventHandler(this.NsInCome_CheckedChanged_1);
 			// 
 			// NsUsersPanel
 			// 
@@ -76,10 +115,46 @@
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
 			this.NsUsersPanel.AutoScroll = true;
-			this.NsUsersPanel.Location = new System.Drawing.Point(1, 32);
+			this.NsUsersPanel.Location = new System.Drawing.Point(1, 35);
 			this.NsUsersPanel.Name = "NsUsersPanel";
-			this.NsUsersPanel.Size = new System.Drawing.Size(283, 596);
+			this.NsUsersPanel.Size = new System.Drawing.Size(349, 535);
 			this.NsUsersPanel.TabIndex = 7;
+			// 
+			// NsOutGoing
+			// 
+			this.NsOutGoing.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+			this.NsOutGoing.Appearance = System.Windows.Forms.Appearance.Button;
+			this.NsOutGoing.Cursor = System.Windows.Forms.Cursors.Hand;
+			this.NsOutGoing.Image = global::SmsBan.Properties.Resources.Send_Mail;
+			this.NsOutGoing.ImageAlignment = Janus.Windows.EditControls.ImageHorizontalAlignment.Center;
+			this.NsOutGoing.ImageSize = new System.Drawing.Size(30, 30);
+			this.NsOutGoing.ImageVerticalAlignment = Janus.Windows.EditControls.ImageAlignment.Top;
+			this.NsOutGoing.Location = new System.Drawing.Point(72, 2);
+			this.NsOutGoing.MS_BorderColor = System.Drawing.Color.Empty;
+			this.NsOutGoing.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
+			this.NsOutGoing.MS_Change_Border_Color_On_Enter = false;
+			this.NsOutGoing.MS_Change_Color_On_Checked = false;
+			this.NsOutGoing.MS_Change_Color_On_Enter = false;
+			this.NsOutGoing.MS_Checked_Color = System.Drawing.Color.Empty;
+			this.NsOutGoing.MS_Enter_Border_Color = System.Drawing.Color.Empty;
+			this.NsOutGoing.MS_Enter_Color = System.Drawing.Color.Empty;
+			this.NsOutGoing.MS_Exit_By_Down = true;
+			this.NsOutGoing.MS_Exit_By_Enter = true;
+			this.NsOutGoing.MS_Exit_By_Up = true;
+			this.NsOutGoing.MS_Last_Control = null;
+			this.NsOutGoing.MS_Next_Control = null;
+			this.NsOutGoing.MS_UnChecked_Color = System.Drawing.Color.Empty;
+			this.NsOutGoing.Name = "NsOutGoing";
+			this.NsOutGoing.Office2007ColorScheme = Janus.Windows.UI.Office2007ColorScheme.Blue;
+			this.NsOutGoing.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+			this.NsOutGoing.ShowFocusRectangle = false;
+			this.NsOutGoing.Size = new System.Drawing.Size(32, 31);
+			this.NsOutGoing.TabIndex = 2;
+			this.NsOutGoing.TabStop = true;
+			this.NsOutGoing.TextVerticalAlignment = Janus.Windows.EditControls.TextAlignment.Near;
+			this.NsOutGoing.ToolTipText = "پیامک های ارسالی";
+			this.NsOutGoing.VisualStyle = Janus.Windows.UI.VisualStyle.Office2007;
+			this.NsOutGoing.CheckedChanged += new System.EventHandler(this.NsOutGoing_CheckedChanged);
 			// 
 			// NsRefresh
 			// 
@@ -101,9 +176,10 @@
 			this.NsRefresh.Office2007CustomColor = System.Drawing.Color.DodgerBlue;
 			this.NsRefresh.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
 			this.NsRefresh.ShowFocusRectangle = false;
-			this.NsRefresh.Size = new System.Drawing.Size(31, 29);
+			this.NsRefresh.Size = new System.Drawing.Size(31, 31);
 			this.NsRefresh.TabIndex = 1;
 			this.NsRefresh.TextHorizontalAlignment = Janus.Windows.EditControls.TextAlignment.Near;
+			this.NsRefresh.ToolTipText = "همه پیامک ها";
 			this.NsRefresh.UseThemes = false;
 			this.NsRefresh.VisualStyle = Janus.Windows.UI.VisualStyle.Office2007;
 			this.NsRefresh.WordWrap = false;
@@ -119,8 +195,9 @@
 			this.NsSearch.ButtonStyle = Janus.Windows.GridEX.EditControls.EditButtonStyle.Image;
 			this.NsSearch.ControlStyle.ButtonAppearance = Janus.Windows.GridEX.ButtonAppearance.Regular;
 			this.NsSearch.Cursor = System.Windows.Forms.Cursors.Hand;
+			this.NsSearch.Font = new System.Drawing.Font("IRANSans(Small) Medium", 14F);
 			this.NsSearch.ImageHorizontalAlignment = Janus.Windows.GridEX.ImageHorizontalAlignment.Center;
-			this.NsSearch.Location = new System.Drawing.Point(35, 2);
+			this.NsSearch.Location = new System.Drawing.Point(107, 3);
 			this.NsSearch.MaxLength = 500;
 			this.NsSearch.MS_BorderColor = System.Drawing.Color.SteelBlue;
 			this.NsSearch.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
@@ -134,43 +211,44 @@
 			this.NsSearch.MS_Last_Control = null;
 			this.NsSearch.MS_Next_Control = null;
 			this.NsSearch.Name = "NsSearch";
-			this.NsSearch.Size = new System.Drawing.Size(245, 29);
+			this.NsSearch.Size = new System.Drawing.Size(239, 30);
 			this.NsSearch.TabIndex = 0;
 			this.NsSearch.VisualStyle = Janus.Windows.GridEX.VisualStyle.Office2007;
+			this.NsSearch.TextChanged += new System.EventHandler(this.NsSearch_TextChanged);
 			this.NsSearch.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.NsSearch_KeyPress);
 			this.NsSearch.KeyUp += new System.Windows.Forms.KeyEventHandler(this.NsSearch_KeyUp);
 			// 
 			// Splitter1
 			// 
-			this.Splitter1.BackColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(70)))), ((int)(((byte)(136)))), ((int)(((byte)(237)))));
+			this.Splitter1.BackColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(101)))), ((int)(((byte)(147)))), ((int)(((byte)(207)))));
 			this.Splitter1.BackColor2SchemePart = DevComponents.DotNetBar.eColorSchemePart.PanelBorder;
 			this.Splitter1.BackColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.PanelBackground;
 			this.Splitter1.Dock = System.Windows.Forms.DockStyle.Right;
 			this.Splitter1.ExpandActionClick = false;
-			this.Splitter1.ExpandFillColor = System.Drawing.Color.FromArgb(((int)(((byte)(70)))), ((int)(((byte)(136)))), ((int)(((byte)(237)))));
+			this.Splitter1.ExpandFillColor = System.Drawing.Color.FromArgb(((int)(((byte)(101)))), ((int)(((byte)(147)))), ((int)(((byte)(207)))));
 			this.Splitter1.ExpandFillColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.PanelBorder;
 			this.Splitter1.ExpandLineColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
 			this.Splitter1.ExpandLineColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.ItemText;
 			this.Splitter1.GripDarkColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
 			this.Splitter1.GripDarkColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.ItemText;
-			this.Splitter1.GripLightColor = System.Drawing.Color.FromArgb(((int)(((byte)(215)))), ((int)(((byte)(236)))), ((int)(((byte)(255)))));
+			this.Splitter1.GripLightColor = System.Drawing.Color.FromArgb(((int)(((byte)(227)))), ((int)(((byte)(239)))), ((int)(((byte)(255)))));
 			this.Splitter1.GripLightColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.BarBackground;
-			this.Splitter1.HotBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(140)))), ((int)(((byte)(96)))));
-			this.Splitter1.HotBackColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(175)))), ((int)(((byte)(139)))));
+			this.Splitter1.HotBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(252)))), ((int)(((byte)(151)))), ((int)(((byte)(61)))));
+			this.Splitter1.HotBackColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(184)))), ((int)(((byte)(94)))));
 			this.Splitter1.HotBackColor2SchemePart = DevComponents.DotNetBar.eColorSchemePart.ItemPressedBackground2;
 			this.Splitter1.HotBackColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.ItemPressedBackground;
-			this.Splitter1.HotExpandFillColor = System.Drawing.Color.FromArgb(((int)(((byte)(70)))), ((int)(((byte)(136)))), ((int)(((byte)(237)))));
+			this.Splitter1.HotExpandFillColor = System.Drawing.Color.FromArgb(((int)(((byte)(101)))), ((int)(((byte)(147)))), ((int)(((byte)(207)))));
 			this.Splitter1.HotExpandFillColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.PanelBorder;
 			this.Splitter1.HotExpandLineColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
 			this.Splitter1.HotExpandLineColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.ItemText;
-			this.Splitter1.HotGripDarkColor = System.Drawing.Color.FromArgb(((int)(((byte)(70)))), ((int)(((byte)(136)))), ((int)(((byte)(237)))));
+			this.Splitter1.HotGripDarkColor = System.Drawing.Color.FromArgb(((int)(((byte)(101)))), ((int)(((byte)(147)))), ((int)(((byte)(207)))));
 			this.Splitter1.HotGripDarkColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.PanelBorder;
-			this.Splitter1.HotGripLightColor = System.Drawing.Color.FromArgb(((int)(((byte)(215)))), ((int)(((byte)(236)))), ((int)(((byte)(255)))));
+			this.Splitter1.HotGripLightColor = System.Drawing.Color.FromArgb(((int)(((byte)(227)))), ((int)(((byte)(239)))), ((int)(((byte)(255)))));
 			this.Splitter1.HotGripLightColorSchemePart = DevComponents.DotNetBar.eColorSchemePart.BarBackground;
-			this.Splitter1.Location = new System.Drawing.Point(786, 0);
+			this.Splitter1.Location = new System.Drawing.Point(672, 0);
 			this.Splitter1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
 			this.Splitter1.Name = "Splitter1";
-			this.Splitter1.Size = new System.Drawing.Size(8, 629);
+			this.Splitter1.Size = new System.Drawing.Size(8, 571);
 			this.Splitter1.Style = DevComponents.DotNetBar.eSplitterStyle.Office2007;
 			this.Splitter1.TabIndex = 0;
 			this.Splitter1.TabStop = false;
@@ -183,7 +261,7 @@
 			this.NsMessagesContainer.Dock = System.Windows.Forms.DockStyle.Fill;
 			this.NsMessagesContainer.Location = new System.Drawing.Point(0, 0);
 			this.NsMessagesContainer.Name = "NsMessagesContainer";
-			this.NsMessagesContainer.Size = new System.Drawing.Size(786, 629);
+			this.NsMessagesContainer.Size = new System.Drawing.Size(672, 571);
 			this.NsMessagesContainer.TabIndex = 750;
 			// 
 			// NsMessages
@@ -192,7 +270,7 @@
 			this.NsMessages.Dock = System.Windows.Forms.DockStyle.Fill;
 			this.NsMessages.Location = new System.Drawing.Point(0, 0);
 			this.NsMessages.Name = "NsMessages";
-			this.NsMessages.Size = new System.Drawing.Size(786, 559);
+			this.NsMessages.Size = new System.Drawing.Size(672, 501);
 			this.NsMessages.TabIndex = 751;
 			// 
 			// NsMessagesSender
@@ -201,10 +279,10 @@
 			this.NsMessagesSender.Controls.Add(this.panel2);
 			this.NsMessagesSender.Controls.Add(this.NsSend);
 			this.NsMessagesSender.Dock = System.Windows.Forms.DockStyle.Bottom;
-			this.NsMessagesSender.Location = new System.Drawing.Point(0, 559);
+			this.NsMessagesSender.Location = new System.Drawing.Point(0, 501);
 			this.NsMessagesSender.Name = "NsMessagesSender";
 			this.NsMessagesSender.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-			this.NsMessagesSender.Size = new System.Drawing.Size(786, 70);
+			this.NsMessagesSender.Size = new System.Drawing.Size(672, 70);
 			this.NsMessagesSender.TabIndex = 0;
 			// 
 			// NsMessageText
@@ -231,7 +309,7 @@
 			this.NsMessageText.MS_Next_Control = null;
 			this.NsMessageText.Multiline = true;
 			this.NsMessageText.Name = "NsMessageText";
-			this.NsMessageText.Size = new System.Drawing.Size(533, 70);
+			this.NsMessageText.Size = new System.Drawing.Size(419, 70);
 			this.NsMessageText.TabIndex = 0;
 			this.NsMessageText.VisualStyle = Janus.Windows.GridEX.VisualStyle.Office2007;
 			// 
@@ -374,7 +452,7 @@
 			// FormArchive
 			// 
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
-			this.ClientSize = new System.Drawing.Size(1078, 629);
+			this.ClientSize = new System.Drawing.Size(1030, 571);
 			this.Controls.Add(this.NsMessagesContainer);
 			this.Controls.Add(this.Splitter1);
 			this.Controls.Add(this.panel1);
@@ -411,5 +489,7 @@
 		private System.Windows.Forms.ContextMenuStrip contextMenuStrip1;
 		private System.Windows.Forms.ToolStripMenuItem NsMnuCopy;
 		private System.Windows.Forms.ToolStripMenuItem NsMnuDelete;
+		private MS_Control.Controls.MS_RadioBox NsInCome;
+		private MS_Control.Controls.MS_RadioBox NsOutGoing;
 	}
 }

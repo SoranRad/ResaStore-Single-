@@ -250,43 +250,30 @@ namespace SmsBan.Core
 		/// </summary>
 		public Dictionary<string, DateTime> GetLastActivity()
 		{
+			return GetLastActivity(SmsDirection.Both);
+		}
+
+		/// <summary>
+		/// آخرین زمان فعالیت در جهت مشخص، به تفکیک شماره‌ی نرمال‌شده.
+		///
+		/// <paramref name="direction"/> =
+		///   <see cref="SmsDirection.Incoming"/> → فقط پیامک‌های دریافتی (زمان دریافت)
+		///   <see cref="SmsDirection.Outgoing"/> → فقط پیامک‌های ارسالی (زمان ارسال)
+		///   <see cref="SmsDirection.Both"/>     → هر دو
+		/// </summary>
+		public Dictionary<string, DateTime> GetLastActivity(SmsDirection direction)
+		{
 			var map = new Dictionary<string, DateTime>();
 
 			try
 			{
 				using (var db = CreateContext())
 				{
-					var outgoing = db.tbl_SmsArchive
-						.AsNoTracking()
-						.GroupBy(x => x.PhoneNumber)
-						.Select(g => new
-						{
-							Phone	= g.Key,
-							Sent	= g.Max(x => x.SentAt),
-							Created	= g.Max(x => x.CreatedAt)
-						})
-						.ToList();
+					if (direction == SmsDirection.Both || direction == SmsDirection.Outgoing)
+						LoadOutgoingActivity(db, map);
 
-					foreach (var row in outgoing)
-					{
-						var date = Later(row.Sent, row.Created);
-
-						if (date != null)
-							Add(map, row.Phone, date.Value);
-					}
-
-					var incoming = db.tbl_SmsInbox
-						.AsNoTracking()
-						.GroupBy(x => x.TelNumber)
-						.Select(g => new
-						{
-							Phone		= g.Key,
-							Received	= g.Max(x => x.ReceivedAt)
-						})
-						.ToList();
-
-					foreach (var row in incoming)
-						Add(map, row.Phone, row.Received);
+					if (direction == SmsDirection.Both || direction == SmsDirection.Incoming)
+						LoadIncomingActivity(db, map);
 				}
 			}
 			catch (Exception ex)
@@ -295,6 +282,46 @@ namespace SmsBan.Core
 			}
 
 			return map;
+		}
+
+		/// <summary>آخرین زمان ارسال، به تفکیک شماره.</summary>
+		private void LoadOutgoingActivity(SmsBanContext db, Dictionary<string, DateTime> map)
+		{
+			var outgoing = db.tbl_SmsArchive
+				.AsNoTracking()
+				.GroupBy(x => x.PhoneNumber)
+				.Select(g => new
+				{
+					Phone	= g.Key,
+					Sent	= g.Max(x => x.SentAt),
+					Created	= g.Max(x => x.CreatedAt)
+				})
+				.ToList();
+
+			foreach (var row in outgoing)
+			{
+				var date = Later(row.Sent, row.Created);
+
+				if (date != null)
+					Add(map, row.Phone, date.Value);
+			}
+		}
+
+		/// <summary>آخرین زمان دریافت، به تفکیک شماره.</summary>
+		private void LoadIncomingActivity(SmsBanContext db, Dictionary<string, DateTime> map)
+		{
+			var incoming = db.tbl_SmsInbox
+				.AsNoTracking()
+				.GroupBy(x => x.TelNumber)
+				.Select(g => new
+				{
+					Phone		= g.Key,
+					Received	= g.Max(x => x.ReceivedAt)
+				})
+				.ToList();
+
+			foreach (var row in incoming)
+				Add(map, row.Phone, row.Received);
 		}
 
 		private static DateTime? Later(DateTime? first, DateTime? second)

@@ -1282,5 +1282,16 @@ namespace Nz.Aqsat.Winforms.App
 		{
 			NzSerial.Enabled = !NsAutoSerial.Checked;
 		}
+
+		private void NzAnnualAlarm_CheckedChanged(object sender, EventArgs e)
+		{
+			NsAnnualDayAlarm.Enabled = NzAnnualAlarm.Checked;
+			
+		}
+
+		private void NsAnnualDayAlarm_TextChanged(object sender, EventArgs e)
+		{
+			NsAnnualDateLabel.Text =NsStartDate.MS_Tarikh.Value.AddYears(1).AddDays(-1 * (double)NsAnnualDayAlarm.MS_Decimal).ToShamsi();
+		}
 	}
 }

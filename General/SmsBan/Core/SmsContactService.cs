@@ -55,6 +55,16 @@ namespace SmsBan.Core
 
 		public string		LastActivityText	{ get; set; }
 
+		/// <summary>آخرین زمان پیامک دریافتی از این شخص؛ اگر پیامکی دریافت نکرده باشیم null.</summary>
+		public DateTime?	LastIncoming		{ get; set; }
+
+		public string		LastIncomingText	{ get; set; }
+
+		/// <summary>آخرین زمان پیامک ارسالی به این شخص؛ اگر پیامکی نفرستاده باشیم null.</summary>
+		public DateTime?	LastOutgoing		{ get; set; }
+
+		public string		LastOutgoingText	{ get; set; }
+
 		public override string ToString()
 		{
 			return string.Format("{0} - {1}", DisplayName, PrimaryMobile);
@@ -142,17 +152,63 @@ FROM base.tbl_Ashxas";
 		/// فهرست مخاطبان دارای پیامک (ارسالی یا دریافتی)، مرتب‌شده بر اساس
 		/// تازه‌ترین پیامک.
 		///
-		/// شامل دو دسته است:
-		///   ۱) اشخاص ثبت‌شده در دفترچه که پیامک دارند.
-		///   ۲) شماره‌هایی که پیامک دارند ولی در دفترچه نیستند؛
-		///      این‌ها با نام «ناشناس» نمایش داده می‌شوند.
-		///
-		/// اشخاصی که هیچ پیامکی ندارند در خروجی نمی‌آیند.
-		/// شماره‌ها در <see cref="SmsContact.Phones"/> به شکل ملی (9123456789) هستند.
+		/// این متد همان رفتار قبلی را حفظ می‌کند و علاوه بر آن،
+		/// <see cref="SmsContact.LastIncoming"/> و <see cref="SmsContact.LastOutgoing"/>
+		/// هر مخاطب را هم پر می‌کند.
 		/// </summary>
 		public List<SmsContact> GetContactsOrderedByLastMessage()
 		{
-			var activity	= _conversation.GetLastActivity();
+			return GetContactsByDirection(SmsDirection.Both);
+		}
+
+		/// <summary>
+		/// مخاطبانی که از آن‌ها پیامک دریافت کرده‌ایم، تازه‌ترین اول.
+		/// </summary>
+		public List<SmsContact> GetIncomingContacts()
+		{
+			return GetContactsByDirection(SmsDirection.Incoming);
+		}
+
+		/// <summary>
+		/// مخاطبانی که به آن‌ها پیامک فرستاده‌ایم، تازه‌ترین اول.
+		/// </summary>
+		public List<SmsContact> GetOutgoingContacts()
+		{
+			return GetContactsByDirection(SmsDirection.Outgoing);
+		}
+
+		/// <summary>
+		/// فهرست مخاطبان بر اساس جهت پیامک، مرتب‌شده بر اساس تاریخ (تازه‌ترین اول).
+		/// </summary>
+		public List<SmsContact> GetContactsByDirection(SmsDirection direction)
+		{
+			return GetContactsByDirection(direction, true, true);
+		}
+
+		/// <summary>
+		/// فهرست مخاطبان بر اساس جهت پیامک.
+		///
+		/// فقط مخاطبانی برمی‌گردند که در جهت خواسته‌شده پیامک دارند؛
+		/// برای مثال <see cref="SmsDirection.Incoming"/> یعنی «کسانی که از آن‌ها
+		/// پیامک دریافت کرده‌ایم».
+		///
+		/// شامل دو دسته است:
+		///   ۱) اشخاص ثبت‌شده در دفترچه که در این جهت پیامک دارند.
+		///   ۲) شماره‌هایی که در دفترچه نیستند؛ با نام «ناشناس».
+		/// </summary>
+		/// <param name="direction">جهت پیامک: دریافتی، ارسالی یا هر دو.</param>
+		/// <param name="newestFirst">true = تازه‌ترین اول (پیش‌فرض)، false = قدیمی‌ترین اول.</param>
+		/// <param name="includeUnknown">آیا شماره‌های خارج از دفترچه با نام «ناشناس» بیایند.</param>
+		public List<SmsContact> GetContactsByDirection(
+			SmsDirection direction, bool newestFirst, bool includeUnknown)
+		{
+			var incomingMap = _conversation.GetLastActivity(SmsDirection.Incoming);
+			var outgoingMap = _conversation.GetLastActivity(SmsDirection.Outgoing);
+
+			var filterMap = direction == SmsDirection.Incoming	? incomingMap
+						  : direction == SmsDirection.Outgoing	? outgoingMap
+						  : MergeActivity(incomingMap, outgoingMap);
+
 			var result		= new List<SmsContact>();
 			var knownPhones	= new HashSet<string>();
 
@@ -162,21 +218,17 @@ FROM base.tbl_Ashxas";
 				foreach (var phone in contact.InternationalPhones)
 					knownPhones.Add(phone);
 
-				DateTime date;
-				DateTime? latest = null;
+				contact.LastIncoming		= LatestFor(contact.InternationalPhones, incomingMap);
+				contact.LastOutgoing		= LatestFor(contact.InternationalPhones, outgoingMap);
+				contact.LastIncomingText	= ToShamsiOrNull(contact.LastIncoming);
+				contact.LastOutgoingText	= ToShamsiOrNull(contact.LastOutgoing);
 
-				// تطبیق با شماره‌های دارای پیش‌شماره، همان‌طور که در بانک ذخیره شده‌اند.
-				foreach (var phone in contact.InternationalPhones)
-				{
-					if (!activity.TryGetValue(phone, out date))
-						continue;
-
-					if (latest == null || date > latest.Value)
-						latest = date;
-				}
+				var latest = direction == SmsDirection.Incoming	? contact.LastIncoming
+						   : direction == SmsDirection.Outgoing	? contact.LastOutgoing
+						   : Later(contact.LastIncoming, contact.LastOutgoing);
 
 				if (latest == null)
-					continue;		// بدون هیچ پیامکی → نمایش داده نمی‌شود
+					continue;		// در این جهت هیچ پیامکی ندارد
 
 				contact.LastActivity		= latest;
 				contact.LastActivityText	= JalaliDate.ToShamsi(latest.Value);
@@ -185,19 +237,102 @@ FROM base.tbl_Ashxas";
 			}
 
 			// ---------- ۲) شماره‌های ناشناس ----------
-			foreach (var item in activity)
+			if (includeUnknown)
 			{
-				if (knownPhones.Contains(item.Key))
-					continue;		// متعلق به یکی از مخاطبان ثبت‌شده است
+				foreach (var item in filterMap)
+				{
+					if (knownPhones.Contains(item.Key))
+						continue;		// متعلق به یکی از مخاطبان ثبت‌شده است
 
-				result.Add(BuildUnknownContact(item.Key, item.Value));
+					var unknown = BuildUnknownContact(item.Key, item.Value);
+
+					unknown.LastIncoming		= Lookup(incomingMap, item.Key);
+					unknown.LastOutgoing		= Lookup(outgoingMap, item.Key);
+					unknown.LastIncomingText	= ToShamsiOrNull(unknown.LastIncoming);
+					unknown.LastOutgoingText	= ToShamsiOrNull(unknown.LastOutgoing);
+
+					result.Add(unknown);
+				}
 			}
 
-			return result
-				.OrderByDescending(x => x.LastActivity)
+			var ordered = newestFirst
+				? result.OrderByDescending(x => x.LastActivity)
+				: result.OrderBy(x => x.LastActivity);
+
+			return ordered
 				.ThenBy(x => x.DisplayName)
 				.ThenBy(x => x.DisplayMobile)
 				.ToList();
+		}
+
+		/// <summary>تازه‌ترین تاریخ موجود برای مجموعه‌ای از شماره‌ها.</summary>
+		private static DateTime? LatestFor(IList<string> phones, Dictionary<string, DateTime> map)
+		{
+			if (phones == null || map == null || map.Count == 0)
+				return null;
+
+			DateTime? latest = null;
+
+			foreach (var phone in phones)
+			{
+				var date = Lookup(map, phone);
+
+				if (date == null)
+					continue;
+
+				if (latest == null || date.Value > latest.Value)
+					latest = date;
+			}
+
+			return latest;
+		}
+
+		/// <summary>خواندن مقدار از نقشه بدون پرتاب استثنا.</summary>
+		private static DateTime? Lookup(Dictionary<string, DateTime> map, string key)
+		{
+			DateTime value;
+
+			if (map != null && !string.IsNullOrEmpty(key) && map.TryGetValue(key, out value))
+				return value;
+
+			return null;
+		}
+
+		/// <summary>دیرترِ دو تاریخ.</summary>
+		private static DateTime? Later(DateTime? first, DateTime? second)
+		{
+			if (first == null) return second;
+			if (second == null) return first;
+
+			return first.Value >= second.Value ? first : second;
+		}
+
+		private static string ToShamsiOrNull(DateTime? date)
+		{
+			return date == null ? null : JalaliDate.ToShamsi(date.Value);
+		}
+
+		/// <summary>ادغام دو نقشه‌ی فعالیت؛ تازه‌ترین تاریخ هر شماره نگه داشته می‌شود.</summary>
+		private static Dictionary<string, DateTime> MergeActivity(
+			Dictionary<string, DateTime> first, Dictionary<string, DateTime> second)
+		{
+			var merged = new Dictionary<string, DateTime>();
+
+			foreach (var map in new[] { first, second })
+			{
+				if (map == null)
+					continue;
+
+				foreach (var item in map)
+				{
+					DateTime current;
+
+					if (!merged.TryGetValue(item.Key, out current) || item.Value > current)
+						merged[item.Key] = item.Value;
+				}
+			}
+
+			return merged;
 		}
 
 		/// <summary>

@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
 			this.components = new System.ComponentModel.Container();
-			System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+			System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
 			this.contextMenuStrip1 = new System.Windows.Forms.ContextMenuStrip(this.components);
 			this.tabControl1 = new System.Windows.Forms.TabControl();
 			this.tabPage1 = new System.Windows.Forms.TabPage();
@@ -1152,11 +1152,11 @@
 			// 
 			this.tabPage2.Controls.Add(this.groupBox15);
 			this.tabPage2.Controls.Add(this.groupBox17);
-			this.tabPage2.Location = new System.Drawing.Point(4, 29);
+			this.tabPage2.Location = new System.Drawing.Point(4, 30);
 			this.tabPage2.Margin = new System.Windows.Forms.Padding(2);
 			this.tabPage2.Name = "tabPage2";
 			this.tabPage2.Padding = new System.Windows.Forms.Padding(2);
-			this.tabPage2.Size = new System.Drawing.Size(884, 494);
+			this.tabPage2.Size = new System.Drawing.Size(884, 493);
 			this.tabPage2.TabIndex = 1;
 			this.tabPage2.Text = "ارسال پیامک";
 			this.tabPage2.UseVisualStyleBackColor = true;
@@ -1922,10 +1922,10 @@
 			this.tabPage3.Controls.Add(this.groupBox16);
 			this.tabPage3.Controls.Add(this.groupBox3);
 			this.tabPage3.Controls.Add(this.groupBox18);
-			this.tabPage3.Location = new System.Drawing.Point(4, 29);
+			this.tabPage3.Location = new System.Drawing.Point(4, 30);
 			this.tabPage3.Margin = new System.Windows.Forms.Padding(2);
 			this.tabPage3.Name = "tabPage3";
-			this.tabPage3.Size = new System.Drawing.Size(884, 494);
+			this.tabPage3.Size = new System.Drawing.Size(884, 493);
 			this.tabPage3.TabIndex = 2;
 			this.tabPage3.Text = "خواندن پیامک";
 			this.tabPage3.UseVisualStyleBackColor = true;
@@ -2246,7 +2246,7 @@
 			this.groupBox18.Controls.Add(this.label38);
 			this.groupBox18.Dock = System.Windows.Forms.DockStyle.Bottom;
 			this.groupBox18.Font = new System.Drawing.Font("IRANSans(Small)", 12F);
-			this.groupBox18.Location = new System.Drawing.Point(0, 96);
+			this.groupBox18.Location = new System.Drawing.Point(0, 95);
 			this.groupBox18.Margin = new System.Windows.Forms.Padding(2);
 			this.groupBox18.Name = "groupBox18";
 			this.groupBox18.Padding = new System.Windows.Forms.Padding(2);
@@ -2573,10 +2573,10 @@
 			this.tabPage4.Controls.Add(this.dataGridView1);
 			this.tabPage4.Controls.Add(this.richTextBox1);
 			this.tabPage4.Controls.Add(this.groupBox29);
-			this.tabPage4.Location = new System.Drawing.Point(4, 29);
+			this.tabPage4.Location = new System.Drawing.Point(4, 30);
 			this.tabPage4.Margin = new System.Windows.Forms.Padding(2);
 			this.tabPage4.Name = "tabPage4";
-			this.tabPage4.Size = new System.Drawing.Size(884, 494);
+			this.tabPage4.Size = new System.Drawing.Size(884, 493);
 			this.tabPage4.TabIndex = 3;
 			this.tabPage4.Text = "خواندن تمام پیامک ذخیره شده";
 			this.tabPage4.UseVisualStyleBackColor = true;
@@ -2603,14 +2603,14 @@
 			this.dataGridView1.EditMode = System.Windows.Forms.DataGridViewEditMode.EditOnEnter;
 			this.dataGridView1.Location = new System.Drawing.Point(0, 218);
 			this.dataGridView1.Name = "dataGridView1";
-			dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-			dataGridViewCellStyle3.BackColor = System.Drawing.SystemColors.Control;
-			dataGridViewCellStyle3.Font = new System.Drawing.Font("IRANSans(Small)", 12F);
-			dataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.WindowText;
-			dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-			dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-			dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-			this.dataGridView1.RowHeadersDefaultCellStyle = dataGridViewCellStyle3;
+			dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+			dataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.Control;
+			dataGridViewCellStyle1.Font = new System.Drawing.Font("IRANSans(Small)", 12F);
+			dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.WindowText;
+			dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+			dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+			dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+			this.dataGridView1.RowHeadersDefaultCellStyle = dataGridViewCellStyle1;
 			this.dataGridView1.Size = new System.Drawing.Size(884, 268);
 			this.dataGridView1.TabIndex = 4;
 			// 
@@ -2777,10 +2777,10 @@
 			this.tabPage5.Controls.Add(this.RichEdit1_GetCID);
 			this.tabPage5.Controls.Add(this.groupBox30);
 			this.tabPage5.Controls.Add(this.groupBox2);
-			this.tabPage5.Location = new System.Drawing.Point(4, 29);
+			this.tabPage5.Location = new System.Drawing.Point(4, 30);
 			this.tabPage5.Name = "tabPage5";
 			this.tabPage5.Padding = new System.Windows.Forms.Padding(3);
-			this.tabPage5.Size = new System.Drawing.Size(884, 494);
+			this.tabPage5.Size = new System.Drawing.Size(884, 493);
 			this.tabPage5.TabIndex = 4;
 			this.tabPage5.Text = "تماس و کالر آی دی";
 			this.tabPage5.UseVisualStyleBackColor = true;
@@ -2788,7 +2788,7 @@
 			// RichEdit1_GetCID
 			// 
 			this.RichEdit1_GetCID.Dock = System.Windows.Forms.DockStyle.Bottom;
-			this.RichEdit1_GetCID.Location = new System.Drawing.Point(3, 194);
+			this.RichEdit1_GetCID.Location = new System.Drawing.Point(3, 193);
 			this.RichEdit1_GetCID.Name = "RichEdit1_GetCID";
 			this.RichEdit1_GetCID.Size = new System.Drawing.Size(878, 297);
 			this.RichEdit1_GetCID.TabIndex = 18;
@@ -2931,10 +2931,10 @@
 			this.tabPage6.Controls.Add(this.groupBox21);
 			this.tabPage6.Controls.Add(this.groupBox20);
 			this.tabPage6.Controls.Add(this.groupBox8);
-			this.tabPage6.Location = new System.Drawing.Point(4, 29);
+			this.tabPage6.Location = new System.Drawing.Point(4, 30);
 			this.tabPage6.Name = "tabPage6";
 			this.tabPage6.Padding = new System.Windows.Forms.Padding(3);
-			this.tabPage6.Size = new System.Drawing.Size(884, 494);
+			this.tabPage6.Size = new System.Drawing.Size(884, 493);
 			this.tabPage6.TabIndex = 5;
 			this.tabPage6.Text = "مودم";
 			this.tabPage6.UseVisualStyleBackColor = true;
@@ -3348,10 +3348,10 @@
 			this.tabPage7.Controls.Add(this.groupBox31);
 			this.tabPage7.Controls.Add(this.groupBox23);
 			this.tabPage7.Controls.Add(this.groupBox19);
-			this.tabPage7.Location = new System.Drawing.Point(4, 29);
+			this.tabPage7.Location = new System.Drawing.Point(4, 30);
 			this.tabPage7.Name = "tabPage7";
 			this.tabPage7.Padding = new System.Windows.Forms.Padding(3);
-			this.tabPage7.Size = new System.Drawing.Size(884, 494);
+			this.tabPage7.Size = new System.Drawing.Size(884, 493);
 			this.tabPage7.TabIndex = 6;
 			this.tabPage7.Text = "سیم کارت";
 			this.tabPage7.UseVisualStyleBackColor = true;
@@ -3589,10 +3589,10 @@
 			// 
 			// tabPage8
 			// 
-			this.tabPage8.Location = new System.Drawing.Point(4, 29);
+			this.tabPage8.Location = new System.Drawing.Point(4, 30);
 			this.tabPage8.Name = "tabPage8";
 			this.tabPage8.Padding = new System.Windows.Forms.Padding(3);
-			this.tabPage8.Size = new System.Drawing.Size(884, 494);
+			this.tabPage8.Size = new System.Drawing.Size(884, 493);
 			this.tabPage8.TabIndex = 7;
 			this.tabPage8.Text = "GPRS";
 			this.tabPage8.UseVisualStyleBackColor = true;
@@ -3606,10 +3606,10 @@
 			this.tabPage9.Controls.Add(this.groupBox9);
 			this.tabPage9.Controls.Add(this.groupBox11);
 			this.tabPage9.Controls.Add(this.groupBox12);
-			this.tabPage9.Location = new System.Drawing.Point(4, 29);
+			this.tabPage9.Location = new System.Drawing.Point(4, 30);
 			this.tabPage9.Name = "tabPage9";
 			this.tabPage9.Padding = new System.Windows.Forms.Padding(3);
-			this.tabPage9.Size = new System.Drawing.Size(884, 494);
+			this.tabPage9.Size = new System.Drawing.Size(884, 493);
 			this.tabPage9.TabIndex = 8;
 			this.tabPage9.Text = "Administrator";
 			this.tabPage9.UseVisualStyleBackColor = true;

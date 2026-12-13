@@ -40,6 +40,9 @@
 			this.Tab_Control_Main = new Janus.Windows.UI.Tab.UITab();
 			this.uiTabPage12 = new Janus.Windows.UI.Tab.UITabPage();
 			this.uiGroupBox1 = new Janus.Windows.EditControls.UIGroupBox();
+			this.NsAnnualDateLabel = new System.Windows.Forms.Label();
+			this.NsAnnualDayAlarm = new MS_Control.Controls.MS_NumericTextBox();
+			this.NzAnnualAlarm = new MS_Control.Controls.MS_CheckBox();
 			this.NsAutoSerial = new MS_Control.Controls.MS_CheckBox();
 			this.panel1 = new System.Windows.Forms.Panel();
 			this.NsLastDay = new MS_Control.Controls.MS_CheckBox();
@@ -113,7 +116,7 @@
 			this.Tab_Control_Main.Name = "Tab_Control_Main";
 			this.Tab_Control_Main.Office2007CustomColor = System.Drawing.Color.Transparent;
 			this.Tab_Control_Main.ShowFocusRectangle = false;
-			this.Tab_Control_Main.Size = new System.Drawing.Size(759, 588);
+			this.Tab_Control_Main.Size = new System.Drawing.Size(754, 684);
 			this.Tab_Control_Main.TabIndex = 1;
 			this.Tab_Control_Main.TabPages.AddRange(new Janus.Windows.UI.Tab.UITabPage[] {
             this.uiTabPage12,
@@ -140,17 +143,19 @@
 			this.uiTabPage12.PanelFormatStyle.BackColorAlphaMode = Janus.Windows.UI.AlphaMode.UseAlpha;
 			this.uiTabPage12.PanelFormatStyle.BackgroundGradientMode = Janus.Windows.UI.BackgroundGradientMode.Vertical;
 			this.uiTabPage12.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-			this.uiTabPage12.Size = new System.Drawing.Size(727, 586);
+			this.uiTabPage12.Size = new System.Drawing.Size(722, 682);
 			this.uiTabPage12.TabStop = true;
 			this.uiTabPage12.Text = "اطلاعات";
 			// 
 			// uiGroupBox1
 			// 
-			this.uiGroupBox1.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
+			this.uiGroupBox1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
 			this.uiGroupBox1.BackColor = System.Drawing.Color.Transparent;
 			this.uiGroupBox1.BorderColor = System.Drawing.Color.LightBlue;
+			this.uiGroupBox1.Controls.Add(this.NsAnnualDateLabel);
+			this.uiGroupBox1.Controls.Add(this.NsAnnualDayAlarm);
+			this.uiGroupBox1.Controls.Add(this.NzAnnualAlarm);
 			this.uiGroupBox1.Controls.Add(this.NsAutoSerial);
 			this.uiGroupBox1.Controls.Add(this.panel1);
 			this.uiGroupBox1.Controls.Add(this.NsKind);
@@ -183,17 +188,94 @@
 			this.uiGroupBox1.Location = new System.Drawing.Point(7, 7);
 			this.uiGroupBox1.Margin = new System.Windows.Forms.Padding(2);
 			this.uiGroupBox1.Name = "uiGroupBox1";
-			this.uiGroupBox1.Size = new System.Drawing.Size(712, 341);
+			this.uiGroupBox1.Size = new System.Drawing.Size(707, 371);
 			this.uiGroupBox1.TabIndex = 0;
+			// 
+			// NsAnnualDateLabel
+			// 
+			this.NsAnnualDateLabel.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+			this.NsAnnualDateLabel.AutoSize = true;
+			this.NsAnnualDateLabel.BackColor = System.Drawing.Color.Transparent;
+			this.NsAnnualDateLabel.Font = new System.Drawing.Font("IRANSans(Small)", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(178)));
+			this.NsAnnualDateLabel.ForeColor = System.Drawing.Color.Teal;
+			this.NsAnnualDateLabel.Location = new System.Drawing.Point(79, 270);
+			this.NsAnnualDateLabel.Name = "NsAnnualDateLabel";
+			this.NsAnnualDateLabel.RightToLeft = System.Windows.Forms.RightToLeft.No;
+			this.NsAnnualDateLabel.Size = new System.Drawing.Size(54, 23);
+			this.NsAnnualDateLabel.TabIndex = 869;
+			this.NsAnnualDateLabel.Text = "..../../..";
+			// 
+			// NsAnnualDayAlarm
+			// 
+			this.NsAnnualDayAlarm.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+			this.NsAnnualDayAlarm.ButtonFont = new System.Drawing.Font("IRANSans(Small)", 13F, System.Drawing.FontStyle.Bold);
+			this.NsAnnualDayAlarm.DigitGroup = false;
+			this.NsAnnualDayAlarm.Enabled = false;
+			this.NsAnnualDayAlarm.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
+			this.NsAnnualDayAlarm.Location = new System.Drawing.Point(340, 267);
+			this.NsAnnualDayAlarm.MaxLength = 2;
+			this.NsAnnualDayAlarm.Mode = MS_Control.Controls.MS_NumericTextBox.TextBoxMode.IntNumber;
+			this.NsAnnualDayAlarm.MS_BorderColor = System.Drawing.Color.SteelBlue;
+			this.NsAnnualDayAlarm.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
+			this.NsAnnualDayAlarm.MS_Change_Border_Color_On_Enter = true;
+			this.NsAnnualDayAlarm.MS_Change_Color_On_Enter = true;
+			this.NsAnnualDayAlarm.MS_Enter_Border_Color = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
+			this.NsAnnualDayAlarm.MS_Enter_Color = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+			this.NsAnnualDayAlarm.MS_Exit_By_Down = true;
+			this.NsAnnualDayAlarm.MS_Exit_By_Enter = true;
+			this.NsAnnualDayAlarm.MS_Exit_By_Up = true;
+			this.NsAnnualDayAlarm.MS_Is_Negative = false;
+			this.NsAnnualDayAlarm.MS_Last_Control = null;
+			this.NsAnnualDayAlarm.MS_Next_Control = null;
+			this.NsAnnualDayAlarm.Name = "NsAnnualDayAlarm";
+			this.NsAnnualDayAlarm.Size = new System.Drawing.Size(32, 29);
+			this.NsAnnualDayAlarm.TabIndex = 17;
+			this.NsAnnualDayAlarm.Text = "0";
+			this.NsAnnualDayAlarm.TextAlignment = Janus.Windows.GridEX.TextAlignment.Center;
+			this.NsAnnualDayAlarm.TextChanged += new System.EventHandler(this.NsAnnualDayAlarm_TextChanged);
+			// 
+			// NzAnnualAlarm
+			// 
+			this.NzAnnualAlarm.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+			this.NzAnnualAlarm.BackColor = System.Drawing.Color.Transparent;
+			this.NzAnnualAlarm.Cursor = System.Windows.Forms.Cursors.Hand;
+			this.NzAnnualAlarm.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
+			this.NzAnnualAlarm.FormatStyle.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
+			this.NzAnnualAlarm.Location = new System.Drawing.Point(143, 267);
+			this.NzAnnualAlarm.Margin = new System.Windows.Forms.Padding(7, 21, 7, 21);
+			this.NzAnnualAlarm.MS_BorderColor = System.Drawing.Color.RoyalBlue;
+			this.NzAnnualAlarm.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
+			this.NzAnnualAlarm.MS_Change_Border_Color_On_Enter = true;
+			this.NzAnnualAlarm.MS_Change_Color_On_Checked = true;
+			this.NzAnnualAlarm.MS_Change_Color_On_Enter = true;
+			this.NzAnnualAlarm.MS_Checked_Color = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
+			this.NzAnnualAlarm.MS_Enter_Border_Color = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
+			this.NzAnnualAlarm.MS_Enter_Color = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+			this.NzAnnualAlarm.MS_Exit_By_Down = true;
+			this.NzAnnualAlarm.MS_Exit_By_Enter = true;
+			this.NzAnnualAlarm.MS_Exit_By_Up = true;
+			this.NzAnnualAlarm.MS_Last_Control = null;
+			this.NzAnnualAlarm.MS_Next_Control = null;
+			this.NzAnnualAlarm.MS_UnChecked_Color = System.Drawing.Color.Transparent;
+			this.NzAnnualAlarm.Name = "NzAnnualAlarm";
+			this.NzAnnualAlarm.ShowFocusRectangle = false;
+			this.NzAnnualAlarm.Size = new System.Drawing.Size(451, 29);
+			this.NzAnnualAlarm.TabIndex = 16;
+			this.NzAnnualAlarm.TabStop = false;
+			this.NzAnnualAlarm.Text = "  اقساط را برای سال آینده  یادآوری کن           روز قبل از سررسید هشدار صادر شود." +
+    "";
+			this.NzAnnualAlarm.ToolTipText = "تولید خودکار شماره سریال";
+			this.NzAnnualAlarm.VisualStyle = Janus.Windows.UI.VisualStyle.Office2003;
+			this.NzAnnualAlarm.CheckedChanged += new System.EventHandler(this.NzAnnualAlarm_CheckedChanged);
 			// 
 			// NsAutoSerial
 			// 
-			this.NsAutoSerial.Anchor = System.Windows.Forms.AnchorStyles.Top;
+			this.NsAutoSerial.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
 			this.NsAutoSerial.BackColor = System.Drawing.Color.Transparent;
 			this.NsAutoSerial.CheckAlign = System.Drawing.ContentAlignment.MiddleCenter;
 			this.NsAutoSerial.Cursor = System.Windows.Forms.Cursors.Hand;
 			this.NsAutoSerial.FormatStyle.Font = new System.Drawing.Font("IRANSans(Small) Medium", 12F);
-			this.NsAutoSerial.Location = new System.Drawing.Point(526, 31);
+			this.NsAutoSerial.Location = new System.Drawing.Point(521, 31);
 			this.NsAutoSerial.Margin = new System.Windows.Forms.Padding(7, 21, 7, 21);
 			this.NsAutoSerial.MS_BorderColor = System.Drawing.Color.RoyalBlue;
 			this.NsAutoSerial.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
@@ -220,6 +302,7 @@
 			// 
 			// panel1
 			// 
+			this.panel1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
 			this.panel1.Controls.Add(this.NsLastDay);
 			this.panel1.Controls.Add(this.NsRoundLast);
 			this.panel1.Controls.Add(this.NsRoundFirst);
@@ -233,9 +316,9 @@
 			this.panel1.Controls.Add(this.label12);
 			this.panel1.Controls.Add(this.label17);
 			this.panel1.Controls.Add(this.label11);
-			this.panel1.Location = new System.Drawing.Point(15, 67);
+			this.panel1.Location = new System.Drawing.Point(16, 76);
 			this.panel1.Name = "panel1";
-			this.panel1.Size = new System.Drawing.Size(395, 201);
+			this.panel1.Size = new System.Drawing.Size(395, 178);
 			this.panel1.TabIndex = 10;
 			this.panel1.TabStop = true;
 			// 
@@ -244,7 +327,7 @@
 			this.NsLastDay.Anchor = System.Windows.Forms.AnchorStyles.Top;
 			this.NsLastDay.BackColor = System.Drawing.Color.Transparent;
 			this.NsLastDay.Cursor = System.Windows.Forms.Cursors.Hand;
-			this.NsLastDay.Location = new System.Drawing.Point(5, 52);
+			this.NsLastDay.Location = new System.Drawing.Point(5, 44);
 			this.NsLastDay.Margin = new System.Windows.Forms.Padding(7, 21, 7, 21);
 			this.NsLastDay.MS_BorderColor = System.Drawing.Color.Transparent;
 			this.NsLastDay.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
@@ -276,7 +359,7 @@
 			this.NsRoundLast.FormatStyle.Alpha = 70;
 			this.NsRoundLast.FormatStyle.BackColor = System.Drawing.Color.SkyBlue;
 			this.NsRoundLast.FormatStyle.BackColorAlphaMode = Janus.Windows.UI.AlphaMode.UseAlpha;
-			this.NsRoundLast.Location = new System.Drawing.Point(62, 157);
+			this.NsRoundLast.Location = new System.Drawing.Point(62, 149);
 			this.NsRoundLast.MS_BorderColor = System.Drawing.Color.Empty;
 			this.NsRoundLast.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
 			this.NsRoundLast.MS_Change_Border_Color_On_Enter = true;
@@ -294,19 +377,20 @@
 			this.NsRoundLast.Name = "NsRoundLast";
 			this.NsRoundLast.ShowFocusRectangle = false;
 			this.NsRoundLast.Size = new System.Drawing.Size(109, 23);
-			this.NsRoundLast.TabIndex = 783;
+			this.NsRoundLast.TabIndex = 5;
 			this.NsRoundLast.TabStop = true;
 			this.NsRoundLast.Text = " در آخرین قسط";
 			// 
 			// NsRoundFirst
 			// 
 			this.NsRoundFirst.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+			this.NsRoundFirst.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
 			this.NsRoundFirst.Checked = true;
 			this.NsRoundFirst.Cursor = System.Windows.Forms.Cursors.Hand;
 			this.NsRoundFirst.FormatStyle.Alpha = 70;
 			this.NsRoundFirst.FormatStyle.BackColor = System.Drawing.Color.SkyBlue;
 			this.NsRoundFirst.FormatStyle.BackColorAlphaMode = Janus.Windows.UI.AlphaMode.UseAlpha;
-			this.NsRoundFirst.Location = new System.Drawing.Point(177, 157);
+			this.NsRoundFirst.Location = new System.Drawing.Point(177, 149);
 			this.NsRoundFirst.MS_BorderColor = System.Drawing.Color.Empty;
 			this.NsRoundFirst.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
 			this.NsRoundFirst.MS_Change_Border_Color_On_Enter = true;
@@ -324,7 +408,7 @@
 			this.NsRoundFirst.Name = "NsRoundFirst";
 			this.NsRoundFirst.ShowFocusRectangle = false;
 			this.NsRoundFirst.Size = new System.Drawing.Size(109, 23);
-			this.NsRoundFirst.TabIndex = 782;
+			this.NsRoundFirst.TabIndex = 4;
 			this.NsRoundFirst.TabStop = true;
 			this.NsRoundFirst.Text = " در اولین قسط";
 			this.NsRoundFirst.CheckedChanged += new System.EventHandler(this.NsIsOffPercent_CheckedChanged);
@@ -336,7 +420,7 @@
 			this.NsRoundMablaq.Cursor = System.Windows.Forms.Cursors.Hand;
 			this.NsRoundMablaq.DigitGroup = false;
 			this.NsRoundMablaq.Font = new System.Drawing.Font("IRANSans(Small)", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(178)));
-			this.NsRoundMablaq.Location = new System.Drawing.Point(229, 122);
+			this.NsRoundMablaq.Location = new System.Drawing.Point(229, 114);
 			this.NsRoundMablaq.MaxLength = 4;
 			this.NsRoundMablaq.Mode = MS_Control.Controls.MS_NumericTextBox.TextBoxMode.IntNumber;
 			this.NsRoundMablaq.MS_BorderColor = System.Drawing.Color.SteelBlue;
@@ -353,7 +437,7 @@
 			this.NsRoundMablaq.MS_Next_Control = null;
 			this.NsRoundMablaq.Name = "NsRoundMablaq";
 			this.NsRoundMablaq.Size = new System.Drawing.Size(57, 29);
-			this.NsRoundMablaq.TabIndex = 781;
+			this.NsRoundMablaq.TabIndex = 3;
 			this.NsRoundMablaq.Text = "3";
 			this.NsRoundMablaq.TextAlignment = Janus.Windows.GridEX.TextAlignment.Center;
 			this.NsRoundMablaq.VisualStyle = Janus.Windows.GridEX.VisualStyle.Office2007;
@@ -366,7 +450,7 @@
 			this.NsDoreQest.Cursor = System.Windows.Forms.Cursors.Hand;
 			this.NsDoreQest.DigitGroup = false;
 			this.NsDoreQest.Font = new System.Drawing.Font("IRANSans(Small)", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(178)));
-			this.NsDoreQest.Location = new System.Drawing.Point(228, 18);
+			this.NsDoreQest.Location = new System.Drawing.Point(228, 10);
 			this.NsDoreQest.MaxLength = 4;
 			this.NsDoreQest.Mode = MS_Control.Controls.MS_NumericTextBox.TextBoxMode.IntNumber;
 			this.NsDoreQest.MS_BorderColor = System.Drawing.Color.SteelBlue;
@@ -383,7 +467,7 @@
 			this.NsDoreQest.MS_Next_Control = null;
 			this.NsDoreQest.Name = "NsDoreQest";
 			this.NsDoreQest.Size = new System.Drawing.Size(57, 29);
-			this.NsDoreQest.TabIndex = 778;
+			this.NsDoreQest.TabIndex = 0;
 			this.NsDoreQest.Text = "30";
 			this.NsDoreQest.TextAlignment = Janus.Windows.GridEX.TextAlignment.Center;
 			this.NsDoreQest.VisualStyle = Janus.Windows.GridEX.VisualStyle.Office2007;
@@ -396,7 +480,7 @@
 			this.NsTedadAqsat.Cursor = System.Windows.Forms.Cursors.Hand;
 			this.NsTedadAqsat.DigitGroup = false;
 			this.NsTedadAqsat.Font = new System.Drawing.Font("IRANSans(Small)", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(178)));
-			this.NsTedadAqsat.Location = new System.Drawing.Point(228, 87);
+			this.NsTedadAqsat.Location = new System.Drawing.Point(228, 79);
 			this.NsTedadAqsat.MaxLength = 4;
 			this.NsTedadAqsat.Mode = MS_Control.Controls.MS_NumericTextBox.TextBoxMode.IntNumber;
 			this.NsTedadAqsat.MS_BorderColor = System.Drawing.Color.SteelBlue;
@@ -413,7 +497,7 @@
 			this.NsTedadAqsat.MS_Next_Control = null;
 			this.NsTedadAqsat.Name = "NsTedadAqsat";
 			this.NsTedadAqsat.Size = new System.Drawing.Size(58, 29);
-			this.NsTedadAqsat.TabIndex = 780;
+			this.NsTedadAqsat.TabIndex = 2;
 			this.NsTedadAqsat.TextAlignment = Janus.Windows.GridEX.TextAlignment.Center;
 			this.NsTedadAqsat.VisualStyle = Janus.Windows.GridEX.VisualStyle.Office2007;
 			this.NsTedadAqsat.TextChanged += new System.EventHandler(this.NsRoundMablaq_TextChanged);
@@ -429,7 +513,7 @@
 			this.NsStartDate.Cursor = System.Windows.Forms.Cursors.IBeam;
 			this.NsStartDate.DropSize = new System.Drawing.Size(0, 0);
 			this.NsStartDate.Font = new System.Drawing.Font("IRANSans(Small)", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(178)));
-			this.NsStartDate.Location = new System.Drawing.Point(177, 52);
+			this.NsStartDate.Location = new System.Drawing.Point(177, 44);
 			this.NsStartDate.MinimumSize = new System.Drawing.Size(107, 29);
 			this.NsStartDate.MS_BorderColor = System.Drawing.Color.SteelBlue;
 			this.NsStartDate.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
@@ -448,7 +532,7 @@
 			this.NsStartDate.ReadOnly = false;
 			this.NsStartDate.RightToLeft = System.Windows.Forms.RightToLeft.No;
 			this.NsStartDate.Size = new System.Drawing.Size(109, 29);
-			this.NsStartDate.TabIndex = 779;
+			this.NsStartDate.TabIndex = 1;
 			this.NsStartDate.Text = "//";
 			this.NsStartDate.TextChanged += new System.EventHandler(this.NsStartDate_TextChanged);
 			// 
@@ -458,7 +542,7 @@
 			this.label18.AutoSize = true;
 			this.label18.BackColor = System.Drawing.Color.Transparent;
 			this.label18.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.label18.Location = new System.Drawing.Point(293, 125);
+			this.label18.Location = new System.Drawing.Point(293, 117);
 			this.label18.Name = "label18";
 			this.label18.Size = new System.Drawing.Size(96, 23);
 			this.label18.TabIndex = 784;
@@ -470,7 +554,7 @@
 			this.label15.AutoSize = true;
 			this.label15.BackColor = System.Drawing.Color.Transparent;
 			this.label15.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.label15.Location = new System.Drawing.Point(291, 157);
+			this.label15.Location = new System.Drawing.Point(291, 149);
 			this.label15.Name = "label15";
 			this.label15.Size = new System.Drawing.Size(65, 23);
 			this.label15.TabIndex = 785;
@@ -482,7 +566,7 @@
 			this.label14.AutoSize = true;
 			this.label14.BackColor = System.Drawing.Color.Transparent;
 			this.label14.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.label14.Location = new System.Drawing.Point(291, 90);
+			this.label14.Location = new System.Drawing.Point(291, 82);
 			this.label14.Name = "label14";
 			this.label14.Size = new System.Drawing.Size(80, 23);
 			this.label14.TabIndex = 786;
@@ -494,7 +578,7 @@
 			this.label12.AutoSize = true;
 			this.label12.BackColor = System.Drawing.Color.Transparent;
 			this.label12.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.label12.Location = new System.Drawing.Point(291, 55);
+			this.label12.Location = new System.Drawing.Point(291, 47);
 			this.label12.Name = "label12";
 			this.label12.Size = new System.Drawing.Size(78, 23);
 			this.label12.TabIndex = 787;
@@ -506,7 +590,7 @@
 			this.label17.AutoSize = true;
 			this.label17.BackColor = System.Drawing.Color.Transparent;
 			this.label17.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.label17.Location = new System.Drawing.Point(196, 21);
+			this.label17.Location = new System.Drawing.Point(196, 13);
 			this.label17.Name = "label17";
 			this.label17.Size = new System.Drawing.Size(34, 23);
 			this.label17.TabIndex = 788;
@@ -518,7 +602,7 @@
 			this.label11.AutoSize = true;
 			this.label11.BackColor = System.Drawing.Color.Transparent;
 			this.label11.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.label11.Location = new System.Drawing.Point(291, 21);
+			this.label11.Location = new System.Drawing.Point(291, 13);
 			this.label11.Name = "label11";
 			this.label11.Size = new System.Drawing.Size(39, 23);
 			this.label11.TabIndex = 789;
@@ -530,7 +614,7 @@
 			this.NsKind.ComboStyle = Janus.Windows.EditControls.ComboStyle.DropDownList;
 			this.NsKind.Cursor = System.Windows.Forms.Cursors.Hand;
 			this.NsKind.Font = new System.Drawing.Font("IRANSans(Small) Medium", 13F);
-			this.NsKind.Location = new System.Drawing.Point(547, 31);
+			this.NsKind.Location = new System.Drawing.Point(542, 31);
 			this.NsKind.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.NsKind.MaxDropDownItems = 15;
 			this.NsKind.MS_BorderColor = System.Drawing.Color.SteelBlue;
@@ -554,14 +638,14 @@
 			// 
 			this.nzRemainZamen.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
 			this.nzRemainZamen.Font = new System.Drawing.Font("IRANSans(Small)", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.nzRemainZamen.Location = new System.Drawing.Point(273, 272);
+			this.nzRemainZamen.Location = new System.Drawing.Point(268, 301);
 			this.nzRemainZamen.MS_BorderColor = System.Drawing.Color.SteelBlue;
 			this.nzRemainZamen.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
 			this.nzRemainZamen.MS_Color_End = System.Drawing.Color.Empty;
 			this.nzRemainZamen.MS_Color_Start = System.Drawing.Color.Empty;
 			this.nzRemainZamen.Name = "nzRemainZamen";
 			this.nzRemainZamen.Size = new System.Drawing.Size(126, 29);
-			this.nzRemainZamen.TabIndex = 853;
+			this.nzRemainZamen.TabIndex = 1;
 			this.nzRemainZamen.Text = "0";
 			this.nzRemainZamen.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
 			// 
@@ -571,7 +655,7 @@
 			this.NsZamen.ButtonStyle = Janus.Windows.GridEX.EditControls.EditButtonStyle.DownArrow;
 			this.NsZamen.DropSize = new System.Drawing.Size(197, 29);
 			this.NsZamen.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.NsZamen.Location = new System.Drawing.Point(402, 272);
+			this.NsZamen.Location = new System.Drawing.Point(397, 301);
 			this.NsZamen.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
 			this.NsZamen.MS_Auto_Popup = false;
 			this.NsZamen.MS_BorderColor = System.Drawing.Color.SteelBlue;
@@ -592,7 +676,7 @@
 			this.NsZamen.Office2007CustomColor = System.Drawing.Color.SkyBlue;
 			this.NsZamen.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
 			this.NsZamen.Size = new System.Drawing.Size(197, 29);
-			this.NsZamen.TabIndex = 16;
+			this.NsZamen.TabIndex = 18;
 			this.NsZamen.VisualStyle = Janus.Windows.GridEX.VisualStyle.Office2007;
 			this.NsZamen.MS_On_Row_Selected += new System.EventHandler<MS_Control.TSDD.On_Selected>(this.NsZamen_MS_On_Row_Selected);
 			// 
@@ -602,7 +686,7 @@
 			this.label9.AutoSize = true;
 			this.label9.BackColor = System.Drawing.Color.Transparent;
 			this.label9.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.label9.Location = new System.Drawing.Point(602, 275);
+			this.label9.Location = new System.Drawing.Point(597, 304);
 			this.label9.Name = "label9";
 			this.label9.Size = new System.Drawing.Size(54, 23);
 			this.label9.TabIndex = 851;
@@ -613,7 +697,7 @@
 			this.NsSharh.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
 			this.NsSharh.Cursor = System.Windows.Forms.Cursors.Hand;
-			this.NsSharh.Location = new System.Drawing.Point(6, 306);
+			this.NsSharh.Location = new System.Drawing.Point(6, 335);
 			this.NsSharh.MaxLength = 200;
 			this.NsSharh.MS_BorderColor = System.Drawing.Color.SteelBlue;
 			this.NsSharh.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
@@ -627,15 +711,15 @@
 			this.NsSharh.MS_Last_Control = null;
 			this.NsSharh.MS_Next_Control = null;
 			this.NsSharh.Name = "NsSharh";
-			this.NsSharh.Size = new System.Drawing.Size(593, 27);
-			this.NsSharh.TabIndex = 17;
+			this.NsSharh.Size = new System.Drawing.Size(588, 27);
+			this.NsSharh.TabIndex = 19;
 			// 
 			// NsMablaqFinalAqsat
 			// 
 			this.NsMablaqFinalAqsat.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
 			this.NsMablaqFinalAqsat.BackColor = System.Drawing.Color.Lavender;
 			this.NsMablaqFinalAqsat.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.NsMablaqFinalAqsat.Location = new System.Drawing.Point(474, 224);
+			this.NsMablaqFinalAqsat.Location = new System.Drawing.Point(469, 224);
 			this.NsMablaqFinalAqsat.MS_BorderColor = System.Drawing.Color.SteelBlue;
 			this.NsMablaqFinalAqsat.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
 			this.NsMablaqFinalAqsat.MS_Change_Border_Color_On_Enter = true;
@@ -660,7 +744,7 @@
 			this.NsMablaqSoud.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
 			this.NsMablaqSoud.BackColor = System.Drawing.Color.White;
 			this.NsMablaqSoud.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.NsMablaqSoud.Location = new System.Drawing.Point(474, 189);
+			this.NsMablaqSoud.Location = new System.Drawing.Point(469, 189);
 			this.NsMablaqSoud.MS_BorderColor = System.Drawing.Color.SteelBlue;
 			this.NsMablaqSoud.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
 			this.NsMablaqSoud.MS_Change_Border_Color_On_Enter = true;
@@ -685,7 +769,7 @@
 			this.NsDarsadSud.ButtonFont = new System.Drawing.Font("IRANSans(Small)", 13F, System.Drawing.FontStyle.Bold);
 			this.NsDarsadSud.DigitGroup = false;
 			this.NsDarsadSud.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.NsDarsadSud.Location = new System.Drawing.Point(425, 189);
+			this.NsDarsadSud.Location = new System.Drawing.Point(420, 189);
 			this.NsDarsadSud.MaxLength = 3;
 			this.NsDarsadSud.MS_BorderColor = System.Drawing.Color.SteelBlue;
 			this.NsDarsadSud.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
@@ -710,7 +794,7 @@
 			this.NsMablaqMandeAqsat.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
 			this.NsMablaqMandeAqsat.BackColor = System.Drawing.Color.Lavender;
 			this.NsMablaqMandeAqsat.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.NsMablaqMandeAqsat.Location = new System.Drawing.Point(474, 154);
+			this.NsMablaqMandeAqsat.Location = new System.Drawing.Point(469, 154);
 			this.NsMablaqMandeAqsat.MS_BorderColor = System.Drawing.Color.SteelBlue;
 			this.NsMablaqMandeAqsat.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
 			this.NsMablaqMandeAqsat.MS_Change_Border_Color_On_Enter = true;
@@ -734,7 +818,7 @@
 			// 
 			this.NsMablaqPishpardaxt.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
 			this.NsMablaqPishpardaxt.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.NsMablaqPishpardaxt.Location = new System.Drawing.Point(474, 119);
+			this.NsMablaqPishpardaxt.Location = new System.Drawing.Point(469, 119);
 			this.NsMablaqPishpardaxt.MS_BorderColor = System.Drawing.Color.SteelBlue;
 			this.NsMablaqPishpardaxt.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
 			this.NsMablaqPishpardaxt.MS_Change_Border_Color_On_Enter = true;
@@ -757,7 +841,7 @@
 			// 
 			this.NsMablaqAqsat.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
 			this.NsMablaqAqsat.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.NsMablaqAqsat.Location = new System.Drawing.Point(474, 85);
+			this.NsMablaqAqsat.Location = new System.Drawing.Point(469, 85);
 			this.NsMablaqAqsat.MS_BorderColor = System.Drawing.Color.SteelBlue;
 			this.NsMablaqAqsat.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
 			this.NsMablaqAqsat.MS_Change_Border_Color_On_Enter = true;
@@ -782,7 +866,7 @@
 			this.label19.AutoSize = true;
 			this.label19.BackColor = System.Drawing.Color.Transparent;
 			this.label19.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.label19.Location = new System.Drawing.Point(602, 308);
+			this.label19.Location = new System.Drawing.Point(597, 337);
 			this.label19.Name = "label19";
 			this.label19.Size = new System.Drawing.Size(68, 23);
 			this.label19.TabIndex = 777;
@@ -794,7 +878,7 @@
 			this.label10.AutoSize = true;
 			this.label10.BackColor = System.Drawing.Color.Transparent;
 			this.label10.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.label10.Location = new System.Drawing.Point(602, 227);
+			this.label10.Location = new System.Drawing.Point(597, 227);
 			this.label10.Name = "label10";
 			this.label10.Size = new System.Drawing.Size(108, 23);
 			this.label10.TabIndex = 777;
@@ -806,7 +890,7 @@
 			this.label7.AutoSize = true;
 			this.label7.BackColor = System.Drawing.Color.Transparent;
 			this.label7.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.label7.Location = new System.Drawing.Point(602, 192);
+			this.label7.Location = new System.Drawing.Point(597, 192);
 			this.label7.Name = "label7";
 			this.label7.Size = new System.Drawing.Size(107, 23);
 			this.label7.TabIndex = 777;
@@ -818,7 +902,7 @@
 			this.label6.AutoSize = true;
 			this.label6.BackColor = System.Drawing.Color.Transparent;
 			this.label6.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.label6.Location = new System.Drawing.Point(602, 157);
+			this.label6.Location = new System.Drawing.Point(597, 157);
 			this.label6.Name = "label6";
 			this.label6.Size = new System.Drawing.Size(104, 23);
 			this.label6.TabIndex = 777;
@@ -830,7 +914,7 @@
 			this.label5.AutoSize = true;
 			this.label5.BackColor = System.Drawing.Color.Transparent;
 			this.label5.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.label5.Location = new System.Drawing.Point(602, 122);
+			this.label5.Location = new System.Drawing.Point(597, 122);
 			this.label5.Name = "label5";
 			this.label5.Size = new System.Drawing.Size(92, 23);
 			this.label5.TabIndex = 777;
@@ -842,7 +926,7 @@
 			this.label3.AutoSize = true;
 			this.label3.BackColor = System.Drawing.Color.Transparent;
 			this.label3.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.label3.Location = new System.Drawing.Point(602, 88);
+			this.label3.Location = new System.Drawing.Point(597, 88);
 			this.label3.Name = "label3";
 			this.label3.Size = new System.Drawing.Size(63, 23);
 			this.label3.TabIndex = 777;
@@ -852,7 +936,7 @@
 			// 
 			this.NzCustomerRemain.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
 			this.NzCustomerRemain.Font = new System.Drawing.Font("IRANSans(Small)", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.NzCustomerRemain.Location = new System.Drawing.Point(15, 31);
+			this.NzCustomerRemain.Location = new System.Drawing.Point(10, 31);
 			this.NzCustomerRemain.MS_BorderColor = System.Drawing.Color.SteelBlue;
 			this.NzCustomerRemain.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
 			this.NzCustomerRemain.MS_Color_End = System.Drawing.Color.Empty;
@@ -869,7 +953,7 @@
 			this.label4.AutoSize = true;
 			this.label4.BackColor = System.Drawing.Color.Transparent;
 			this.label4.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.label4.Location = new System.Drawing.Point(26, 7);
+			this.label4.Location = new System.Drawing.Point(21, 7);
 			this.label4.Name = "label4";
 			this.label4.Size = new System.Drawing.Size(98, 23);
 			this.label4.TabIndex = 773;
@@ -887,7 +971,7 @@
 			this.NzTarikh.Cursor = System.Windows.Forms.Cursors.IBeam;
 			this.NzTarikh.DropSize = new System.Drawing.Size(0, 0);
 			this.NzTarikh.Font = new System.Drawing.Font("IRANSans(Small)", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(178)));
-			this.NzTarikh.Location = new System.Drawing.Point(338, 31);
+			this.NzTarikh.Location = new System.Drawing.Point(333, 31);
 			this.NzTarikh.MinimumSize = new System.Drawing.Size(107, 29);
 			this.NzTarikh.MS_BorderColor = System.Drawing.Color.SteelBlue;
 			this.NzTarikh.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
@@ -915,7 +999,7 @@
 			this.label8.AutoSize = true;
 			this.label8.BackColor = System.Drawing.Color.Transparent;
 			this.label8.Font = new System.Drawing.Font("IRANSans(Small)", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(178)));
-			this.label8.Location = new System.Drawing.Point(358, 7);
+			this.label8.Location = new System.Drawing.Point(353, 7);
 			this.label8.Name = "label8";
 			this.label8.Size = new System.Drawing.Size(70, 23);
 			this.label8.TabIndex = 772;
@@ -928,7 +1012,7 @@
 			this.NzSerial.Cursor = System.Windows.Forms.Cursors.Hand;
 			this.NzSerial.DigitGroup = false;
 			this.NzSerial.Font = new System.Drawing.Font("IRANSans(Small)", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(178)));
-			this.NzSerial.Location = new System.Drawing.Point(448, 31);
+			this.NzSerial.Location = new System.Drawing.Point(443, 31);
 			this.NzSerial.MaxLength = 0;
 			this.NzSerial.Mode = MS_Control.Controls.MS_NumericTextBox.TextBoxMode.IntNumber;
 			this.NzSerial.MS_BorderColor = System.Drawing.Color.SteelBlue;
@@ -955,7 +1039,7 @@
 			this.label1.AutoSize = true;
 			this.label1.BackColor = System.Drawing.Color.Transparent;
 			this.label1.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.label1.Location = new System.Drawing.Point(479, 7);
+			this.label1.Location = new System.Drawing.Point(474, 7);
 			this.label1.Name = "label1";
 			this.label1.Size = new System.Drawing.Size(41, 23);
 			this.label1.TabIndex = 770;
@@ -967,7 +1051,7 @@
 			this.NzCustomer.ButtonStyle = Janus.Windows.GridEX.EditControls.EditButtonStyle.DownArrow;
 			this.NzCustomer.DropSize = new System.Drawing.Size(197, 29);
 			this.NzCustomer.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.NzCustomer.Location = new System.Drawing.Point(139, 31);
+			this.NzCustomer.Location = new System.Drawing.Point(134, 31);
 			this.NzCustomer.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
 			this.NzCustomer.MS_Auto_Popup = false;
 			this.NzCustomer.MS_BorderColor = System.Drawing.Color.SteelBlue;
@@ -998,7 +1082,7 @@
 			this.NzCustomerLable.AutoSize = true;
 			this.NzCustomerLable.BackColor = System.Drawing.Color.Transparent;
 			this.NzCustomerLable.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.NzCustomerLable.Location = new System.Drawing.Point(211, 7);
+			this.NzCustomerLable.Location = new System.Drawing.Point(206, 7);
 			this.NzCustomerLable.Name = "NzCustomerLable";
 			this.NzCustomerLable.Size = new System.Drawing.Size(49, 23);
 			this.NzCustomerLable.TabIndex = 771;
@@ -1010,7 +1094,7 @@
 			this.label2.AutoSize = true;
 			this.label2.BackColor = System.Drawing.Color.Transparent;
 			this.label2.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.label2.Location = new System.Drawing.Point(601, 7);
+			this.label2.Location = new System.Drawing.Point(596, 7);
 			this.label2.Name = "label2";
 			this.label2.Size = new System.Drawing.Size(59, 23);
 			this.label2.TabIndex = 776;
@@ -1023,7 +1107,7 @@
 			this.label16.AutoSize = true;
 			this.label16.BackColor = System.Drawing.Color.Transparent;
 			this.label16.Font = new System.Drawing.Font("IRANSans(Small)", 16F);
-			this.label16.Location = new System.Drawing.Point(454, 191);
+			this.label16.Location = new System.Drawing.Point(449, 191);
 			this.label16.Name = "label16";
 			this.label16.Size = new System.Drawing.Size(24, 28);
 			this.label16.TabIndex = 782;
@@ -1067,7 +1151,7 @@
 			NsGridRizAdd_Layout_0.LayoutString = resources.GetString("NsGridRizAdd_Layout_0.LayoutString");
 			this.NsGridRizAdd.Layouts.AddRange(new Janus.Windows.GridEX.GridEXLayout[] {
             NsGridRizAdd_Layout_0});
-			this.NsGridRizAdd.Location = new System.Drawing.Point(0, 353);
+			this.NsGridRizAdd.Location = new System.Drawing.Point(0, 383);
 			this.NsGridRizAdd.Name = "NsGridRizAdd";
 			this.NsGridRizAdd.NewRowPosition = Janus.Windows.GridEX.NewRowPosition.BottomRow;
 			this.NsGridRizAdd.Office2007ColorScheme = Janus.Windows.GridEX.Office2007ColorScheme.Custom;
@@ -1078,7 +1162,7 @@
 			this.NsGridRizAdd.SelectedFormatStyle.ForeColor = System.Drawing.Color.Black;
 			this.NsGridRizAdd.SelectedInactiveFormatStyle.BackColor = System.Drawing.Color.White;
 			this.NsGridRizAdd.SelectOnExpand = false;
-			this.NsGridRizAdd.Size = new System.Drawing.Size(727, 233);
+			this.NsGridRizAdd.Size = new System.Drawing.Size(722, 299);
 			this.NsGridRizAdd.TabIndex = 1;
 			this.NsGridRizAdd.TotalRow = Janus.Windows.GridEX.InheritableBoolean.True;
 			this.NsGridRizAdd.TotalRowFormatStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
@@ -1140,7 +1224,7 @@
 			NsGridEdit_Layout_0.LayoutString = resources.GetString("NsGridEdit_Layout_0.LayoutString");
 			this.NsGridEdit.Layouts.AddRange(new Janus.Windows.GridEX.GridEXLayout[] {
             NsGridEdit_Layout_0});
-			this.NsGridEdit.Location = new System.Drawing.Point(0, 353);
+			this.NsGridEdit.Location = new System.Drawing.Point(0, 383);
 			this.NsGridEdit.Name = "NsGridEdit";
 			this.NsGridEdit.NewRowPosition = Janus.Windows.GridEX.NewRowPosition.BottomRow;
 			this.NsGridEdit.Office2007ColorScheme = Janus.Windows.GridEX.Office2007ColorScheme.Custom;
@@ -1151,7 +1235,7 @@
 			this.NsGridEdit.SelectedFormatStyle.ForeColor = System.Drawing.Color.Black;
 			this.NsGridEdit.SelectedInactiveFormatStyle.BackColor = System.Drawing.Color.White;
 			this.NsGridEdit.SelectOnExpand = false;
-			this.NsGridEdit.Size = new System.Drawing.Size(727, 233);
+			this.NsGridEdit.Size = new System.Drawing.Size(722, 299);
 			this.NsGridEdit.TabIndex = 2;
 			this.NsGridEdit.TabKeyBehavior = Janus.Windows.GridEX.TabKeyBehavior.ControlNavigation;
 			this.NsGridEdit.TotalRow = Janus.Windows.GridEX.InheritableBoolean.True;
@@ -1204,7 +1288,7 @@
 			this.mS_Tool_Strip1.MS_Color_Start = System.Drawing.Color.AliceBlue;
 			this.mS_Tool_Strip1.Name = "mS_Tool_Strip1";
 			this.mS_Tool_Strip1.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-			this.mS_Tool_Strip1.Size = new System.Drawing.Size(759, 25);
+			this.mS_Tool_Strip1.Size = new System.Drawing.Size(754, 25);
 			this.mS_Tool_Strip1.TabIndex = 861;
 			this.mS_Tool_Strip1.Text = "mS_Tool_Strip1";
 			// 
@@ -1265,7 +1349,7 @@
 			// Form_Aqsat_Jadid
 			// 
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
-			this.ClientSize = new System.Drawing.Size(759, 613);
+			this.ClientSize = new System.Drawing.Size(754, 709);
 			this.Controls.Add(this.Tab_Control_Main);
 			this.Controls.Add(this.mS_Tool_Strip1);
 			this.Font = new System.Drawing.Font("IRANSans(Small) Medium", 12F);
@@ -1348,5 +1432,8 @@
         private MS_Control.Controls.MS_GridX NsGridEdit;
 		private MS_Control.Controls.MS_CheckBox NsLastDay;
 		private MS_Control.Controls.MS_CheckBox NsAutoSerial;
+		private MS_Control.Controls.MS_CheckBox NzAnnualAlarm;
+		private MS_Control.Controls.MS_NumericTextBox NsAnnualDayAlarm;
+		private System.Windows.Forms.Label NsAnnualDateLabel;
 	}
 }
