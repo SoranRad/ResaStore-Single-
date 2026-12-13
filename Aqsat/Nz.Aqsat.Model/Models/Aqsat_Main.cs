@@ -33,8 +33,10 @@ namespace Nz.Aqsat.Model.Models
 		public byte					TedadAqsat					{ get; set; }
 		public string				Sharh						{ get; set; }
 		public bool					IsTasvie					{ get; set; }
+		public bool					AnnualRemember				{ get; set; }
+		public byte					AnnualRememberDay			{ get; set; }
 
-		public virtual Aqsat_Kind AqsatKind				{ get; set; }
+		public virtual Aqsat_Kind				AqsatKind		{ get; set; }
 		public virtual ICollection<Aqsat_Riz>	AqsatRizs		{ get; set; }
 
 	}

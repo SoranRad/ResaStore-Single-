@@ -13,7 +13,7 @@ namespace Nz.Bar.DataLayer.Context
     {
         public AqsatContext Create()
         {
-            ConnectionManager.ConStr = @"Server=.\sqlentr;Database=DB_NzResaaStore;User Id=sa;Password=123456;MultipleActiveResultSets=True;Persist Security Info = True;MultipleActiveResultSets=true;App=NzResaaStore;";
+            ConnectionManager.ConStr = @"Server=.\sqlentr;Database=DB_NzResaaStore_Single;User Id=sa;Password=123456;MultipleActiveResultSets=True;Persist Security Info = True;MultipleActiveResultSets=true;App=NzResaaStore;";
             return new AqsatContext(ConnectionManager.Create(), true);
         }
     }

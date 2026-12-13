@@ -120,144 +120,128 @@
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
   <data name="NzGridHeads_Layout_0_Reference_0.Instance" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
-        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
-        AAAAAElFTkSuQmCC
+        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
 </value>
   </data>
   <data name="NzGridHeads_Layout_0_Reference_1.Instance" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
-        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAABl0RVh0U29m
-        dHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAAIpSURBVDhPpdNfSJNRGMfxZ2Fed1VgFIEQoUGIYlAX
-        llKBbRCsDBMN1kiHLXUhbivmaqGy6EKMlRjuj5bsX5nzwlbLOVK31ipXCjWW2BSyP1BRJIH82rPG2GAX
-        WQe+vC/veT6Hc/MSgP+K2o8ViuLV/2MiuiAukK1+/4Bf35bWFBu2pDqyo3HlSwy23q41xYYttYq2y398
-        msfTBzZEZ7yp/G5rYnBsyIDIM0/GHs+yYUstlfnNX5cjCIwN4WMsnKpLWY9b13Tw3TPB0NGascezbNiS
-        /OC2c58X5zA5OoDZoBuW7ouJp14lw2OXJRG/p+/xLBu2JKvY0ra8EIb3bj/evQmkuqqRw229gZtX1NCc
-        rc3Y41k2bElalqdeiobgcfQhNDGcKvjICVe3GBOWGkzZ5Zh2KjBtlSJkq8J9w3GwYUsn927SLLwOoE+v
-        wm3dAYybqvHQLMGIoQYOXSlW3w/iZ7QX895mLI7XYeWlBDZtCdiwJXHRho5Y5Anezk3CZ6rNAK/uVOOF
-        qwkBhwyuHiHc14UI2U8g6GgCG7ZUvHl9S3l+bg93Zn+OLzCsxpRTCXf/acyMtGW9QWdVznOeZ0vxlRtv
-        Y7y8xjKBPR34jNVIP9BjPAW/tQHnhevak4btn1WylUi6m2Qm7aHZgcuV/kHtvlFFhcCc7QaKcoHlaJEg
-        KZOLD5CUEl2qK6BO6S7SSwvTDjycONCsLvYYlTvD/L1hDxGX9Rf9+0C/AeaMjSQ6pHpmAAAAAElFTkSu
-        QmCC
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAO+SURBVDhPJZNrTNNXGMbfZJl+YHNbpg7dlkWSLdklW8w2
+        HUOZNyZQO0QmTMq0QOBvxxhlTBDcMAWKZBkCIi1Cymq5DBCBbpVxK1W52NJp7SjlZofc5CZlFghoC89O
+        5odfnvc853mT8+E8BKeN4GIsDDAdYYwT1hirU0wZqzOElQnmTz+dXcxbHiM8YR6DuICP+dLYII4L9OQi
+        GVFHvbnvTvhzXOhBLixwNxct8OOij/lyEUcPcAKeFxcR+BknCvbhMuLCOCHvEz6JBZ+LMNMHPJ4AXDPA
+        vza4Hg0DC2PAyjScDqaPme+yAw6WWXrAYvfgnB7CmZOhIvomxDdmdrAbV4uzUXZRilJZJtTlcijlWSg8
+        nwZVUTaUsp9RpciDIk+KSnZuqLiEuSEThF/si6HoL/1jYR+HoakGA8Y29Bm1sJnbca1GAa2mHDcaq/7H
+        PmrFcM8t9HQ2o7W2FKsPRxEbdiSWTvD3ixfGrOhuvoqVqQEsTvZhftSMC+dOIVcaj/ryPCgLJJix/YW5
+        +yY4Z++hp12D5Yk+hPjsFNNx3q4Ex4gZhsYK9HbUo7ooHTfUhcg5G4U7OhWMrb8iP4ODsVmJWkU6TFr2
+        qjo5Fv4xgDuyO4HCD+1MmrK0wvhnCeyDOgzpK7H2UI9L58KhLklEQVoosk7x4Hqgw4ixAou2FtxukGHy
+        rhpCv3eS6OAHL6c4xzvRVZeNXl0hTI3nYWnLge1WASpyjqG5NBadtaehrz2DjuoktFcmQ1eWhKnbKoT7
+        vJ5CosPbU+1WDYrTv0ZRWjB0lYloUX2LWlko5KnewGwNZk25sOkkmDRkY6wjG7LTB+AcqkbE/o2ptOvN
+        ZzMdg424b1Ci/cpP7BOqsWxTYUD7I0yaOHRVRWJQm4SmohAoJXtgbUiGoToemKiH39uUSe9vofgg7zfy
+        PT0oP/DTF292/yGBoS4RDUUCWJp+AOZ+w1L/BZh/j8NEVybmzQX4Pug1047NlL/Pg+Jp4zO07gWizS8R
+        bQ3nv3dlfrAOa5PX0NcmRasqCtrLQtzVJOB6WRRulsfAWJ+MaH/3s+5s5y03WkduRLSB4fXuq8Tz2iZK
+        Fwf0luVF6wvTDmuC96y/DEcT5q0KWFrS0duShf7ruYg85KHiffg8bWJ7tMntOVrPdNsrG4i/dzuJBHtJ
+        LPSmxEhPOu63VaT6RdArlwToS7JCNMUZX2lzU4L+5nu6i04G7SDfj7YQqyRYpVdZTZ+wuj56Wtk1Vmv0
+        Exb17O4OyxiZ10NYYuoaYplhgt3C5nH6D1Q1jC9qWJ5jAAAAAElFTkSuQmCC
 </value>
   </data>
   <data name="NzGridHeads_Layout_0_Reference_2.Instance" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
-        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAABl0RVh0U29m
-        dHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAAIpSURBVDhPpdNfSJNRGMfxZ2Fed1VgFIEQoUGIYlAX
-        llKBbRCsDBMN1kiHLXUhbivmaqGy6EKMlRjuj5bsX5nzwlbLOVK31ipXCjWW2BSyP1BRJIH82rPG2GAX
-        WQe+vC/veT6Hc/MSgP+K2o8ViuLV/2MiuiAukK1+/4Bf35bWFBu2pDqyo3HlSwy23q41xYYttYq2y398
-        msfTBzZEZ7yp/G5rYnBsyIDIM0/GHs+yYUstlfnNX5cjCIwN4WMsnKpLWY9b13Tw3TPB0NGascezbNiS
-        /OC2c58X5zA5OoDZoBuW7ouJp14lw2OXJRG/p+/xLBu2JKvY0ra8EIb3bj/evQmkuqqRw229gZtX1NCc
-        rc3Y41k2bElalqdeiobgcfQhNDGcKvjICVe3GBOWGkzZ5Zh2KjBtlSJkq8J9w3GwYUsn927SLLwOoE+v
-        wm3dAYybqvHQLMGIoQYOXSlW3w/iZ7QX895mLI7XYeWlBDZtCdiwJXHRho5Y5Anezk3CZ6rNAK/uVOOF
-        qwkBhwyuHiHc14UI2U8g6GgCG7ZUvHl9S3l+bg93Zn+OLzCsxpRTCXf/acyMtGW9QWdVznOeZ0vxlRtv
-        Y7y8xjKBPR34jNVIP9BjPAW/tQHnhevak4btn1WylUi6m2Qm7aHZgcuV/kHtvlFFhcCc7QaKcoHlaJEg
-        KZOLD5CUEl2qK6BO6S7SSwvTDjycONCsLvYYlTvD/L1hDxGX9Rf9+0C/AeaMjSQ6pHpmAAAAAElFTkSu
-        QmCC
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAO+SURBVDhPJZNrTNNXGMbfZJl+YHNbpg7dlkWSLdklW8w2
+        HUOZNyZQO0QmTMq0QOBvxxhlTBDcMAWKZBkCIi1Cymq5DBCBbpVxK1W52NJp7SjlZofc5CZlFghoC89O
+        5odfnvc853mT8+E8BKeN4GIsDDAdYYwT1hirU0wZqzOElQnmTz+dXcxbHiM8YR6DuICP+dLYII4L9OQi
+        GVFHvbnvTvhzXOhBLixwNxct8OOij/lyEUcPcAKeFxcR+BknCvbhMuLCOCHvEz6JBZ+LMNMHPJ4AXDPA
+        vza4Hg0DC2PAyjScDqaPme+yAw6WWXrAYvfgnB7CmZOhIvomxDdmdrAbV4uzUXZRilJZJtTlcijlWSg8
+        nwZVUTaUsp9RpciDIk+KSnZuqLiEuSEThF/si6HoL/1jYR+HoakGA8Y29Bm1sJnbca1GAa2mHDcaq/7H
+        PmrFcM8t9HQ2o7W2FKsPRxEbdiSWTvD3ixfGrOhuvoqVqQEsTvZhftSMC+dOIVcaj/ryPCgLJJix/YW5
+        +yY4Z++hp12D5Yk+hPjsFNNx3q4Ex4gZhsYK9HbUo7ooHTfUhcg5G4U7OhWMrb8iP4ODsVmJWkU6TFr2
+        qjo5Fv4xgDuyO4HCD+1MmrK0wvhnCeyDOgzpK7H2UI9L58KhLklEQVoosk7x4Hqgw4ixAou2FtxukGHy
+        rhpCv3eS6OAHL6c4xzvRVZeNXl0hTI3nYWnLge1WASpyjqG5NBadtaehrz2DjuoktFcmQ1eWhKnbKoT7
+        vJ5CosPbU+1WDYrTv0ZRWjB0lYloUX2LWlko5KnewGwNZk25sOkkmDRkY6wjG7LTB+AcqkbE/o2ptOvN
+        ZzMdg424b1Ci/cpP7BOqsWxTYUD7I0yaOHRVRWJQm4SmohAoJXtgbUiGoToemKiH39uUSe9vofgg7zfy
+        PT0oP/DTF292/yGBoS4RDUUCWJp+AOZ+w1L/BZh/j8NEVybmzQX4Pug1047NlL/Pg+Jp4zO07gWizS8R
+        bQ3nv3dlfrAOa5PX0NcmRasqCtrLQtzVJOB6WRRulsfAWJ+MaH/3s+5s5y03WkduRLSB4fXuq8Tz2iZK
+        Fwf0luVF6wvTDmuC96y/DEcT5q0KWFrS0duShf7ruYg85KHiffg8bWJ7tMntOVrPdNsrG4i/dzuJBHtJ
+        LPSmxEhPOu63VaT6RdArlwToS7JCNMUZX2lzU4L+5nu6i04G7SDfj7YQqyRYpVdZTZ+wuj56Wtk1Vmv0
+        Exb17O4OyxiZ10NYYuoaYplhgt3C5nH6D1Q1jC9qWJ5jAAAAAElFTkSuQmCC
 </value>
   </data>
   <data name="NzGridHeads_Layout_0_Reference_3.Instance" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
-        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        vAAADrwBlbxySQAAA9xJREFUOE8dUgtME1YUPS39l37oB2hXLYMOZFXc5rKAbIGpy0yQTDY1kkDQOXWK
-        AzM+GoR1UCBg2WanYyCjCpZPBSnYItPyM4LT4ZgTmAyHbP4yVMyMwywucPfwJS959753zz33vINAsRo8
-        cCFXy8BV8MECKNXBiFSF4xUEI1keKjj69rstFVGh+QciNX4rASwBB3pRCAQwAQalAWKeCHKtDBwFF9Jg
-        Odg9jBI1lkKClrR0+3aplD57UUVfxph+qEiMNS1lTTR+UkgEWsAPYiiUGjA4sPeQvcCFmuUDWPhsaHD1
-        tKN6/lLGdiqO0FJBpIK2moRPct97LVHBmggZYbb8n1P2k4tYNcNgWAGs+kLrQdntTvvkveP5RL3VNO8s
-        pPKYQPooQkTrzfKcSB2gZmThJ1QDfAWESi0WLwlZoAQdA/h9oKz2QV82zXq30NTX8USeDKJuG3ny0kZi
-        NTL+y4FGCKEAtDomBKQMSAW+QAQ+FxgfcqyfuWad/82dQNPtcXSnLppu1STQ2OFtTx90nXzdLA6CCDpI
-        ucsWRhDjpbAoyCXBLCHE4PcNQb/4Dt6/0rqRHg1soNvuGLrpjKFbjVvoRoN1r5FVBGExDKo17BQDhASH
-        Mf34ULExlCx11efwjPmKaKpnG93xJdGfp9fSZMsm+rUx12dNSeDoWUMlT8++m20JgzMq9DCpdVjQY2a0
-        f8ePbRa65s2g0fbNNOreRHfP5dC9nq8euUr2GQw8LiRMebmei0zbZn+emRUFsGliw80Ilwkw3lN/faqv
-        gkZOp9O/Y1aa6s2kCcbmfFNRsl7MxA3kM68Ax7rzlrfd+HS64+7OfQiV6xe0BCOE/yYHnz6+eoKejB6h
-        kc49NNyVTtcvWV1q9iAiijmU6V3VtfON2ospMzXDq6norNENvVT1HMBZURY4O3GZHv7URveHj9HfEw4a
-        v1JM/Rey/+obPhAH5o8qX+pb3smsx2WeOKo4G30q17lIAE2AP0Ts782L9CvydqTRz10tRLM352b+ONPg
-        cu06b3O8Q67LKc/6H2Z9W3Vx3T+l7avI3rmxYU/pmzyBgXXmMPfJNFzotJKkV8ND5tetjG4f6u5appIC
-        OQUbeLam1PLStoS5vXVm+qJ3LVmca77bVRTPFauYe2TMNGC+P+61h+WX7N6fX/BJiaPySKqr3pVWX+f6
-        uNnjzrQ1l2favHkdhe1pc5+3JI82D5QnHTpqiW91doSZlCuAD7JWcSo7iqMqnYVJTa2VWxvr6zJONnqz
-        ax0eS3WDx2J3n7DYfd9Yys7szzl0Li+z8pT1wzpnzfvOw53LdyeWcP4HqeZ8dzDZqpcAAAAASUVORK5C
-        YII=
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPhSURBVDhPHVJ9UNN1HH7Gfnsfe4ExYDBBGC8haFzZhcKJ
+        Z+Zx1yx6IbMU4aTCqNkdL6kjRAepE8+VAgUEsy025WVrU1SmYqFkSC8gcaioR9Fhop5FXlcHn7553/v+
+        8b37fp7n+TzPg3CJFhw7So0KfJUI4IKg1kQhJSQF6dBjXbBB+OmKnGPWtHjzjmQtfxmAZPARJYmHiJcE
+        6NUxkApkUGqVCFIKII9UATwgVhqONChxdMO7ts0SBX0Yq6EDGQkD+42ZhlQ+EMYpIBNFMELIoVJrAUYO
+        KaCIFkCj5UHNnv8ODqyabm6eHyh5i3YnhlHlY2oqTJD8WfH8UqOKkYiF7BMPikeSOaUMPAUgCwNC2HR/
+        Z13wrycOTUy1VhIFmmjui2ramxFBm5OklJuqLkvR8aFRMgBOxNgFaojVEYhJjgdbD7oQYKLf2jLTV0Gz
+        vgK6YVtJ9NX7DKiOfNsKRpZrlIJF4XEQg33U6hIZjBycWAOhSAYhAxi/3PbCvZHa+auetTTdlU2/tD1N
+        k01GGv246OGdno4nU6U6NhwFOf/x/1eQI9GQDqVMB3mQFBdPucKHA3W/D3Wuo/sXXqXJzgyaOLKMJp2F
+        dM1RszWG0UVgIfShaxDEywIWRiZCyBwMFYQ8Mu6ngN33c6+Fbp0toqnAS3TLm0PX3Xk06qzo3f2GkaeD
+        DGqBnu3OriyOxaXSI0ETzawE7o58/ealjp007NtKVzzraaQrj6ZOl9NvZ2z33DXboqM5jkXObNdxMFnX
+        y7lFbCiEZZeZtBhJCgnGzzjHbp47QMPeEvp71EITARNdZWrOt1te04mBSK0IPOZ8a8C8pOta6W3vVHEF
+        DMoFrC5glrDcrw88fPCjk/4YPkzD/hIaOv4OjX1b4w5l8hgHVAagsaf4qZaLG+82DT1Lu07GdSOKBc9K
+        DGedVfvX+CDNDHno9uU2uj/eSmPfWajvm/Lpc99XrkAoG+7Nz/JPlD3Y48um/SczO8sdsUKEqRUQs+hS
+        F+if2F60iX440U00e3Nu5kaP0+Xact7asobclzb+03enrKHxwtrZWs8zZPPnOUtqszhhNJMdFMzqGyaA
+        Thucm54YN/9cxnLPYOBUmprVutT8Cmf9Mn9vbZdxbqs9lerO5lCVY3Vz8a6VQRLWIZmcYwisiHb/oXiz
+        peQDc6Wp5vPD9Rtcdne+vfXo2+1ej8nq2mey+s3eas+muZ3HXr/i6t+Xe/Cz6uwOhy/eoFoKvFy6mlfv
+        rV3c4LTktnc0FjjtR95zO/2lzc3+qkaHv8rW7ayy9TZU7Tm+vezg6R2m+o6aQruj5UXHJz1Lthg/4v0H
+        RE5+YpjgX1IAAAAASUVORK5CYII=
 </value>
   </data>
   <data name="NzGridHeads_Layout_0_Reference_4.Instance" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
-        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        vAAADrwBlbxySQAAA9xJREFUOE8dUgtME1YUPS39l37oB2hXLYMOZFXc5rKAbIGpy0yQTDY1kkDQOXWK
-        AzM+GoR1UCBg2WanYyCjCpZPBSnYItPyM4LT4ZgTmAyHbP4yVMyMwywucPfwJS959753zz33vINAsRo8
-        cCFXy8BV8MECKNXBiFSF4xUEI1keKjj69rstFVGh+QciNX4rASwBB3pRCAQwAQalAWKeCHKtDBwFF9Jg
-        Odg9jBI1lkKClrR0+3aplD57UUVfxph+qEiMNS1lTTR+UkgEWsAPYiiUGjA4sPeQvcCFmuUDWPhsaHD1
-        tKN6/lLGdiqO0FJBpIK2moRPct97LVHBmggZYbb8n1P2k4tYNcNgWAGs+kLrQdntTvvkveP5RL3VNO8s
-        pPKYQPooQkTrzfKcSB2gZmThJ1QDfAWESi0WLwlZoAQdA/h9oKz2QV82zXq30NTX8USeDKJuG3ny0kZi
-        NTL+y4FGCKEAtDomBKQMSAW+QAQ+FxgfcqyfuWad/82dQNPtcXSnLppu1STQ2OFtTx90nXzdLA6CCDpI
-        ucsWRhDjpbAoyCXBLCHE4PcNQb/4Dt6/0rqRHg1soNvuGLrpjKFbjVvoRoN1r5FVBGExDKo17BQDhASH
-        Mf34ULExlCx11efwjPmKaKpnG93xJdGfp9fSZMsm+rUx12dNSeDoWUMlT8++m20JgzMq9DCpdVjQY2a0
-        f8ePbRa65s2g0fbNNOreRHfP5dC9nq8euUr2GQw8LiRMebmei0zbZn+emRUFsGliw80Ilwkw3lN/faqv
-        gkZOp9O/Y1aa6s2kCcbmfFNRsl7MxA3kM68Ax7rzlrfd+HS64+7OfQiV6xe0BCOE/yYHnz6+eoKejB6h
-        kc49NNyVTtcvWV1q9iAiijmU6V3VtfON2ospMzXDq6norNENvVT1HMBZURY4O3GZHv7URveHj9HfEw4a
-        v1JM/Rey/+obPhAH5o8qX+pb3smsx2WeOKo4G30q17lIAE2AP0Ts782L9CvydqTRz10tRLM352b+ONPg
-        cu06b3O8Q67LKc/6H2Z9W3Vx3T+l7avI3rmxYU/pmzyBgXXmMPfJNFzotJKkV8ND5tetjG4f6u5appIC
-        OQUbeLam1PLStoS5vXVm+qJ3LVmca77bVRTPFauYe2TMNGC+P+61h+WX7N6fX/BJiaPySKqr3pVWX+f6
-        uNnjzrQ1l2favHkdhe1pc5+3JI82D5QnHTpqiW91doSZlCuAD7JWcSo7iqMqnYVJTa2VWxvr6zJONnqz
-        ax0eS3WDx2J3n7DYfd9Yys7szzl0Li+z8pT1wzpnzfvOw53LdyeWcP4HqeZ8dzDZqpcAAAAASUVORK5C
-        YII=
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPhSURBVDhPHVJ9UNN1HH7Gfnsfe4ExYDBBGC8haFzZhcKJ
+        Z+Zx1yx6IbMU4aTCqNkdL6kjRAepE8+VAgUEsy025WVrU1SmYqFkSC8gcaioR9Fhop5FXlcHn7553/v+
+        8b37fp7n+TzPg3CJFhw7So0KfJUI4IKg1kQhJSQF6dBjXbBB+OmKnGPWtHjzjmQtfxmAZPARJYmHiJcE
+        6NUxkApkUGqVCFIKII9UATwgVhqONChxdMO7ts0SBX0Yq6EDGQkD+42ZhlQ+EMYpIBNFMELIoVJrAUYO
+        KaCIFkCj5UHNnv8ODqyabm6eHyh5i3YnhlHlY2oqTJD8WfH8UqOKkYiF7BMPikeSOaUMPAUgCwNC2HR/
+        Z13wrycOTUy1VhIFmmjui2ramxFBm5OklJuqLkvR8aFRMgBOxNgFaojVEYhJjgdbD7oQYKLf2jLTV0Gz
+        vgK6YVtJ9NX7DKiOfNsKRpZrlIJF4XEQg33U6hIZjBycWAOhSAYhAxi/3PbCvZHa+auetTTdlU2/tD1N
+        k01GGv246OGdno4nU6U6NhwFOf/x/1eQI9GQDqVMB3mQFBdPucKHA3W/D3Wuo/sXXqXJzgyaOLKMJp2F
+        dM1RszWG0UVgIfShaxDEywIWRiZCyBwMFYQ8Mu6ngN33c6+Fbp0toqnAS3TLm0PX3Xk06qzo3f2GkaeD
+        DGqBnu3OriyOxaXSI0ETzawE7o58/ealjp007NtKVzzraaQrj6ZOl9NvZ2z33DXboqM5jkXObNdxMFnX
+        y7lFbCiEZZeZtBhJCgnGzzjHbp47QMPeEvp71EITARNdZWrOt1te04mBSK0IPOZ8a8C8pOta6W3vVHEF
+        DMoFrC5glrDcrw88fPCjk/4YPkzD/hIaOv4OjX1b4w5l8hgHVAagsaf4qZaLG+82DT1Lu07GdSOKBc9K
+        DGedVfvX+CDNDHno9uU2uj/eSmPfWajvm/Lpc99XrkAoG+7Nz/JPlD3Y48um/SczO8sdsUKEqRUQs+hS
+        F+if2F60iX440U00e3Nu5kaP0+Xact7asobclzb+03enrKHxwtrZWs8zZPPnOUtqszhhNJMdFMzqGyaA
+        Thucm54YN/9cxnLPYOBUmprVutT8Cmf9Mn9vbZdxbqs9lerO5lCVY3Vz8a6VQRLWIZmcYwisiHb/oXiz
+        peQDc6Wp5vPD9Rtcdne+vfXo2+1ej8nq2mey+s3eas+muZ3HXr/i6t+Xe/Cz6uwOhy/eoFoKvFy6mlfv
+        rV3c4LTktnc0FjjtR95zO/2lzc3+qkaHv8rW7ayy9TZU7Tm+vezg6R2m+o6aQruj5UXHJz1Lthg/4v0H
+        RE5+YpjgX1IAAAAASUVORK5CYII=
 </value>
   </data>
   <data name="NzGridHeads_Layout_0_Reference_5.Instance" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
@@ -291,7 +275,7 @@
 </value>
   </data>
   <data name="NzGridHeads_Layout_0.LayoutString" xml:space="preserve">
-    <value>&lt;GridEXLayoutData&gt;&lt;RootTable&gt;&lt;Columns Collection="true" ElementName="Column"&gt;&lt;Column0 ID="Column1"&gt;&lt;AllowSize&gt;False&lt;/AllowSize&gt;&lt;BoundMode&gt;UnboundFetch&lt;/BoundMode&gt;&lt;ColumnType&gt;CheckBox&lt;/ColumnType&gt;&lt;Key&gt;Column1&lt;/Key&gt;&lt;Position&gt;0&lt;/Position&gt;&lt;Width&gt;20&lt;/Width&gt;&lt;ActAsSelector&gt;True&lt;/ActAsSelector&gt;&lt;/Column0&gt;&lt;Column1 ID="C"&gt;&lt;ButtonDisplayMode&gt;Always&lt;/ButtonDisplayMode&gt;&lt;ButtonImage Reference="GridEXLayoutData.RootTable.Columns.Column1.ButtonImage" /&gt;&lt;ButtonToolTipText&gt;تایید پرداخت کامل اقساط&lt;/ButtonToolTipText&gt;&lt;ButtonStyle&gt;ButtonCell&lt;/ButtonStyle&gt;&lt;DataMember&gt;C&lt;/DataMember&gt;&lt;EditType&gt;NoEdit&lt;/EditType&gt;&lt;Key&gt;C&lt;/Key&gt;&lt;Position&gt;1&lt;/Position&gt;&lt;ShowInFieldChooser&gt;False&lt;/ShowInFieldChooser&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;Width&gt;30&lt;/Width&gt;&lt;/Column1&gt;&lt;Column2 ID="P"&gt;&lt;ButtonDisplayMode&gt;Always&lt;/ButtonDisplayMode&gt;&lt;ButtonImage Reference="GridEXLayoutData.RootTable.Columns.Column2.ButtonImage" /&gt;&lt;ButtonToolTipText&gt;تسویه&lt;/ButtonToolTipText&gt;&lt;ButtonStyle&gt;ButtonCell&lt;/ButtonStyle&gt;&lt;BoundMode&gt;Unbound&lt;/BoundMode&gt;&lt;DataMember&gt;P&lt;/DataMember&gt;&lt;HeaderImage Reference="GridEXLayoutData.RootTable.Columns.Column2.HeaderImage" /&gt;&lt;HeaderToolTip&gt;تسویه&lt;/HeaderToolTip&gt;&lt;Key&gt;P&lt;/Key&gt;&lt;Position&gt;2&lt;/Position&gt;&lt;ShowInFieldChooser&gt;False&lt;/ShowInFieldChooser&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;Width&gt;30&lt;/Width&gt;&lt;CellStyle&gt;&lt;ImageHorizontalAlignment&gt;Center&lt;/ImageHorizontalAlignment&gt;&lt;ImageVerticalAlignment&gt;Center&lt;/ImageVerticalAlignment&gt;&lt;LineAlignment&gt;Center&lt;/LineAlignment&gt;&lt;TextAlignment&gt;Center&lt;/TextAlignment&gt;&lt;/CellStyle&gt;&lt;/Column2&gt;&lt;Column3 ID="E"&gt;&lt;ButtonDisplayMode&gt;Always&lt;/ButtonDisplayMode&gt;&lt;AllowDrag&gt;False&lt;/AllowDrag&gt;&lt;AllowGroup&gt;False&lt;/AllowGroup&gt;&lt;AllowRemove&gt;False&lt;/AllowRemove&gt;&lt;AllowSize&gt;False&lt;/AllowSize&gt;&lt;AllowSort&gt;False&lt;/AllowSort&gt;&lt;ButtonImage Reference="GridEXLayoutData.RootTable.Columns.Column3.ButtonImage" /&gt;&lt;ButtonToolTipText&gt;ویــرایــش ردیــف مـورد نــظـر&lt;/ButtonToolTipText&gt;&lt;ButtonStyle&gt;ButtonCell&lt;/ButtonStyle&gt;&lt;DataMember&gt;E&lt;/DataMember&gt;&lt;EditType&gt;NoEdit&lt;/EditType&gt;&lt;FilterEditType&gt;NoEdit&lt;/FilterEditType&gt;&lt;HeaderImage Reference="GridEXLayoutData.RootTable.Columns.Column3.HeaderImage" /&gt;&lt;Key&gt;E&lt;/Key&gt;&lt;Position&gt;3&lt;/Position&gt;&lt;ShowInFieldChooser&gt;False&lt;/ShowInFieldChooser&gt;&lt;Width&gt;28&lt;/Width&gt;&lt;FilterRowButtonStyle&gt;None&lt;/FilterRowButtonStyle&gt;&lt;CellStyle&gt;&lt;Font&gt;Microsoft Sans Serif, 11pt&lt;/Font&gt;&lt;ImageHorizontalAlignment&gt;Center&lt;/ImageHorizontalAlignment&gt;&lt;ImageVerticalAlignment&gt;Center&lt;/ImageVerticalAlignment&gt;&lt;/CellStyle&gt;&lt;HeaderStyle&gt;&lt;ImageHorizontalAlignment&gt;Center&lt;/ImageHorizontalAlignment&gt;&lt;ImageVerticalAlignment&gt;Center&lt;/ImageVerticalAlignment&gt;&lt;/HeaderStyle&gt;&lt;AutoComplete&gt;False&lt;/AutoComplete&gt;&lt;/Column3&gt;&lt;Column4 ID="D"&gt;&lt;ButtonDisplayMode&gt;Always&lt;/ButtonDisplayMode&gt;&lt;AllowDrag&gt;False&lt;/AllowDrag&gt;&lt;AllowGroup&gt;False&lt;/AllowGroup&gt;&lt;AllowRemove&gt;False&lt;/AllowRemove&gt;&lt;AllowSize&gt;False&lt;/AllowSize&gt;&lt;AllowSort&gt;False&lt;/AllowSort&gt;&lt;ButtonImage Reference="GridEXLayoutData.RootTable.Columns.Column4.ButtonImage" /&gt;&lt;ButtonToolTipText&gt;حـــذف ردیــف مـورد نــظـر&lt;/ButtonToolTipText&gt;&lt;ButtonStyle&gt;ButtonCell&lt;/ButtonStyle&gt;&lt;DataMember&gt;D&lt;/DataMember&gt;&lt;EditType&gt;NoEdit&lt;/EditType&gt;&lt;FilterEditType&gt;NoEdit&lt;/FilterEditType&gt;&lt;HeaderImage Reference="GridEXLayoutData.RootTable.Columns.Column4.HeaderImage" /&gt;&lt;Key&gt;D&lt;/Key&gt;&lt;Position&gt;4&lt;/Position&gt;&lt;ShowInFieldChooser&gt;False&lt;/ShowInFieldChooser&gt;&lt;Width&gt;28&lt;/Width&gt;&lt;FilterRowButtonStyle&gt;None&lt;/FilterRowButtonStyle&gt;&lt;CellStyle&gt;&lt;Font&gt;Microsoft Sans Serif, 11pt&lt;/Font&gt;&lt;ImageHorizontalAlignment&gt;Center&lt;/ImageHorizontalAlignment&gt;&lt;ImageVerticalAlignment&gt;Center&lt;/ImageVerticalAlignment&gt;&lt;/CellStyle&gt;&lt;HeaderStyle&gt;&lt;ImageHorizontalAlignment&gt;Center&lt;/ImageHorizontalAlignment&gt;&lt;ImageVerticalAlignment&gt;Center&lt;/ImageVerticalAlignment&gt;&lt;/HeaderStyle&gt;&lt;AutoComplete&gt;False&lt;/AutoComplete&gt;&lt;/Column4&gt;&lt;Column5 ID="Serial"&gt;&lt;Caption&gt;سریال&lt;/Caption&gt;&lt;DataMember&gt;Serial&lt;/DataMember&gt;&lt;Key&gt;Serial&lt;/Key&gt;&lt;Position&gt;5&lt;/Position&gt;&lt;Width&gt;81&lt;/Width&gt;&lt;/Column5&gt;&lt;Column6 ID="PersianStr"&gt;&lt;Caption&gt;تاریخ صدور&lt;/Caption&gt;&lt;DataMember&gt;PersianStr&lt;/DataMember&gt;&lt;Key&gt;PersianStr&lt;/Key&gt;&lt;Position&gt;6&lt;/Position&gt;&lt;Width&gt;109&lt;/Width&gt;&lt;/Column6&gt;&lt;Column7 ID="codeMeli"&gt;&lt;Caption&gt;کدملی&lt;/Caption&gt;&lt;DataMember&gt;codeMeli&lt;/DataMember&gt;&lt;Key&gt;codeMeli&lt;/Key&gt;&lt;Position&gt;7&lt;/Position&gt;&lt;Width&gt;125&lt;/Width&gt;&lt;/Column7&gt;&lt;Column8 ID="Shaxs"&gt;&lt;Caption&gt;مشتری&lt;/Caption&gt;&lt;DataMember&gt;Shaxs&lt;/DataMember&gt;&lt;Key&gt;Shaxs&lt;/Key&gt;&lt;Position&gt;8&lt;/Position&gt;&lt;Width&gt;146&lt;/Width&gt;&lt;/Column8&gt;&lt;Column9 ID="Mobile"&gt;&lt;Caption&gt;موبایل&lt;/Caption&gt;&lt;DataMember&gt;Mobile&lt;/DataMember&gt;&lt;Key&gt;Mobile&lt;/Key&gt;&lt;Position&gt;9&lt;/Position&gt;&lt;Width&gt;125&lt;/Width&gt;&lt;/Column9&gt;&lt;Column10 ID="KindTitle"&gt;&lt;Caption&gt;نوع قسط&lt;/Caption&gt;&lt;DataMember&gt;KindTitle&lt;/DataMember&gt;&lt;Key&gt;KindTitle&lt;/Key&gt;&lt;Position&gt;10&lt;/Position&gt;&lt;Width&gt;124&lt;/Width&gt;&lt;/Column10&gt;&lt;Column11 ID="StartPersianDate"&gt;&lt;Caption&gt;تاریخ شروع&lt;/Caption&gt;&lt;DataMember&gt;StartPersianDate&lt;/DataMember&gt;&lt;Key&gt;StartPersianDate&lt;/Key&gt;&lt;Position&gt;11&lt;/Position&gt;&lt;Width&gt;118&lt;/Width&gt;&lt;/Column11&gt;&lt;Column12 ID="MablaqFinalAqsat"&gt;&lt;AggregateFunction&gt;Sum&lt;/AggregateFunction&gt;&lt;Caption&gt;مبلغ نهایی قسط&lt;/Caption&gt;&lt;DataMember&gt;MablaqFinalAqsat&lt;/DataMember&gt;&lt;FormatString&gt;0,0.##;(0,0.##); &lt;/FormatString&gt;&lt;Key&gt;MablaqFinalAqsat&lt;/Key&gt;&lt;Position&gt;12&lt;/Position&gt;&lt;Width&gt;117&lt;/Width&gt;&lt;TotalFormatString&gt;0,0.##;(0,0.##); &lt;/TotalFormatString&gt;&lt;/Column12&gt;&lt;Column13 ID="MablaqPardaxti"&gt;&lt;AggregateFunction&gt;Sum&lt;/AggregateFunction&gt;&lt;Caption&gt;مبلغ پرداختی&lt;/Caption&gt;&lt;DataMember&gt;MablaqPardaxti&lt;/DataMember&gt;&lt;FormatString&gt;0,0.##;(0,0.##); &lt;/FormatString&gt;&lt;Key&gt;MablaqPardaxti&lt;/Key&gt;&lt;Position&gt;13&lt;/Position&gt;&lt;TotalFormatString&gt;0,0.##;(0,0.##); &lt;/TotalFormatString&gt;&lt;/Column13&gt;&lt;Column14 ID="MablaqMande"&gt;&lt;AggregateFunction&gt;Sum&lt;/AggregateFunction&gt;&lt;Caption&gt;مبلغ مانده&lt;/Caption&gt;&lt;DataMember&gt;MablaqMande&lt;/DataMember&gt;&lt;FormatString&gt;0,0.##;(0,0.##); &lt;/FormatString&gt;&lt;Key&gt;MablaqMande&lt;/Key&gt;&lt;Position&gt;14&lt;/Position&gt;&lt;TotalFormatString&gt;0,0.##;(0,0.##); &lt;/TotalFormatString&gt;&lt;/Column14&gt;&lt;Column15 ID="TedadAqsat"&gt;&lt;AggregateFunction&gt;Sum&lt;/AggregateFunction&gt;&lt;Caption&gt;ت.اقساط&lt;/Caption&gt;&lt;DataMember&gt;TedadAqsat&lt;/DataMember&gt;&lt;Key&gt;TedadAqsat&lt;/Key&gt;&lt;Position&gt;15&lt;/Position&gt;&lt;Width&gt;73&lt;/Width&gt;&lt;TotalFormatString&gt;0,0.##;(0,0.##); &lt;/TotalFormatString&gt;&lt;/Column15&gt;&lt;Column16 ID="TedadPardaxti"&gt;&lt;AggregateFunction&gt;Sum&lt;/AggregateFunction&gt;&lt;Caption&gt;ت.پرداختی&lt;/Caption&gt;&lt;DataMember&gt;TedadPardaxti&lt;/DataMember&gt;&lt;FormatString&gt;#;#; &lt;/FormatString&gt;&lt;Key&gt;TedadPardaxti&lt;/Key&gt;&lt;Position&gt;16&lt;/Position&gt;&lt;Width&gt;85&lt;/Width&gt;&lt;TotalFormatString&gt;0,0.##;(0,0.##); &lt;/TotalFormatString&gt;&lt;/Column16&gt;&lt;Column17 ID="TedadMande"&gt;&lt;AggregateFunction&gt;Sum&lt;/AggregateFunction&gt;&lt;Caption&gt;تعداد مانده&lt;/Caption&gt;&lt;DataMember&gt;TedadMande&lt;/DataMember&gt;&lt;FormatString&gt;#;#; &lt;/FormatString&gt;&lt;Key&gt;TedadMande&lt;/Key&gt;&lt;Position&gt;17&lt;/Position&gt;&lt;TotalFormatString&gt;0,0.##;(0,0.##); &lt;/TotalFormatString&gt;&lt;/Column17&gt;&lt;Column18 ID="ZamenTitle"&gt;&lt;Caption&gt;ضامن&lt;/Caption&gt;&lt;DataMember&gt;ZamenTitle&lt;/DataMember&gt;&lt;Key&gt;ZamenTitle&lt;/Key&gt;&lt;Position&gt;18&lt;/Position&gt;&lt;Width&gt;117&lt;/Width&gt;&lt;/Column18&gt;&lt;Column19 ID="ZamenMobile"&gt;&lt;Caption&gt;موبایل ضامن&lt;/Caption&gt;&lt;DataMember&gt;ZamenMobile&lt;/DataMember&gt;&lt;Key&gt;ZamenMobile&lt;/Key&gt;&lt;Position&gt;19&lt;/Position&gt;&lt;Width&gt;103&lt;/Width&gt;&lt;/Column19&gt;&lt;Column20 ID="Sharh"&gt;&lt;Caption&gt;توضیحات &lt;/Caption&gt;&lt;DataMember&gt;Sharh&lt;/DataMember&gt;&lt;Key&gt;Sharh&lt;/Key&gt;&lt;MaxLines&gt;3&lt;/MaxLines&gt;&lt;Position&gt;20&lt;/Position&gt;&lt;Width&gt;313&lt;/Width&gt;&lt;WordWrap&gt;True&lt;/WordWrap&gt;&lt;/Column20&gt;&lt;/Columns&gt;&lt;SortKeys Collection="true" ElementName="SortKey"&gt;&lt;SortKey0 ID="SortKey0"&gt;&lt;ColIndex&gt;5&lt;/ColIndex&gt;&lt;SortOrder&gt;Descending&lt;/SortOrder&gt;&lt;/SortKey0&gt;&lt;/SortKeys&gt;&lt;GroupCondition /&gt;&lt;HeaderFormatStyle&gt;&lt;TextAlignment&gt;Center&lt;/TextAlignment&gt;&lt;/HeaderFormatStyle&gt;&lt;/RootTable&gt;&lt;RowWithErrorsFormatStyle&gt;&lt;PredefinedStyle&gt;RowWithErrorsFormatStyle&lt;/PredefinedStyle&gt;&lt;/RowWithErrorsFormatStyle&gt;&lt;LinkFormatStyle&gt;&lt;PredefinedStyle&gt;LinkFormatStyle&lt;/PredefinedStyle&gt;&lt;/LinkFormatStyle&gt;&lt;AlternatingRowFormatStyle&gt;&lt;BackColor&gt;192, 255, 255&lt;/BackColor&gt;&lt;PredefinedStyle&gt;AlternatingRowFormatStyle&lt;/PredefinedStyle&gt;&lt;/AlternatingRowFormatStyle&gt;&lt;CardCaptionFormatStyle&gt;&lt;PredefinedStyle&gt;CardCaptionFormatStyle&lt;/PredefinedStyle&gt;&lt;/CardCaptionFormatStyle&gt;&lt;FilterRowFormatStyle&gt;&lt;BackColor&gt;255, 255, 192&lt;/BackColor&gt;&lt;PredefinedStyle&gt;FilterRowFormatStyle&lt;/PredefinedStyle&gt;&lt;/FilterRowFormatStyle&gt;&lt;GroupByBoxFormatStyle&gt;&lt;PredefinedStyle&gt;GroupByBoxFormatStyle&lt;/PredefinedStyle&gt;&lt;/GroupByBoxFormatStyle&gt;&lt;GroupByBoxInfoFormatStyle&gt;&lt;PredefinedStyle&gt;GroupByBoxInfoFormatStyle&lt;/PredefinedStyle&gt;&lt;/GroupByBoxInfoFormatStyle&gt;&lt;GroupRowFormatStyle&gt;&lt;PredefinedStyle&gt;GroupRowFormatStyle&lt;/PredefinedStyle&gt;&lt;/GroupRowFormatStyle&gt;&lt;HeaderFormatStyle&gt;&lt;ForeColor&gt;Black&lt;/ForeColor&gt;&lt;BackColorGradient&gt;192, 192, 255&lt;/BackColorGradient&gt;&lt;ImageHorizontalAlignment&gt;Center&lt;/ImageHorizontalAlignment&gt;&lt;ImageVerticalAlignment&gt;Center&lt;/ImageVerticalAlignment&gt;&lt;PredefinedStyle&gt;HeaderFormatStyle&lt;/PredefinedStyle&gt;&lt;/HeaderFormatStyle&gt;&lt;PreviewRowFormatStyle&gt;&lt;PredefinedStyle&gt;PreviewRowFormatStyle&lt;/PredefinedStyle&gt;&lt;/PreviewRowFormatStyle&gt;&lt;RowFormatStyle&gt;&lt;PredefinedStyle&gt;RowFormatStyle&lt;/PredefinedStyle&gt;&lt;/RowFormatStyle&gt;&lt;SelectedFormatStyle&gt;&lt;BackColor&gt;255, 224, 192&lt;/BackColor&gt;&lt;ForeColor&gt;Black&lt;/ForeColor&gt;&lt;PredefinedStyle&gt;SelectedFormatStyle&lt;/PredefinedStyle&gt;&lt;/SelectedFormatStyle&gt;&lt;SelectedInactiveFormatStyle&gt;&lt;BackColor&gt;255, 224, 192&lt;/BackColor&gt;&lt;PredefinedStyle&gt;SelectedInactiveFormatStyle&lt;/PredefinedStyle&gt;&lt;/SelectedInactiveFormatStyle&gt;&lt;TotalRowFormatStyle&gt;&lt;BackColor&gt;192, 255, 192&lt;/BackColor&gt;&lt;PredefinedStyle&gt;TotalRowFormatStyle&lt;/PredefinedStyle&gt;&lt;/TotalRowFormatStyle&gt;&lt;WatermarkImage /&gt;&lt;AlternatingColors&gt;True&lt;/AlternatingColors&gt;&lt;GridLineColor&gt;Black&lt;/GridLineColor&gt;&lt;GridLineStyle&gt;Solid&lt;/GridLineStyle&gt;&lt;TreeLineColor&gt;Black&lt;/TreeLineColor&gt;&lt;BorderStyle&gt;RaisedLight3D&lt;/BorderStyle&gt;&lt;BackColor&gt;WhiteSmoke&lt;/BackColor&gt;&lt;Font&gt;IRANSans(Small) Light, 15pt&lt;/Font&gt;&lt;VisualStyle&gt;Office2007&lt;/VisualStyle&gt;&lt;Office2007ColorScheme&gt;Custom&lt;/Office2007ColorScheme&gt;&lt;Office2007CustomColor&gt;HotTrack&lt;/Office2007CustomColor&gt;&lt;AllowEdit&gt;False&lt;/AllowEdit&gt;&lt;AllowRemoveColumns&gt;True&lt;/AllowRemoveColumns&gt;&lt;FilterMode&gt;Automatic&lt;/FilterMode&gt;&lt;FocusStyle&gt;Solid&lt;/FocusStyle&gt;&lt;FrozenColumns&gt;4&lt;/FrozenColumns&gt;&lt;GridLines&gt;Vertical&lt;/GridLines&gt;&lt;GroupByBoxVisible&gt;False&lt;/GroupByBoxVisible&gt;&lt;HideSelection&gt;HighlightInactive&lt;/HideSelection&gt;&lt;SelectionMode&gt;MultipleSelectionSameTable&lt;/SelectionMode&gt;&lt;TotalRow&gt;True&lt;/TotalRow&gt;&lt;EnterKeyBehavior&gt;None&lt;/EnterKeyBehavior&gt;&lt;BuiltInTexts ID="LocalizableStrings" Collection="true"&gt;&lt;GroupByBoxInfo&gt;برای گروه بندی ستون مورد نظر را به این قسمت بکشید&lt;/GroupByBoxInfo&gt;&lt;CalendarNoneButton&gt;هیچ&lt;/CalendarNoneButton&gt;&lt;CalendarTodayButton&gt;امروز&lt;/CalendarTodayButton&gt;&lt;RecordNavigator&gt;رکورد از&lt;/RecordNavigator&gt;&lt;RecordNavigatorError&gt;شما نمی توانید به رکورد مشخص شده بروید&lt;/RecordNavigatorError&gt;&lt;EmptyGridInfo&gt;هیچ اطلاعاتی برای نمایش وجود ندارد&lt;/EmptyGridInfo&gt;&lt;OutlookDateEmpty&gt;هیچ&lt;/OutlookDateEmpty&gt;&lt;OutlookDateOlder&gt;قدیم تر&lt;/OutlookDateOlder&gt;&lt;OutlookDateLastMonth&gt;ماه قبل&lt;/OutlookDateLastMonth&gt;&lt;OutlookDateEarlierThisMonth&gt;پیش از این ماه&lt;/OutlookDateEarlierThisMonth&gt;&lt;OutlookDateThreeWeeksAgo&gt;سه هفته قبل&lt;/OutlookDateThreeWeeksAgo&gt;&lt;OutlookDateTwoWeeksAgo&gt;دو هفته قبل&lt;/OutlookDateTwoWeeksAgo&gt;&lt;OutlookDateLastWeek&gt;هفته پیش&lt;/OutlookDateLastWeek&gt;&lt;OutlookDateYesterday&gt;دیروز&lt;/OutlookDateYesterday&gt;&lt;OutlookDateToday&gt;امروز&lt;/OutlookDateToday&gt;&lt;OutlookDateTomorrow&gt;فردا&lt;/OutlookDateTomorrow&gt;&lt;OutlookDateNextWeek&gt;هفته بعد&lt;/OutlookDateNextWeek&gt;&lt;OutlookDateTwoWeeksAway&gt;از دو هفته به بعد&lt;/OutlookDateTwoWeeksAway&gt;&lt;OutlookDateThreeWeeksAway&gt;از سه هفته به بعد&lt;/OutlookDateThreeWeeksAway&gt;&lt;OutlookDateLaterThisMonth&gt;بعد از این ماه&lt;/OutlookDateLaterThisMonth&gt;&lt;OutlookDateNextMonth&gt;ماه بعد&lt;/OutlookDateNextMonth&gt;&lt;OutlookDateBeyondNextMonth&gt;از ماه بعدی&lt;/OutlookDateBeyondNextMonth&gt;&lt;DropDownOkButton&gt;تائید&lt;/DropDownOkButton&gt;&lt;DropDownCancelButton&gt;انصراف&lt;/DropDownCancelButton&gt;&lt;FilterRowConditionEqual&gt;مساوی&lt;/FilterRowConditionEqual&gt;&lt;FilterRowConditionNotEqual&gt;مخالف&lt;/FilterRowConditionNotEqual&gt;&lt;FilterRowConditionGreaterThan&gt;بزرگتر از&lt;/FilterRowConditionGreaterThan&gt;&lt;FilterRowConditionGreaterThanOrEqual&gt;بزرگتر مساوی&lt;/FilterRowConditionGreaterThanOrEqual&gt;&lt;FilterRowConditionLessThan&gt;کوچکتر&lt;/FilterRowConditionLessThan&gt;&lt;FilterRowConditionLessThanOrEqual&gt;کوچکتر مساوی&lt;/FilterRowConditionLessThanOrEqual&gt;&lt;FilterRowConditionContains&gt;شامل شود&lt;/FilterRowConditionContains&gt;&lt;FilterRowConditionNotContains&gt;شامل نباشد&lt;/FilterRowConditionNotContains&gt;&lt;FilterRowConditionEndsWith&gt;پایان یابد&lt;/FilterRowConditionEndsWith&gt;&lt;FilterRowConditionBeginsWith&gt;شروع شود&lt;/FilterRowConditionBeginsWith&gt;&lt;FilterRowConditionIsEmpty&gt;خالی&lt;/FilterRowConditionIsEmpty&gt;&lt;FilterRowConditionNotIsEmpty&gt;پر&lt;/FilterRowConditionNotIsEmpty&gt;&lt;FilterRowConditionClear&gt;پاک کردن&lt;/FilterRowConditionClear&gt;&lt;/BuiltInTexts&gt;&lt;DynamicFiltering&gt;True&lt;/DynamicFiltering&gt;&lt;TotalRowPosition&gt;BottomFixed&lt;/TotalRowPosition&gt;&lt;RowHeaderContent&gt;RowIndex&lt;/RowHeaderContent&gt;&lt;SelectOnExpand&gt;False&lt;/SelectOnExpand&gt;&lt;FilterRowButtonStyle&gt;ConditionOperatorDropDown&lt;/FilterRowButtonStyle&gt;&lt;DefaultFilterRowComparison&gt;Contains&lt;/DefaultFilterRowComparison&gt;&lt;FilterRowUpdateMode&gt;WhenValueChanges&lt;/FilterRowUpdateMode&gt;&lt;/GridEXLayoutData&gt;</value>
+    <value>&lt;GridEXLayoutData&gt;&lt;RootTable&gt;&lt;Columns Collection="true" ElementName="Column"&gt;&lt;Column0 ID="Column1"&gt;&lt;AllowSize&gt;False&lt;/AllowSize&gt;&lt;BoundMode&gt;UnboundFetch&lt;/BoundMode&gt;&lt;ColumnType&gt;CheckBox&lt;/ColumnType&gt;&lt;Key&gt;Column1&lt;/Key&gt;&lt;Position&gt;0&lt;/Position&gt;&lt;Width&gt;20&lt;/Width&gt;&lt;ActAsSelector&gt;True&lt;/ActAsSelector&gt;&lt;/Column0&gt;&lt;Column1 ID="C"&gt;&lt;ButtonDisplayMode&gt;Always&lt;/ButtonDisplayMode&gt;&lt;ButtonImage Reference="GridEXLayoutData.RootTable.Columns.Column1.ButtonImage" /&gt;&lt;ButtonToolTipText&gt;تایید پرداخت کامل اقساط&lt;/ButtonToolTipText&gt;&lt;ButtonStyle&gt;ButtonCell&lt;/ButtonStyle&gt;&lt;DataMember&gt;C&lt;/DataMember&gt;&lt;EditType&gt;NoEdit&lt;/EditType&gt;&lt;Key&gt;C&lt;/Key&gt;&lt;Position&gt;1&lt;/Position&gt;&lt;ShowInFieldChooser&gt;False&lt;/ShowInFieldChooser&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;Width&gt;30&lt;/Width&gt;&lt;/Column1&gt;&lt;Column2 ID="P"&gt;&lt;ButtonDisplayMode&gt;Always&lt;/ButtonDisplayMode&gt;&lt;ButtonImage Reference="GridEXLayoutData.RootTable.Columns.Column2.ButtonImage" /&gt;&lt;ButtonToolTipText&gt;تسویه&lt;/ButtonToolTipText&gt;&lt;ButtonStyle&gt;ButtonCell&lt;/ButtonStyle&gt;&lt;BoundMode&gt;Unbound&lt;/BoundMode&gt;&lt;DataMember&gt;P&lt;/DataMember&gt;&lt;HeaderImage Reference="GridEXLayoutData.RootTable.Columns.Column2.HeaderImage" /&gt;&lt;HeaderToolTip&gt;تسویه&lt;/HeaderToolTip&gt;&lt;Key&gt;P&lt;/Key&gt;&lt;Position&gt;2&lt;/Position&gt;&lt;ShowInFieldChooser&gt;False&lt;/ShowInFieldChooser&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;Width&gt;30&lt;/Width&gt;&lt;CellStyle&gt;&lt;ImageHorizontalAlignment&gt;Center&lt;/ImageHorizontalAlignment&gt;&lt;ImageVerticalAlignment&gt;Center&lt;/ImageVerticalAlignment&gt;&lt;LineAlignment&gt;Center&lt;/LineAlignment&gt;&lt;TextAlignment&gt;Center&lt;/TextAlignment&gt;&lt;/CellStyle&gt;&lt;/Column2&gt;&lt;Column3 ID="E"&gt;&lt;ButtonDisplayMode&gt;Always&lt;/ButtonDisplayMode&gt;&lt;AllowDrag&gt;False&lt;/AllowDrag&gt;&lt;AllowGroup&gt;False&lt;/AllowGroup&gt;&lt;AllowRemove&gt;False&lt;/AllowRemove&gt;&lt;AllowSize&gt;False&lt;/AllowSize&gt;&lt;AllowSort&gt;False&lt;/AllowSort&gt;&lt;ButtonImage Reference="GridEXLayoutData.RootTable.Columns.Column3.ButtonImage" /&gt;&lt;ButtonToolTipText&gt;ویــرایــش ردیــف مـورد نــظـر&lt;/ButtonToolTipText&gt;&lt;ButtonStyle&gt;ButtonCell&lt;/ButtonStyle&gt;&lt;DataMember&gt;E&lt;/DataMember&gt;&lt;EditType&gt;NoEdit&lt;/EditType&gt;&lt;FilterEditType&gt;NoEdit&lt;/FilterEditType&gt;&lt;HeaderImage Reference="GridEXLayoutData.RootTable.Columns.Column3.HeaderImage" /&gt;&lt;Key&gt;E&lt;/Key&gt;&lt;Position&gt;3&lt;/Position&gt;&lt;ShowInFieldChooser&gt;False&lt;/ShowInFieldChooser&gt;&lt;Width&gt;28&lt;/Width&gt;&lt;FilterRowButtonStyle&gt;None&lt;/FilterRowButtonStyle&gt;&lt;CellStyle&gt;&lt;Font&gt;Microsoft Sans Serif, 11pt&lt;/Font&gt;&lt;ImageHorizontalAlignment&gt;Center&lt;/ImageHorizontalAlignment&gt;&lt;ImageVerticalAlignment&gt;Center&lt;/ImageVerticalAlignment&gt;&lt;/CellStyle&gt;&lt;HeaderStyle&gt;&lt;ImageHorizontalAlignment&gt;Center&lt;/ImageHorizontalAlignment&gt;&lt;ImageVerticalAlignment&gt;Center&lt;/ImageVerticalAlignment&gt;&lt;/HeaderStyle&gt;&lt;AutoComplete&gt;False&lt;/AutoComplete&gt;&lt;/Column3&gt;&lt;Column4 ID="D"&gt;&lt;ButtonDisplayMode&gt;Always&lt;/ButtonDisplayMode&gt;&lt;AllowDrag&gt;False&lt;/AllowDrag&gt;&lt;AllowGroup&gt;False&lt;/AllowGroup&gt;&lt;AllowRemove&gt;False&lt;/AllowRemove&gt;&lt;AllowSize&gt;False&lt;/AllowSize&gt;&lt;AllowSort&gt;False&lt;/AllowSort&gt;&lt;ButtonImage Reference="GridEXLayoutData.RootTable.Columns.Column4.ButtonImage" /&gt;&lt;ButtonToolTipText&gt;حـــذف ردیــف مـورد نــظـر&lt;/ButtonToolTipText&gt;&lt;ButtonStyle&gt;ButtonCell&lt;/ButtonStyle&gt;&lt;DataMember&gt;D&lt;/DataMember&gt;&lt;EditType&gt;NoEdit&lt;/EditType&gt;&lt;FilterEditType&gt;NoEdit&lt;/FilterEditType&gt;&lt;HeaderImage Reference="GridEXLayoutData.RootTable.Columns.Column4.HeaderImage" /&gt;&lt;Key&gt;D&lt;/Key&gt;&lt;Position&gt;4&lt;/Position&gt;&lt;ShowInFieldChooser&gt;False&lt;/ShowInFieldChooser&gt;&lt;Width&gt;28&lt;/Width&gt;&lt;FilterRowButtonStyle&gt;None&lt;/FilterRowButtonStyle&gt;&lt;CellStyle&gt;&lt;Font&gt;Microsoft Sans Serif, 11pt&lt;/Font&gt;&lt;ImageHorizontalAlignment&gt;Center&lt;/ImageHorizontalAlignment&gt;&lt;ImageVerticalAlignment&gt;Center&lt;/ImageVerticalAlignment&gt;&lt;/CellStyle&gt;&lt;HeaderStyle&gt;&lt;ImageHorizontalAlignment&gt;Center&lt;/ImageHorizontalAlignment&gt;&lt;ImageVerticalAlignment&gt;Center&lt;/ImageVerticalAlignment&gt;&lt;/HeaderStyle&gt;&lt;AutoComplete&gt;False&lt;/AutoComplete&gt;&lt;/Column4&gt;&lt;Column5 ID="Serial"&gt;&lt;Caption&gt;سریال&lt;/Caption&gt;&lt;DataMember&gt;Serial&lt;/DataMember&gt;&lt;Key&gt;Serial&lt;/Key&gt;&lt;Position&gt;5&lt;/Position&gt;&lt;Width&gt;81&lt;/Width&gt;&lt;/Column5&gt;&lt;Column6 ID="PersianStr"&gt;&lt;Caption&gt;تاریخ صدور&lt;/Caption&gt;&lt;DataMember&gt;PersianStr&lt;/DataMember&gt;&lt;Key&gt;PersianStr&lt;/Key&gt;&lt;Position&gt;6&lt;/Position&gt;&lt;Width&gt;109&lt;/Width&gt;&lt;/Column6&gt;&lt;Column7 ID="codeMeli"&gt;&lt;Caption&gt;کدملی&lt;/Caption&gt;&lt;DataMember&gt;codeMeli&lt;/DataMember&gt;&lt;Key&gt;codeMeli&lt;/Key&gt;&lt;Position&gt;7&lt;/Position&gt;&lt;Width&gt;125&lt;/Width&gt;&lt;/Column7&gt;&lt;Column8 ID="Shaxs"&gt;&lt;Caption&gt;مشتری&lt;/Caption&gt;&lt;DataMember&gt;Shaxs&lt;/DataMember&gt;&lt;Key&gt;Shaxs&lt;/Key&gt;&lt;Position&gt;8&lt;/Position&gt;&lt;Width&gt;146&lt;/Width&gt;&lt;/Column8&gt;&lt;Column9 ID="Mobile"&gt;&lt;Caption&gt;موبایل&lt;/Caption&gt;&lt;DataMember&gt;Mobile&lt;/DataMember&gt;&lt;Key&gt;Mobile&lt;/Key&gt;&lt;Position&gt;9&lt;/Position&gt;&lt;Width&gt;125&lt;/Width&gt;&lt;/Column9&gt;&lt;Column10 ID="KindTitle"&gt;&lt;Caption&gt;نوع قسط&lt;/Caption&gt;&lt;DataMember&gt;KindTitle&lt;/DataMember&gt;&lt;Key&gt;KindTitle&lt;/Key&gt;&lt;Position&gt;10&lt;/Position&gt;&lt;Width&gt;124&lt;/Width&gt;&lt;/Column10&gt;&lt;Column11 ID="StartPersianDate"&gt;&lt;Caption&gt;تاریخ شروع&lt;/Caption&gt;&lt;DataMember&gt;StartPersianDate&lt;/DataMember&gt;&lt;Key&gt;StartPersianDate&lt;/Key&gt;&lt;Position&gt;11&lt;/Position&gt;&lt;Width&gt;118&lt;/Width&gt;&lt;/Column11&gt;&lt;Column12 ID="MablaqFinalAqsat"&gt;&lt;AggregateFunction&gt;Sum&lt;/AggregateFunction&gt;&lt;Caption&gt;مبلغ نهایی قسط&lt;/Caption&gt;&lt;DataMember&gt;MablaqFinalAqsat&lt;/DataMember&gt;&lt;FormatString&gt;0,0.##;(0,0.##); &lt;/FormatString&gt;&lt;Key&gt;MablaqFinalAqsat&lt;/Key&gt;&lt;Position&gt;12&lt;/Position&gt;&lt;Width&gt;117&lt;/Width&gt;&lt;TotalFormatString&gt;0,0.##;(0,0.##); &lt;/TotalFormatString&gt;&lt;/Column12&gt;&lt;Column13 ID="MablaqPardaxti"&gt;&lt;AggregateFunction&gt;Sum&lt;/AggregateFunction&gt;&lt;Caption&gt;مبلغ پرداختی&lt;/Caption&gt;&lt;DataMember&gt;MablaqPardaxti&lt;/DataMember&gt;&lt;FormatString&gt;0,0.##;(0,0.##); &lt;/FormatString&gt;&lt;Key&gt;MablaqPardaxti&lt;/Key&gt;&lt;Position&gt;13&lt;/Position&gt;&lt;TotalFormatString&gt;0,0.##;(0,0.##); &lt;/TotalFormatString&gt;&lt;/Column13&gt;&lt;Column14 ID="MablaqMande"&gt;&lt;AggregateFunction&gt;Sum&lt;/AggregateFunction&gt;&lt;Caption&gt;مبلغ مانده&lt;/Caption&gt;&lt;DataMember&gt;MablaqMande&lt;/DataMember&gt;&lt;FormatString&gt;0,0.##;(0,0.##); &lt;/FormatString&gt;&lt;Key&gt;MablaqMande&lt;/Key&gt;&lt;Position&gt;14&lt;/Position&gt;&lt;TotalFormatString&gt;0,0.##;(0,0.##); &lt;/TotalFormatString&gt;&lt;/Column14&gt;&lt;Column15 ID="AnnualRemember"&gt;&lt;Caption&gt;یادآوری&lt;/Caption&gt;&lt;ColumnType&gt;CheckBox&lt;/ColumnType&gt;&lt;DataMember&gt;AnnualRemember&lt;/DataMember&gt;&lt;EditType&gt;CheckBox&lt;/EditType&gt;&lt;Key&gt;AnnualRemember&lt;/Key&gt;&lt;Position&gt;15&lt;/Position&gt;&lt;Width&gt;61&lt;/Width&gt;&lt;/Column15&gt;&lt;Column16 ID="AnnualRememberDay"&gt;&lt;Caption&gt;روز یادآوری&lt;/Caption&gt;&lt;DataMember&gt;AnnualRememberDay&lt;/DataMember&gt;&lt;FormatString&gt;0,0.##;(0,0.##); &lt;/FormatString&gt;&lt;Key&gt;AnnualRememberDay&lt;/Key&gt;&lt;Position&gt;16&lt;/Position&gt;&lt;Width&gt;82&lt;/Width&gt;&lt;/Column16&gt;&lt;Column17 ID="TedadAqsat"&gt;&lt;AggregateFunction&gt;Sum&lt;/AggregateFunction&gt;&lt;Caption&gt;ت.اقساط&lt;/Caption&gt;&lt;DataMember&gt;TedadAqsat&lt;/DataMember&gt;&lt;Key&gt;TedadAqsat&lt;/Key&gt;&lt;Position&gt;17&lt;/Position&gt;&lt;Width&gt;73&lt;/Width&gt;&lt;TotalFormatString&gt;0,0.##;(0,0.##); &lt;/TotalFormatString&gt;&lt;/Column17&gt;&lt;Column18 ID="TedadPardaxti"&gt;&lt;AggregateFunction&gt;Sum&lt;/AggregateFunction&gt;&lt;Caption&gt;ت.پرداختی&lt;/Caption&gt;&lt;DataMember&gt;TedadPardaxti&lt;/DataMember&gt;&lt;FormatString&gt;#;#; &lt;/FormatString&gt;&lt;Key&gt;TedadPardaxti&lt;/Key&gt;&lt;Position&gt;18&lt;/Position&gt;&lt;Width&gt;85&lt;/Width&gt;&lt;TotalFormatString&gt;0,0.##;(0,0.##); &lt;/TotalFormatString&gt;&lt;/Column18&gt;&lt;Column19 ID="TedadMande"&gt;&lt;AggregateFunction&gt;Sum&lt;/AggregateFunction&gt;&lt;Caption&gt;تعداد مانده&lt;/Caption&gt;&lt;DataMember&gt;TedadMande&lt;/DataMember&gt;&lt;FormatString&gt;#;#; &lt;/FormatString&gt;&lt;Key&gt;TedadMande&lt;/Key&gt;&lt;Position&gt;19&lt;/Position&gt;&lt;TotalFormatString&gt;0,0.##;(0,0.##); &lt;/TotalFormatString&gt;&lt;/Column19&gt;&lt;Column20 ID="ZamenTitle"&gt;&lt;Caption&gt;ضامن&lt;/Caption&gt;&lt;DataMember&gt;ZamenTitle&lt;/DataMember&gt;&lt;Key&gt;ZamenTitle&lt;/Key&gt;&lt;Position&gt;20&lt;/Position&gt;&lt;Width&gt;117&lt;/Width&gt;&lt;/Column20&gt;&lt;Column21 ID="ZamenMobile"&gt;&lt;Caption&gt;موبایل ضامن&lt;/Caption&gt;&lt;DataMember&gt;ZamenMobile&lt;/DataMember&gt;&lt;Key&gt;ZamenMobile&lt;/Key&gt;&lt;Position&gt;21&lt;/Position&gt;&lt;Width&gt;103&lt;/Width&gt;&lt;/Column21&gt;&lt;Column22 ID="Sharh"&gt;&lt;Caption&gt;توضیحات &lt;/Caption&gt;&lt;DataMember&gt;Sharh&lt;/DataMember&gt;&lt;Key&gt;Sharh&lt;/Key&gt;&lt;MaxLines&gt;3&lt;/MaxLines&gt;&lt;Position&gt;22&lt;/Position&gt;&lt;Width&gt;313&lt;/Width&gt;&lt;WordWrap&gt;True&lt;/WordWrap&gt;&lt;/Column22&gt;&lt;/Columns&gt;&lt;SortKeys Collection="true" ElementName="SortKey"&gt;&lt;SortKey0 ID="SortKey0"&gt;&lt;ColIndex&gt;5&lt;/ColIndex&gt;&lt;SortOrder&gt;Descending&lt;/SortOrder&gt;&lt;/SortKey0&gt;&lt;/SortKeys&gt;&lt;GroupCondition /&gt;&lt;HeaderFormatStyle&gt;&lt;TextAlignment&gt;Center&lt;/TextAlignment&gt;&lt;/HeaderFormatStyle&gt;&lt;/RootTable&gt;&lt;RowWithErrorsFormatStyle&gt;&lt;PredefinedStyle&gt;RowWithErrorsFormatStyle&lt;/PredefinedStyle&gt;&lt;/RowWithErrorsFormatStyle&gt;&lt;LinkFormatStyle&gt;&lt;PredefinedStyle&gt;LinkFormatStyle&lt;/PredefinedStyle&gt;&lt;/LinkFormatStyle&gt;&lt;AlternatingRowFormatStyle&gt;&lt;BackColor&gt;192, 255, 255&lt;/BackColor&gt;&lt;PredefinedStyle&gt;AlternatingRowFormatStyle&lt;/PredefinedStyle&gt;&lt;/AlternatingRowFormatStyle&gt;&lt;CardCaptionFormatStyle&gt;&lt;PredefinedStyle&gt;CardCaptionFormatStyle&lt;/PredefinedStyle&gt;&lt;/CardCaptionFormatStyle&gt;&lt;FilterRowFormatStyle&gt;&lt;BackColor&gt;255, 255, 192&lt;/BackColor&gt;&lt;PredefinedStyle&gt;FilterRowFormatStyle&lt;/PredefinedStyle&gt;&lt;/FilterRowFormatStyle&gt;&lt;GroupByBoxFormatStyle&gt;&lt;PredefinedStyle&gt;GroupByBoxFormatStyle&lt;/PredefinedStyle&gt;&lt;/GroupByBoxFormatStyle&gt;&lt;GroupByBoxInfoFormatStyle&gt;&lt;PredefinedStyle&gt;GroupByBoxInfoFormatStyle&lt;/PredefinedStyle&gt;&lt;/GroupByBoxInfoFormatStyle&gt;&lt;GroupRowFormatStyle&gt;&lt;PredefinedStyle&gt;GroupRowFormatStyle&lt;/PredefinedStyle&gt;&lt;/GroupRowFormatStyle&gt;&lt;HeaderFormatStyle&gt;&lt;ForeColor&gt;Black&lt;/ForeColor&gt;&lt;BackColorGradient&gt;192, 192, 255&lt;/BackColorGradient&gt;&lt;ImageHorizontalAlignment&gt;Center&lt;/ImageHorizontalAlignment&gt;&lt;ImageVerticalAlignment&gt;Center&lt;/ImageVerticalAlignment&gt;&lt;PredefinedStyle&gt;HeaderFormatStyle&lt;/PredefinedStyle&gt;&lt;/HeaderFormatStyle&gt;&lt;PreviewRowFormatStyle&gt;&lt;PredefinedStyle&gt;PreviewRowFormatStyle&lt;/PredefinedStyle&gt;&lt;/PreviewRowFormatStyle&gt;&lt;RowFormatStyle&gt;&lt;PredefinedStyle&gt;RowFormatStyle&lt;/PredefinedStyle&gt;&lt;/RowFormatStyle&gt;&lt;SelectedFormatStyle&gt;&lt;BackColor&gt;255, 224, 192&lt;/BackColor&gt;&lt;ForeColor&gt;Black&lt;/ForeColor&gt;&lt;PredefinedStyle&gt;SelectedFormatStyle&lt;/PredefinedStyle&gt;&lt;/SelectedFormatStyle&gt;&lt;SelectedInactiveFormatStyle&gt;&lt;BackColor&gt;255, 224, 192&lt;/BackColor&gt;&lt;PredefinedStyle&gt;SelectedInactiveFormatStyle&lt;/PredefinedStyle&gt;&lt;/SelectedInactiveFormatStyle&gt;&lt;TotalRowFormatStyle&gt;&lt;BackColor&gt;192, 255, 192&lt;/BackColor&gt;&lt;PredefinedStyle&gt;TotalRowFormatStyle&lt;/PredefinedStyle&gt;&lt;/TotalRowFormatStyle&gt;&lt;WatermarkImage /&gt;&lt;AlternatingColors&gt;True&lt;/AlternatingColors&gt;&lt;GridLineColor&gt;Black&lt;/GridLineColor&gt;&lt;GridLineStyle&gt;Solid&lt;/GridLineStyle&gt;&lt;TreeLineColor&gt;Black&lt;/TreeLineColor&gt;&lt;BorderStyle&gt;RaisedLight3D&lt;/BorderStyle&gt;&lt;BackColor&gt;WhiteSmoke&lt;/BackColor&gt;&lt;Font&gt;IRANSans(Small) Light, 15pt&lt;/Font&gt;&lt;VisualStyle&gt;Office2007&lt;/VisualStyle&gt;&lt;Office2007ColorScheme&gt;Custom&lt;/Office2007ColorScheme&gt;&lt;Office2007CustomColor&gt;HotTrack&lt;/Office2007CustomColor&gt;&lt;AllowEdit&gt;False&lt;/AllowEdit&gt;&lt;AllowRemoveColumns&gt;True&lt;/AllowRemoveColumns&gt;&lt;FilterMode&gt;Automatic&lt;/FilterMode&gt;&lt;FocusStyle&gt;Solid&lt;/FocusStyle&gt;&lt;FrozenColumns&gt;4&lt;/FrozenColumns&gt;&lt;GridLines&gt;Vertical&lt;/GridLines&gt;&lt;GroupByBoxVisible&gt;False&lt;/GroupByBoxVisible&gt;&lt;HideSelection&gt;HighlightInactive&lt;/HideSelection&gt;&lt;SelectionMode&gt;MultipleSelectionSameTable&lt;/SelectionMode&gt;&lt;TotalRow&gt;True&lt;/TotalRow&gt;&lt;EnterKeyBehavior&gt;None&lt;/EnterKeyBehavior&gt;&lt;BuiltInTexts ID="LocalizableStrings" Collection="true"&gt;&lt;GroupByBoxInfo&gt;برای گروه بندی ستون مورد نظر را به این قسمت بکشید&lt;/GroupByBoxInfo&gt;&lt;CalendarNoneButton&gt;هیچ&lt;/CalendarNoneButton&gt;&lt;CalendarTodayButton&gt;امروز&lt;/CalendarTodayButton&gt;&lt;RecordNavigator&gt;رکورد از&lt;/RecordNavigator&gt;&lt;RecordNavigatorError&gt;شما نمی توانید به رکورد مشخص شده بروید&lt;/RecordNavigatorError&gt;&lt;EmptyGridInfo&gt;هیچ اطلاعاتی برای نمایش وجود ندارد&lt;/EmptyGridInfo&gt;&lt;OutlookDateEmpty&gt;هیچ&lt;/OutlookDateEmpty&gt;&lt;OutlookDateOlder&gt;قدیم تر&lt;/OutlookDateOlder&gt;&lt;OutlookDateLastMonth&gt;ماه قبل&lt;/OutlookDateLastMonth&gt;&lt;OutlookDateEarlierThisMonth&gt;پیش از این ماه&lt;/OutlookDateEarlierThisMonth&gt;&lt;OutlookDateThreeWeeksAgo&gt;سه هفته قبل&lt;/OutlookDateThreeWeeksAgo&gt;&lt;OutlookDateTwoWeeksAgo&gt;دو هفته قبل&lt;/OutlookDateTwoWeeksAgo&gt;&lt;OutlookDateLastWeek&gt;هفته پیش&lt;/OutlookDateLastWeek&gt;&lt;OutlookDateYesterday&gt;دیروز&lt;/OutlookDateYesterday&gt;&lt;OutlookDateToday&gt;امروز&lt;/OutlookDateToday&gt;&lt;OutlookDateTomorrow&gt;فردا&lt;/OutlookDateTomorrow&gt;&lt;OutlookDateNextWeek&gt;هفته بعد&lt;/OutlookDateNextWeek&gt;&lt;OutlookDateTwoWeeksAway&gt;از دو هفته به بعد&lt;/OutlookDateTwoWeeksAway&gt;&lt;OutlookDateThreeWeeksAway&gt;از سه هفته به بعد&lt;/OutlookDateThreeWeeksAway&gt;&lt;OutlookDateLaterThisMonth&gt;بعد از این ماه&lt;/OutlookDateLaterThisMonth&gt;&lt;OutlookDateNextMonth&gt;ماه بعد&lt;/OutlookDateNextMonth&gt;&lt;OutlookDateBeyondNextMonth&gt;از ماه بعدی&lt;/OutlookDateBeyondNextMonth&gt;&lt;DropDownOkButton&gt;تائید&lt;/DropDownOkButton&gt;&lt;DropDownCancelButton&gt;انصراف&lt;/DropDownCancelButton&gt;&lt;FilterRowConditionEqual&gt;مساوی&lt;/FilterRowConditionEqual&gt;&lt;FilterRowConditionNotEqual&gt;مخالف&lt;/FilterRowConditionNotEqual&gt;&lt;FilterRowConditionGreaterThan&gt;بزرگتر از&lt;/FilterRowConditionGreaterThan&gt;&lt;FilterRowConditionGreaterThanOrEqual&gt;بزرگتر مساوی&lt;/FilterRowConditionGreaterThanOrEqual&gt;&lt;FilterRowConditionLessThan&gt;کوچکتر&lt;/FilterRowConditionLessThan&gt;&lt;FilterRowConditionLessThanOrEqual&gt;کوچکتر مساوی&lt;/FilterRowConditionLessThanOrEqual&gt;&lt;FilterRowConditionContains&gt;شامل شود&lt;/FilterRowConditionContains&gt;&lt;FilterRowConditionNotContains&gt;شامل نباشد&lt;/FilterRowConditionNotContains&gt;&lt;FilterRowConditionEndsWith&gt;پایان یابد&lt;/FilterRowConditionEndsWith&gt;&lt;FilterRowConditionBeginsWith&gt;شروع شود&lt;/FilterRowConditionBeginsWith&gt;&lt;FilterRowConditionIsEmpty&gt;خالی&lt;/FilterRowConditionIsEmpty&gt;&lt;FilterRowConditionNotIsEmpty&gt;پر&lt;/FilterRowConditionNotIsEmpty&gt;&lt;FilterRowConditionClear&gt;پاک کردن&lt;/FilterRowConditionClear&gt;&lt;/BuiltInTexts&gt;&lt;DynamicFiltering&gt;True&lt;/DynamicFiltering&gt;&lt;TotalRowPosition&gt;BottomFixed&lt;/TotalRowPosition&gt;&lt;RowHeaderContent&gt;RowIndex&lt;/RowHeaderContent&gt;&lt;SelectOnExpand&gt;False&lt;/SelectOnExpand&gt;&lt;FilterRowButtonStyle&gt;ConditionOperatorDropDown&lt;/FilterRowButtonStyle&gt;&lt;DefaultFilterRowComparison&gt;Contains&lt;/DefaultFilterRowComparison&gt;&lt;FilterRowUpdateMode&gt;WhenValueChanges&lt;/FilterRowUpdateMode&gt;&lt;/GridEXLayoutData&gt;</value>
   </data>
   <metadata name="mS_GridX_Setting2.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>302, 3</value>
@@ -392,6 +376,41 @@
         etCo0WOtyUQ4wGDlgARTajwZoTlaagOU5zsk+GjGIZqjpTbA3eoe8T/pZ6/GIZqjpTbAncpu8T+r8XSE
         5mipDNCtJrequ6T0RY9+xiBHo0aPtSYTWf0tl9vL22SgojfbfITmaNTosdZkIlPocVMY8bT1oMXdcO2O
         HUqHcljZ1A3X7uD2YgiekqOu569uuH8Uzv0CcEma6fiiEFoAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="NsAnnualAlarm.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
 </value>
   </data>
   <data name="NzGridItems_Layout_0_Reference_0.Instance" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
@@ -569,7 +588,7 @@
         RudN65tdA8sHzg46DF645Xrr8m2v29fvrLwzMBQydHc4cnjkLvvu5L2key/vZ9yff7DpIfph4SOpR+WP
         lR7X/aj3Y+uI5ciZUdfRvidBTx6Mscae/5T+04fx/Kfkp+UTqhONk2aTp6fcp24+W/1s/Hnq8/npgp+l
         f65+ofviu18cf+mbWTUz/pL/cuHX4lfyr468Xva6e9Z/9vGb5Dfzc4Vv5d8efcd41/s+7P3EfOYH7IeK
-        j3ofuz55f3q4kLyw8Bv3hPP74uYdwgAAAAlwSFlzAAALEAAACxABrSO9dQAACMpJREFUWEfFlXlQ1FcS
+        j3ofuz55f3q4kLyw8Bv3hPP74uYdwgAAAAlwSFlzAAALDwAACw8BkvkDpQAACMpJREFUWEfFlXlQ1FcS
         x3+/AUGMQHQ9divrsSrF6hpTSoyuuiRaanZVEBVFFAVdFQkQVw1C1OgqIWq84hVjUJRoABW5jwElyCWH
         v5kBhhlmYA5mhjmYiwF0uKR6+00BZRR3q/YPQ9Wn3ut+/bq/r9+bHxQA/KYM6XybDOl8mwzpfJsM6Xyb
         DOl8m1Av9IIhyTj13hxkPxKH3EOYlyA28ZP1OR2dndT/C9Xbwh9Ug8lGITuRDD47ot7cVNLc1So3dFuU

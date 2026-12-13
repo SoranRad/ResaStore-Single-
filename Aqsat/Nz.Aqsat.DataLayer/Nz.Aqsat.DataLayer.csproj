@@ -82,6 +82,7 @@
     <Compile Include="DapperConfig\Bill\RemaindConfig.cs" />
     <Compile Include="DapperConfig\Bill\RemaindPeopleConfig.cs" />
     <Compile Include="DapperConfig\Model\Aqsat_Main_DapperConfiguration.cs" />
+    <Compile Include="DapperConfig\Report\AnnualReportUpdateConfig.cs" />
     <Compile Include="DapperConfig\Report\AqsatHeadCountConfig.cs" />
     <Compile Include="DapperConfig\Report\AqsatList_DapperConfig.cs" />
     <Compile Include="DapperConfig\Report\AqsatMoedGozashteAshxas_DapperConfig.cs" />
@@ -104,6 +105,10 @@
     <Compile Include="Migrations\202512170843456_make_date_payment_nullable.cs" />
     <Compile Include="Migrations\202512170843456_make_date_payment_nullable.Designer.cs">
       <DependentUpon>202512170843456_make_date_payment_nullable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202612130647125_add-annual-remember.cs" />
+    <Compile Include="Migrations\202612130647125_add-annual-remember.Designer.cs">
+      <DependentUpon>202612130647125_add-annual-remember.cs</DependentUpon>
     </Compile>
     <Compile Include="Migrations\Configuration.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -136,6 +141,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Migrations\202512170843456_make_date_payment_nullable.resx">
       <DependentUpon>202512170843456_make_date_payment_nullable.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202612130647125_add-annual-remember.resx">
+      <DependentUpon>202612130647125_add-annual-remember.cs</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />

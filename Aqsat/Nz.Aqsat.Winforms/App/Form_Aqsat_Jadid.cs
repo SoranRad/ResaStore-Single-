@@ -171,14 +171,14 @@ namespace Nz.Aqsat.Winforms.App
 
 				NsGridEdit.Show();
 				NsGridRizAdd.Hide();
-				//panel1.Hide();
 
-				var AnyConfirmed = _Aqsat.AqsatRizs.Any(x => x.isPardaxt);
-				NsDoreQest.Enabled = !AnyConfirmed;
-				NsStartDate.Enabled = !AnyConfirmed;
-				NsTedadAqsat.Enabled = false;
-				//NsRoundMablaq.Enabled = !AnyConfirmed;
+				var AnyConfirmed				= _Aqsat.AqsatRizs.Any(x => x.isPardaxt);
+				NsDoreQest.Enabled				= !AnyConfirmed;
+				NsStartDate.Enabled				= !AnyConfirmed;
+				NsTedadAqsat.Enabled			= false;
 
+				NzAnnualAlarm.Checked			= _Aqsat.AnnualRemember;
+				NsAnnualDayAlarm.MS_Decimal		= _Aqsat.AnnualRememberDay;
 
 				NzSerial.Focus();
 				_DoRefresh = true;
@@ -345,8 +345,11 @@ namespace Nz.Aqsat.Winforms.App
 				_Aqsat.DarsadSoud				= NsDarsadSud.MS_Decimal;
 				_Aqsat.MablaqSoud				= NsMablaqSoud.MS_Decimal;
 				_Aqsat.MablaqFinalAqsat			= NsMablaqFinalAqsat.MS_Decimal;
+				_Aqsat.TedadAqsat				= (byte)NsTedadAqsat.MS_Decimal;
+				
+				_Aqsat.AnnualRemember			= NzAnnualAlarm.Checked;
+				_Aqsat.AnnualRememberDay		= (byte)NsAnnualDayAlarm.MS_Decimal;
 
-				_Aqsat.TedadAqsat = (byte)NsTedadAqsat.MS_Decimal;
 
 				var zamen						= NsZamen.MS_Get_Selected() as People;
 				_Aqsat.FK_Zamen					= zamen?.ID;

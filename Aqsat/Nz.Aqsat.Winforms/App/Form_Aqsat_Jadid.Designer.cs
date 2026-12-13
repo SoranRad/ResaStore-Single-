@@ -198,7 +198,7 @@
 			this.NsAnnualDateLabel.BackColor = System.Drawing.Color.Transparent;
 			this.NsAnnualDateLabel.Font = new System.Drawing.Font("IRANSans(Small)", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(178)));
 			this.NsAnnualDateLabel.ForeColor = System.Drawing.Color.Teal;
-			this.NsAnnualDateLabel.Location = new System.Drawing.Point(79, 270);
+			this.NsAnnualDateLabel.Location = new System.Drawing.Point(61, 270);
 			this.NsAnnualDateLabel.Name = "NsAnnualDateLabel";
 			this.NsAnnualDateLabel.RightToLeft = System.Windows.Forms.RightToLeft.No;
 			this.NsAnnualDateLabel.Size = new System.Drawing.Size(54, 23);

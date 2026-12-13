@@ -232,7 +232,7 @@ namespace Nz.Aqsat.Winforms.App
 			EditItem();
 		}
 
-        private async void NzGridItems_ColumnButtonClick	(object sender, ColumnActionEventArgs e)
+        private async void		NzGridItems_ColumnButtonClick	(object sender, ColumnActionEventArgs e)
         {
 	        var dataRow = NzGridItems.CurrentRow.DataRow as Aqsat_Riz;
 
@@ -268,5 +268,17 @@ namespace Nz.Aqsat.Winforms.App
 				);
 			}
 		}
-    }
+		private void			NsAnnualAlarm_Click				(object sender, EventArgs e)
+		{
+			if (!NzGridHeads.GetCheckedRows().Any())
+			{
+				MS_Message.Show("یک یا چند ردیف را انتخاب کنید.");
+				return;
+			}
+
+			var ids = NzGridHeads.GetCheckedRows().Select(x => (x.DataRow as AqsatList).ID);
+			if(new FormUpdateAnuual(ids).ShowDialog(this.Parent) == DialogResult.OK)
+				RefreshGrid();
+		}
+	}
 }
