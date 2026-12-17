@@ -354,9 +354,14 @@ namespace SmsBan.Core
 			{
 				using (var db = SmsBanDb.Create(_options.ConnectionString))
 				{
+					// فقط ستون‌های لازم برای تطبیق خوانده می‌شوند (نه متن پیامک).
 					var rows = db.tbl_SmsArchive
 						.Where(x => x.SmsReference != null && x.SmsReference != "")
+						.Select(x => new { x.ID, x.SmsReference, x.Status })
 						.ToList();
+
+					var toSentIds	= new List<long>();
+					var toFailIds	= new List<long>();
 
 					foreach (var row in rows)
 					{
@@ -364,9 +369,7 @@ namespace SmsBan.Core
 						if (row.Status == (int)SmsMessageStatus.Failed
 							&& SmsReferenceParser.Overlaps(row.SmsReference, sentReferences))
 						{
-							row.Status			= (int)SmsMessageStatus.Sent;
-							row.ErrorMessage	= null;
-							updated++;
+							toSentIds.Add(row.ID);
 							continue;
 						}
 
@@ -374,13 +377,35 @@ namespace SmsBan.Core
 						if (row.Status == (int)SmsMessageStatus.Sent
 							&& SmsReferenceParser.Overlaps(row.SmsReference, failedReferences))
 						{
-							row.Status = (int)SmsMessageStatus.Failed;
-
-							if (!string.IsNullOrEmpty(failureText))
-								row.ErrorMessage = failureText;
-
-							updated++;
+							toFailIds.Add(row.ID);
 						}
+					}
+
+					foreach (var id in toSentIds)
+					{
+						var row = db.tbl_SmsArchive.Find(id);
+
+						if (row == null)
+							continue;
+
+						row.Status			= (int)SmsMessageStatus.Sent;
+						row.ErrorMessage	= null;
+						updated++;
+					}
+
+					foreach (var id in toFailIds)
+					{
+						var row = db.tbl_SmsArchive.Find(id);
+
+						if (row == null)
+							continue;
+
+						row.Status = (int)SmsMessageStatus.Failed;
+
+						if (!string.IsNullOrEmpty(failureText))
+							row.ErrorMessage = failureText;
+
+						updated++;
 					}
 
 					if (updated > 0)

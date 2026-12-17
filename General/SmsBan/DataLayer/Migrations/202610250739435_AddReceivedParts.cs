@@ -12,7 +12,7 @@
         
         public override void Down()
         {
-            DropColumn("SmsBan.tbl_SmsInbox", "ReceivedParts");
+            //DropColumn("SmsBan.tbl_SmsInbox", "ReceivedParts");
         }
     }
 }

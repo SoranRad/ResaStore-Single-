@@ -1,4 +1,5 @@
-﻿using ShareLib.Sms;
+﻿using ShareLib.Models.Report;
+using ShareLib.Sms;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -33,6 +34,7 @@ namespace ShareLib.Interfaces
 			string TARIKH_TASVIEH = null
 		);
 
+		Task<bool> SendTemplatedMessageToMany(IEnumerable<PeopleMobile> Contacts, string TemplatedMessage);
 
 		Task<SmsCustomerInfo>	GetAccountInfo			(string username);
 		Task<bool>				SendRemainAlarm			(long PhoneNumber, string NAME, decimal MONY);

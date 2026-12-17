@@ -233,6 +233,7 @@
 			this.NsSendSms.Name = "NsSendSms";
 			this.NsSendSms.Size = new System.Drawing.Size(219, 28);
 			this.NsSendSms.Text = "ارسال پیامک";
+			this.NsSendSms.Click += new System.EventHandler(this.NsSendSms_Click);
 			// 
 			// NaQueueMangerMnu
 			// 

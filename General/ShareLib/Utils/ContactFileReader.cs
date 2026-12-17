@@ -8,6 +8,7 @@ using System.Threading;
 using System.Threading.Tasks;
 using ExcelDataReader;
 using ShareLib.Models;
+using ShareLib.Models.Report;
 
 namespace ShareLib.Utils
 {
@@ -63,7 +64,7 @@ namespace ShareLib.Utils
         /// <summary>
         /// خواندن فایل و برگرداندن لیست افراد با نام (title) و موبایل نرمال‌شده (mobile).
         /// </summary>
-        public List<People> Read(string filePath)
+        public List<PeopleMobile> Read(string filePath)
         {
             return ReadCore(filePath, CancellationToken.None);
         }
@@ -72,7 +73,7 @@ namespace ShareLib.Utils
         /// نسخه غیرهم‌زمان <see cref="Read"/>؛ خواندن روی ترد ThreadPool انجام می‌شود
         /// تا رابط کاربری قفل نشود و در صورت نیاز قابل لغو باشد.
         /// </summary>
-        public Task<List<People>> ReadAsync(string filePath, CancellationToken cancellationToken = default(CancellationToken))
+        public Task<List<PeopleMobile>> ReadAsync(string filePath, CancellationToken cancellationToken = default(CancellationToken))
         {
             if (filePath == null)
                 throw new ArgumentNullException(nameof(filePath));
@@ -80,7 +81,51 @@ namespace ShareLib.Utils
             return Task.Run(() => ReadCore(filePath, cancellationToken), cancellationToken);
         }
 
-        private List<People> ReadCore(string filePath, CancellationToken cancellationToken)
+        /// <summary>
+        /// حذف شماره‌های تکراری از یک لیست؛ برای هر شماره، اولین مورد حفظ و بقیه حذف می‌شوند.
+        /// مقایسه بر اساس شماره نرمال‌شده انجام می‌شود، بنابراین ۰۹۱۴…، +98 914… و 0914… یکسان‌اند.
+        /// برای شماره‌های نامعتبر، متن خام مقایسه می‌شود و ردیف‌های بدون شماره حذف نمی‌شوند.
+        /// </summary>
+        /// <param name="people">لیست افراد؛ می‌تواند null باشد.</param>
+        /// <returns>لیست جدید بدون شماره‌های تکراری، با حفظ ترتیب اصلی.</returns>
+        public static List<PeopleMobile> RemoveDuplicateMobiles(IEnumerable<PeopleMobile> people)
+        {
+            var result = new List<PeopleMobile>();
+
+            if (people == null)
+                return result;
+
+            var seen = new HashSet<string>(StringComparer.Ordinal);
+
+            foreach (PeopleMobile person in people)
+            {
+                if (person == null)
+                    continue;
+
+                string key = MobileNumberNormalizer.Normalize(person.Mobile);
+
+                if (key == null)
+                {
+                    string raw = (person.Mobile ?? string.Empty).Trim();
+
+                    // ردیف بدون شماره، شماره تکراری ندارد و حفظ می‌شود.
+                    if (raw.Length == 0)
+                    {
+                        result.Add(person);
+                        continue;
+                    }
+
+                    key = raw;
+                }
+
+                if (seen.Add(key))
+                    result.Add(person);
+            }
+
+            return result;
+        }
+
+        private List<PeopleMobile> ReadCore(string filePath, CancellationToken cancellationToken)
         {
             ResetCounters();
 
@@ -101,7 +146,7 @@ namespace ShareLib.Utils
             }
 
             if (content.Length == 0)
-                return new List<People>();
+                return new List<PeopleMobile>();
 
             List<string[]> rows;
             try
@@ -237,7 +282,7 @@ namespace ShareLib.Utils
             return (Convert.ToString(value, CultureInfo.InvariantCulture) ?? string.Empty).Trim();
         }
 
-        private List<People> BuildPeople(List<string[]> rows, CancellationToken cancellationToken)
+        private List<PeopleMobile> BuildPeople(List<string[]> rows, CancellationToken cancellationToken)
         {
             // ردیف‌های کاملاً خالی حذف می‌شوند.
             var nonEmptyRows = rows
@@ -245,7 +290,7 @@ namespace ShareLib.Utils
                 .ToList();
 
             if (nonEmptyRows.Count == 0)
-                return new List<People>();
+                return new List<PeopleMobile>();
 
             int headerRowIndex;
             int mobileColumnIndex;
@@ -255,8 +300,8 @@ namespace ShareLib.Utils
 
             int firstDataRow = headerRowIndex >= 0 ? headerRowIndex + 1 : 0;
 
-            var result  = new List<People>();
-            var seen    = new Dictionary<string, People>(StringComparer.Ordinal);
+            var result  = new List<PeopleMobile>();
+            var seen    = new Dictionary<string, PeopleMobile>(StringComparer.Ordinal);
 
             for (int rowIndex = firstDataRow; rowIndex < nonEmptyRows.Count; rowIndex++)
             {
@@ -276,22 +321,22 @@ namespace ShareLib.Utils
 
                 string name = CleanName(GetCell(cells, nameColumnIndex));
 
-                People existing;
+                PeopleMobile existing;
                 if (seen.TryGetValue(mobile, out existing))
                 {
                     DuplicateMobileRows++;
 
                     // اگر ردیف اول نام نداشت و ردیف تکراری نام داشت، نام از دست نرود.
-                    if (string.IsNullOrEmpty(existing.title) && name.Length > 0)
-                        existing.title = name;
+                    if (string.IsNullOrEmpty(existing.Title) && name.Length > 0)
+                        existing.Title = name;
 
                     continue;
                 }
 
-                var person = new People
-                {
-                    title  = name,
-                    mobile = mobile
+                var person = new PeopleMobile
+{
+                    Title  = name,
+                    Mobile = mobile
                 };
 
                 seen[mobile] = person;

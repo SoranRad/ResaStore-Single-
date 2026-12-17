@@ -35,6 +35,14 @@ namespace SmsBan.DataLayer.Configure
 			this.HasIndex					(x => x.DedupHash).IsUnique();
 
 			this.HasIndex					(x => x.ReceivedAt);
+
+			// خواندن گفتگو و آخرین فعالیت بر اساس شماره‌ی فرستنده.
+			this.HasIndex					(x => new { x.TelNumber, x.ReceivedAt })
+				.HasName					("IX_TelNumber_ReceivedAt");
+
+			// حذف پیامک از مودم پس از ذخیره، بر اساس اندیس حافظه.
+			this.HasIndex					(x => x.ModemIndex)
+				.HasName					("IX_ModemIndex");
 		}
 	}
 }

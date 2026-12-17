@@ -105,6 +105,7 @@
     <Compile Include="DapperConfig\KalaXadamatConfig.cs" />
     <Compile Include="DapperConfig\LoginConfig.cs" />
     <Compile Include="DapperConfig\NoteOfDateConfig.cs" />
+    <Compile Include="DapperConfig\PeopleMobileConfig.cs" />
     <Compile Include="DapperConfig\SummaryNoteConfig.cs" />
     <Compile Include="Migrations\202511200647043_InitialCreation.cs" />
     <Compile Include="Migrations\202511200647043_InitialCreation.Designer.cs">

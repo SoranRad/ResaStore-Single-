@@ -29,7 +29,14 @@ namespace SmsBan.DataLayer.Configure
 
 			// محاسبه‌ی سهمیه‌ی دقیقه و روز روی همین ستون‌ها انجام می‌شود.
 			this.HasIndex					(x => new { x.Status, x.SentAt });
-			this.HasIndex					(x => x.SentAt);
+
+			// خواندن گفتگو و آخرین فعالیت بر اساس شماره‌ی مخاطب.
+			this.HasIndex					(x => new { x.PhoneNumber, x.SentAt })
+				.HasName					("IX_PhoneNumber_SentAt");
+
+			// فیلتر آرشیو بر اساس وضعیت و بازه‌ی تاریخ ثبت.
+			this.HasIndex					(x => new { x.Status, x.CreatedAt })
+				.HasName					("IX_Status_CreatedAt");
 		}
 	}
 }

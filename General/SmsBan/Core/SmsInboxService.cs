@@ -414,13 +414,16 @@ namespace SmsBan.Core
 			{
 				using (var db = CreateContext())
 				{
+					// فقط ستون‌های لازم برای تطبیق خوانده می‌شوند (نه متن پیامک).
 					var rows = db.tbl_SmsArchive
 						.Where(x => x.SmsReference != null && x.SmsReference != "")
+						.Select(x => new { x.ID, x.SmsReference, x.Status, x.IsDelivered })
 						.ToList();
 
-					var delivered	= 0;
-					var failed		= 0;
-					var now			= DateTime.Now;
+					var deliveredIds	= new List<long>();
+					var failedIds		= new List<long>();
+					var failures		= new Dictionary<long, string>();
+					var now				= DateTime.Now;
 
 					foreach (var report in reports)
 					{
@@ -446,6 +449,8 @@ namespace SmsBan.Core
 							continue;
 						}
 
+						var failureText = string.Format("گزارش تحویل: {0}", DescribeTpSt(status.Value));
+
 						foreach (var row in rows)
 						{
 							if (!SmsReferenceParser.Overlaps(row.SmsReference, references))
@@ -457,11 +462,8 @@ namespace SmsBan.Core
 								if (row.IsDelivered)
 									continue;
 
-								row.IsDelivered			= true;
-								row.DeliveredAt			= now;
-								row.DeliveredAtShamsi	= JalaliDate.ToShamsi(now);
-
-								delivered++;
+								if (!deliveredIds.Contains(row.ID))
+									deliveredIds.Add(row.ID);
 							}
 							else if (status.Value >= 0x40)
 							{
@@ -469,14 +471,48 @@ namespace SmsBan.Core
 								if (row.Status == (int)SmsMessageStatus.Failed && row.IsDelivered)
 									continue;
 
-								row.Status		= (int)SmsMessageStatus.Failed;
-								row.ErrorMessage = string.Format("گزارش تحویل: {0}", DescribeTpSt(status.Value));
+								if (!failedIds.Contains(row.ID))
+									failedIds.Add(row.ID);
 
-								failed++;
+								failures[row.ID] = failureText;
 							}
 
 							// 0x01 و بازه‌ی 0x20 تا 0x25 یعنی «در حال تلاش»؛ کاری لازم نیست.
 						}
+					}
+
+					var delivered	= 0;
+					var failed		= 0;
+
+					foreach (var id in deliveredIds)
+					{
+						var row = db.tbl_SmsArchive.Find(id);
+
+						if (row == null || row.IsDelivered)
+							continue;
+
+						row.IsDelivered			= true;
+						row.DeliveredAt			= now;
+						row.DeliveredAtShamsi	= JalaliDate.ToShamsi(now);
+
+						delivered++;
+					}
+
+					foreach (var id in failedIds)
+					{
+						var row = db.tbl_SmsArchive.Find(id);
+
+						if (row == null)
+							continue;
+
+						row.Status = (int)SmsMessageStatus.Failed;
+
+						string failureText;
+
+						if (failures.TryGetValue(id, out failureText))
+							row.ErrorMessage = failureText;
+
+						failed++;
 					}
 
 					if (delivered > 0 || failed > 0)

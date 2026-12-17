@@ -267,6 +267,11 @@ namespace NZ.General.WinForms.Provider
 		{
 			new FormConfigModem().ShowDialog(GeneralProvider.MainForm);
 		}
+
+		private void NsSendSms_Click(object sender, EventArgs e)
+		{
+            new FormSendSms().ShowDialog(GeneralProvider.MainForm);
+		}
 	}
 	}
 

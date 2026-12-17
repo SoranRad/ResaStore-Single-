@@ -4,6 +4,7 @@ using NZ.General.WinForms.Setting;
 using ShareLib;
 using ShareLib.Interfaces;
 using ShareLib.Models;
+using ShareLib.Models.Report;
 using ShareLib.Sms;
 using ShareLib.Utils;
 using SmsBan.Core;
@@ -13,6 +14,8 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Windows.Forms;
+using System.Xml.Linq;
 using static Stimulsoft.Report.StiOptions;
 
 namespace NZ.General.WinForms.Sms
@@ -183,18 +186,30 @@ namespace NZ.General.WinForms.Sms
 				return false;
 
 			var message		= template.Message.Replace("#" + nameof(PhoneNumber) + "#",		PhoneNumber.ToString());
-			message			= message.Replace("#" + nameof(NAME) + "#",				NAME);
-			message			= message.Replace("#" + nameof(SERIAL) + "#",				SERIAL);
-			message			= message.Replace("#" + nameof(PRICE) + "#",				PRICE.ToString("N"));
-			message			= message.Replace("#" + nameof(DATE) + "#",				DATE);
-			message			= message.Replace("#" + nameof(MANDE_HESAB) + "#",			MANDE_HESAB);
-			message			= message.Replace("#" + nameof(TARIKH_TASVIEH) + "#",		TARIKH_TASVIEH);
+			message			= message.Replace("#" + nameof(NAME) + "#",						NAME);
+			message			= message.Replace("#" + nameof(SERIAL) + "#",					SERIAL);
+			message			= message.Replace("#" + nameof(PRICE) + "#",					PRICE.ToString("N"));
+			message			= message.Replace("#" + nameof(DATE) + "#",						DATE);
+			message			= message.Replace("#" + nameof(MANDE_HESAB) + "#",				MANDE_HESAB);
+			message			= message.Replace("#" + nameof(TARIKH_TASVIEH) + "#",			TARIKH_TASVIEH);
 
 			message = message.Replace("\n", "\r");
 
-
 			var i = _service.Enqueue(PhoneNumber.ToString(), message, SmsPriority.Normal);
 			return i > 0;
+		}
+
+		public async Task<bool> SendTemplatedMessageToMany(IEnumerable<PeopleMobile> Contacts,string TemplatedMessage)
+		{
+			var r = Contacts.Select(x => new SmsRequest()
+			{
+				Text = TemplatedMessage.Replace("#PhoneNumber#", x.Mobile).Replace("#NAME#", x.Title),
+				PhoneNumber = x.Mobile,
+				Priority = SmsPriority.Normal
+			});
+			_service.EnqueueMany(r, SmsPriority.Normal);
+
+			return true;
 		}
 
 		public async Task<bool> SendRemainAlarm(long PhoneNumber, string NAME, decimal MONY)

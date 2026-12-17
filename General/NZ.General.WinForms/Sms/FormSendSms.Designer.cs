@@ -29,9 +29,11 @@
 		private void InitializeComponent()
 		{
 			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormSendSms));
-			Janus.Windows.GridEX.GridEXLayout mS_GridX1_DesignTimeLayout = new Janus.Windows.GridEX.GridEXLayout();
-			this.mS_GridX1 = new MS_Control.Controls.MS_GridX();
+			Janus.Windows.GridEX.GridEXLayout NsGridPeople_DesignTimeLayout = new Janus.Windows.GridEX.GridEXLayout();
+			this.NsGridPeople = new MS_Control.Controls.MS_GridX();
 			this.NsGroupBoxSmsInfo = new Janus.Windows.EditControls.UIGroupBox();
+			this.NsPeopleMobile = new MS_Control.Controls.MS_Button_GridX();
+			this.NsExcel = new MS_Control.Controls.MS_Button_GridX();
 			this.uiGroupBox1 = new Janus.Windows.EditControls.UIGroupBox();
 			this.flowLayoutPanel1 = new System.Windows.Forms.FlowLayoutPanel();
 			this.NsMobile = new MS_Control.Controls.MS_Button_GridX();
@@ -41,9 +43,11 @@
 			this.NsMessage = new System.Windows.Forms.RichTextBox();
 			this.uiGroupBox2 = new Janus.Windows.EditControls.UIGroupBox();
 			this.ms_Save = new MS_Control.Controls.MS_Button_GridX();
-			this.mS_Button_GridX1 = new MS_Control.Controls.MS_Button_GridX();
-			this.mS_Button_GridX2 = new MS_Control.Controls.MS_Button_GridX();
-			((System.ComponentModel.ISupportInitialize)(this.mS_GridX1)).BeginInit();
+			this.NsLableCounter = new MS_Control.Controls.MS_Lable_Ex();
+			this.openFileDialog1 = new System.Windows.Forms.OpenFileDialog();
+			this.mS_Notify1 = new MS_Control.Controls.MS_Notify();
+			this.NsLoading = new System.Windows.Forms.PictureBox();
+			((System.ComponentModel.ISupportInitialize)(this.NsGridPeople)).BeginInit();
 			((System.ComponentModel.ISupportInitialize)(this.NsGroupBoxSmsInfo)).BeginInit();
 			this.NsGroupBoxSmsInfo.SuspendLayout();
 			((System.ComponentModel.ISupportInitialize)(this.uiGroupBox1)).BeginInit();
@@ -51,60 +55,62 @@
 			this.flowLayoutPanel1.SuspendLayout();
 			((System.ComponentModel.ISupportInitialize)(this.uiGroupBox2)).BeginInit();
 			this.uiGroupBox2.SuspendLayout();
+			((System.ComponentModel.ISupportInitialize)(this.NsLoading)).BeginInit();
 			this.SuspendLayout();
 			// 
-			// mS_GridX1
+			// NsGridPeople
 			// 
-			this.mS_GridX1.AllowEdit = Janus.Windows.GridEX.InheritableBoolean.False;
-			this.mS_GridX1.AllowRemoveColumns = Janus.Windows.GridEX.InheritableBoolean.True;
-			this.mS_GridX1.AlternatingColors = true;
-			this.mS_GridX1.AlternatingRowFormatStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-			this.mS_GridX1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+			this.NsGridPeople.AllowEdit = Janus.Windows.GridEX.InheritableBoolean.False;
+			this.NsGridPeople.AllowRemoveColumns = Janus.Windows.GridEX.InheritableBoolean.True;
+			this.NsGridPeople.AlternatingColors = true;
+			this.NsGridPeople.AlternatingRowFormatStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+			this.NsGridPeople.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Right)));
-			this.mS_GridX1.BackColor = System.Drawing.Color.WhiteSmoke;
-			this.mS_GridX1.BorderStyle = Janus.Windows.GridEX.BorderStyle.RaisedLight3D;
-			this.mS_GridX1.BuiltInTextsData = resources.GetString("mS_GridX1.BuiltInTextsData");
-			this.mS_GridX1.ColumnAutoResize = true;
-			this.mS_GridX1.ColumnSetNavigation = Janus.Windows.GridEX.ColumnSetNavigation.ColumnSet;
-			this.mS_GridX1.Cursor = System.Windows.Forms.Cursors.Arrow;
-			this.mS_GridX1.DefaultFilterRowComparison = Janus.Windows.GridEX.FilterConditionOperator.Contains;
-			mS_GridX1_DesignTimeLayout.LayoutString = resources.GetString("mS_GridX1_DesignTimeLayout.LayoutString");
-			this.mS_GridX1.DesignTimeLayout = mS_GridX1_DesignTimeLayout;
-			this.mS_GridX1.DynamicFiltering = true;
-			this.mS_GridX1.EnterKeyBehavior = Janus.Windows.GridEX.EnterKeyBehavior.None;
-			this.mS_GridX1.FilterMode = Janus.Windows.GridEX.FilterMode.Automatic;
-			this.mS_GridX1.FilterRowButtonStyle = Janus.Windows.GridEX.FilterRowButtonStyle.ConditionOperatorDropDown;
-			this.mS_GridX1.FilterRowFormatStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
-			this.mS_GridX1.FilterRowUpdateMode = Janus.Windows.GridEX.FilterRowUpdateMode.WhenValueChanges;
-			this.mS_GridX1.FocusCellDisplayMode = Janus.Windows.GridEX.FocusCellDisplayMode.UseSelectedFormatStyle;
-			this.mS_GridX1.FocusStyle = Janus.Windows.GridEX.FocusStyle.Solid;
-			this.mS_GridX1.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.mS_GridX1.FrozenColumns = 2;
-			this.mS_GridX1.GridLineColor = System.Drawing.Color.Black;
-			this.mS_GridX1.GridLines = Janus.Windows.GridEX.GridLines.Vertical;
-			this.mS_GridX1.GridLineStyle = Janus.Windows.GridEX.GridLineStyle.Solid;
-			this.mS_GridX1.GroupByBoxVisible = false;
-			this.mS_GridX1.HeaderFormatStyle.BackColorGradient = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(192)))), ((int)(((byte)(255)))));
-			this.mS_GridX1.HeaderFormatStyle.ForeColor = System.Drawing.Color.Black;
-			this.mS_GridX1.HideSelection = Janus.Windows.GridEX.HideSelection.HighlightInactive;
-			this.mS_GridX1.Location = new System.Drawing.Point(495, 1);
-			this.mS_GridX1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
-			this.mS_GridX1.Name = "mS_GridX1";
-			this.mS_GridX1.Office2007ColorScheme = Janus.Windows.GridEX.Office2007ColorScheme.Custom;
-			this.mS_GridX1.Office2007CustomColor = System.Drawing.SystemColors.HotTrack;
-			this.mS_GridX1.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-			this.mS_GridX1.RowHeaderContent = Janus.Windows.GridEX.RowHeaderContent.RowIndex;
-			this.mS_GridX1.SelectedFormatStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(224)))), ((int)(((byte)(192)))));
-			this.mS_GridX1.SelectedFormatStyle.ForeColor = System.Drawing.Color.Black;
-			this.mS_GridX1.SelectedInactiveFormatStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(224)))), ((int)(((byte)(192)))));
-			this.mS_GridX1.SelectionMode = Janus.Windows.GridEX.SelectionMode.MultipleSelectionSameTable;
-			this.mS_GridX1.SelectOnExpand = false;
-			this.mS_GridX1.Size = new System.Drawing.Size(328, 523);
-			this.mS_GridX1.TabIndex = 720;
-			this.mS_GridX1.TotalRowFormatStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
-			this.mS_GridX1.TotalRowPosition = Janus.Windows.GridEX.TotalRowPosition.BottomFixed;
-			this.mS_GridX1.TreeLineColor = System.Drawing.Color.Black;
-			this.mS_GridX1.VisualStyle = Janus.Windows.GridEX.VisualStyle.Office2007;
+			this.NsGridPeople.BackColor = System.Drawing.Color.WhiteSmoke;
+			this.NsGridPeople.BorderStyle = Janus.Windows.GridEX.BorderStyle.RaisedLight3D;
+			this.NsGridPeople.BuiltInTextsData = resources.GetString("NsGridPeople.BuiltInTextsData");
+			this.NsGridPeople.ColumnAutoResize = true;
+			this.NsGridPeople.ColumnSetNavigation = Janus.Windows.GridEX.ColumnSetNavigation.ColumnSet;
+			this.NsGridPeople.Cursor = System.Windows.Forms.Cursors.Arrow;
+			this.NsGridPeople.DefaultFilterRowComparison = Janus.Windows.GridEX.FilterConditionOperator.Contains;
+			NsGridPeople_DesignTimeLayout.LayoutString = resources.GetString("NsGridPeople_DesignTimeLayout.LayoutString");
+			this.NsGridPeople.DesignTimeLayout = NsGridPeople_DesignTimeLayout;
+			this.NsGridPeople.DynamicFiltering = true;
+			this.NsGridPeople.EnterKeyBehavior = Janus.Windows.GridEX.EnterKeyBehavior.None;
+			this.NsGridPeople.FilterMode = Janus.Windows.GridEX.FilterMode.Automatic;
+			this.NsGridPeople.FilterRowButtonStyle = Janus.Windows.GridEX.FilterRowButtonStyle.ConditionOperatorDropDown;
+			this.NsGridPeople.FilterRowFormatStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+			this.NsGridPeople.FilterRowUpdateMode = Janus.Windows.GridEX.FilterRowUpdateMode.WhenValueChanges;
+			this.NsGridPeople.FocusCellDisplayMode = Janus.Windows.GridEX.FocusCellDisplayMode.UseSelectedFormatStyle;
+			this.NsGridPeople.FocusStyle = Janus.Windows.GridEX.FocusStyle.Solid;
+			this.NsGridPeople.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
+			this.NsGridPeople.FrozenColumns = 2;
+			this.NsGridPeople.GridLineColor = System.Drawing.Color.Black;
+			this.NsGridPeople.GridLines = Janus.Windows.GridEX.GridLines.Vertical;
+			this.NsGridPeople.GridLineStyle = Janus.Windows.GridEX.GridLineStyle.Solid;
+			this.NsGridPeople.GroupByBoxVisible = false;
+			this.NsGridPeople.HeaderFormatStyle.BackColorGradient = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(192)))), ((int)(((byte)(255)))));
+			this.NsGridPeople.HeaderFormatStyle.ForeColor = System.Drawing.Color.Black;
+			this.NsGridPeople.HideSelection = Janus.Windows.GridEX.HideSelection.HighlightInactive;
+			this.NsGridPeople.Location = new System.Drawing.Point(495, 1);
+			this.NsGridPeople.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+			this.NsGridPeople.Name = "NsGridPeople";
+			this.NsGridPeople.Office2007ColorScheme = Janus.Windows.GridEX.Office2007ColorScheme.Custom;
+			this.NsGridPeople.Office2007CustomColor = System.Drawing.SystemColors.HotTrack;
+			this.NsGridPeople.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+			this.NsGridPeople.RowHeaderContent = Janus.Windows.GridEX.RowHeaderContent.RowIndex;
+			this.NsGridPeople.SelectedFormatStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(224)))), ((int)(((byte)(192)))));
+			this.NsGridPeople.SelectedFormatStyle.ForeColor = System.Drawing.Color.Black;
+			this.NsGridPeople.SelectedInactiveFormatStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(224)))), ((int)(((byte)(192)))));
+			this.NsGridPeople.SelectionMode = Janus.Windows.GridEX.SelectionMode.MultipleSelectionSameTable;
+			this.NsGridPeople.SelectOnExpand = false;
+			this.NsGridPeople.Size = new System.Drawing.Size(328, 523);
+			this.NsGridPeople.TabIndex = 720;
+			this.NsGridPeople.TotalRowFormatStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+			this.NsGridPeople.TotalRowPosition = Janus.Windows.GridEX.TotalRowPosition.BottomFixed;
+			this.NsGridPeople.TreeLineColor = System.Drawing.Color.Black;
+			this.NsGridPeople.VisualStyle = Janus.Windows.GridEX.VisualStyle.Office2007;
+			this.NsGridPeople.RowCheckStateChanged += new Janus.Windows.GridEX.RowCheckStateChangeEventHandler(this.NsGridPeople_RowCheckStateChanged);
 			// 
 			// NsGroupBoxSmsInfo
 			// 
@@ -112,14 +118,72 @@
             | System.Windows.Forms.AnchorStyles.Right)));
 			this.NsGroupBoxSmsInfo.BackColor = System.Drawing.Color.Transparent;
 			this.NsGroupBoxSmsInfo.BorderColor = System.Drawing.Color.LightBlue;
-			this.NsGroupBoxSmsInfo.Controls.Add(this.mS_Button_GridX2);
-			this.NsGroupBoxSmsInfo.Controls.Add(this.mS_Button_GridX1);
+			this.NsGroupBoxSmsInfo.Controls.Add(this.NsPeopleMobile);
+			this.NsGroupBoxSmsInfo.Controls.Add(this.NsExcel);
 			this.NsGroupBoxSmsInfo.Location = new System.Drawing.Point(2, 1);
 			this.NsGroupBoxSmsInfo.Margin = new System.Windows.Forms.Padding(2);
 			this.NsGroupBoxSmsInfo.Name = "NsGroupBoxSmsInfo";
 			this.NsGroupBoxSmsInfo.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
 			this.NsGroupBoxSmsInfo.Size = new System.Drawing.Size(488, 69);
 			this.NsGroupBoxSmsInfo.TabIndex = 817;
+			// 
+			// NsPeopleMobile
+			// 
+			this.NsPeopleMobile.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+			this.NsPeopleMobile.Cursor = System.Windows.Forms.Cursors.Hand;
+			this.NsPeopleMobile.FlatBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
+			this.NsPeopleMobile.Font = new System.Drawing.Font("IRANSans(Small)", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(178)));
+			this.NsPeopleMobile.Image = global::MS_Resource.GlobalResources.Negin__1_1;
+			this.NsPeopleMobile.ImageHorizontalAlignment = Janus.Windows.EditControls.ImageHorizontalAlignment.Far;
+			this.NsPeopleMobile.Location = new System.Drawing.Point(9, 21);
+			this.NsPeopleMobile.MS_BorderColor = System.Drawing.Color.SteelBlue;
+			this.NsPeopleMobile.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
+			this.NsPeopleMobile.MS_Change_Border_Color_On_Enter = false;
+			this.NsPeopleMobile.MS_Change_Color_On_Enter = false;
+			this.NsPeopleMobile.MS_Enter_Border_Color = System.Drawing.Color.Empty;
+			this.NsPeopleMobile.MS_Enter_Color = System.Drawing.Color.Empty;
+			this.NsPeopleMobile.Name = "NsPeopleMobile";
+			this.NsPeopleMobile.Office2007ColorScheme = Janus.Windows.UI.Office2007ColorScheme.Custom;
+			this.NsPeopleMobile.Office2007CustomColor = System.Drawing.Color.DodgerBlue;
+			this.NsPeopleMobile.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+			this.NsPeopleMobile.ShowFocusRectangle = false;
+			this.NsPeopleMobile.Size = new System.Drawing.Size(170, 35);
+			this.NsPeopleMobile.TabIndex = 2;
+			this.NsPeopleMobile.Text = " دریافت لیست مشتریان ";
+			this.NsPeopleMobile.TextHorizontalAlignment = Janus.Windows.EditControls.TextAlignment.Near;
+			this.NsPeopleMobile.UseThemes = false;
+			this.NsPeopleMobile.VisualStyle = Janus.Windows.UI.VisualStyle.Office2007;
+			this.NsPeopleMobile.WordWrap = false;
+			this.NsPeopleMobile.Click += new System.EventHandler(this.NsPeopleMobile_Click);
+			// 
+			// NsExcel
+			// 
+			this.NsExcel.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+			this.NsExcel.Cursor = System.Windows.Forms.Cursors.Hand;
+			this.NsExcel.FlatBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
+			this.NsExcel.Font = new System.Drawing.Font("IRANSans(Small)", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(178)));
+			this.NsExcel.Image = global::MS_Resource.GlobalResources.excel;
+			this.NsExcel.ImageHorizontalAlignment = Janus.Windows.EditControls.ImageHorizontalAlignment.Far;
+			this.NsExcel.Location = new System.Drawing.Point(251, 21);
+			this.NsExcel.MS_BorderColor = System.Drawing.Color.SteelBlue;
+			this.NsExcel.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
+			this.NsExcel.MS_Change_Border_Color_On_Enter = false;
+			this.NsExcel.MS_Change_Color_On_Enter = false;
+			this.NsExcel.MS_Enter_Border_Color = System.Drawing.Color.Empty;
+			this.NsExcel.MS_Enter_Color = System.Drawing.Color.Empty;
+			this.NsExcel.Name = "NsExcel";
+			this.NsExcel.Office2007ColorScheme = Janus.Windows.UI.Office2007ColorScheme.Custom;
+			this.NsExcel.Office2007CustomColor = System.Drawing.Color.CadetBlue;
+			this.NsExcel.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+			this.NsExcel.ShowFocusRectangle = false;
+			this.NsExcel.Size = new System.Drawing.Size(230, 35);
+			this.NsExcel.TabIndex = 2;
+			this.NsExcel.Text = "دریافت از فایل اکسل یا فایل CSV";
+			this.NsExcel.TextHorizontalAlignment = Janus.Windows.EditControls.TextAlignment.Near;
+			this.NsExcel.UseThemes = false;
+			this.NsExcel.VisualStyle = Janus.Windows.UI.VisualStyle.Office2007;
+			this.NsExcel.WordWrap = false;
+			this.NsExcel.Click += new System.EventHandler(this.NsExcel_Click);
 			// 
 			// uiGroupBox1
 			// 
@@ -147,11 +211,11 @@
 			this.flowLayoutPanel1.BackColor = System.Drawing.Color.Transparent;
 			this.flowLayoutPanel1.Controls.Add(this.NsMobile);
 			this.flowLayoutPanel1.Controls.Add(this.NsName);
-			this.flowLayoutPanel1.Location = new System.Drawing.Point(8, 317);
+			this.flowLayoutPanel1.Location = new System.Drawing.Point(8, 324);
 			this.flowLayoutPanel1.Margin = new System.Windows.Forms.Padding(10);
 			this.flowLayoutPanel1.Name = "flowLayoutPanel1";
 			this.flowLayoutPanel1.Padding = new System.Windows.Forms.Padding(5);
-			this.flowLayoutPanel1.Size = new System.Drawing.Size(476, 51);
+			this.flowLayoutPanel1.Size = new System.Drawing.Size(476, 46);
 			this.flowLayoutPanel1.TabIndex = 829;
 			// 
 			// NsMobile
@@ -179,6 +243,7 @@
 			this.NsMobile.UseThemes = false;
 			this.NsMobile.VisualStyle = Janus.Windows.UI.VisualStyle.Office2007;
 			this.NsMobile.WordWrap = false;
+			this.NsMobile.Click += new System.EventHandler(this.ButtonVariables_Click);
 			// 
 			// NsName
 			// 
@@ -205,6 +270,7 @@
 			this.NsName.UseThemes = false;
 			this.NsName.VisualStyle = Janus.Windows.UI.VisualStyle.Office2007;
 			this.NsName.WordWrap = false;
+			this.NsName.Click += new System.EventHandler(this.ButtonVariables_Click);
 			// 
 			// mS_Lable_Ex1
 			// 
@@ -212,7 +278,7 @@
 			this.mS_Lable_Ex1.AutoSize = true;
 			this.mS_Lable_Ex1.BackColor = System.Drawing.Color.Transparent;
 			this.mS_Lable_Ex1.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.mS_Lable_Ex1.Location = new System.Drawing.Point(194, 287);
+			this.mS_Lable_Ex1.Location = new System.Drawing.Point(194, 297);
 			this.mS_Lable_Ex1.MS_BorderColor = System.Drawing.Color.Tan;
 			this.mS_Lable_Ex1.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.None;
 			this.mS_Lable_Ex1.MS_Color_End = System.Drawing.Color.Empty;
@@ -229,15 +295,15 @@
 			this.mS_Lable_Ex2.AutoSize = true;
 			this.mS_Lable_Ex2.BackColor = System.Drawing.Color.Transparent;
 			this.mS_Lable_Ex2.Font = new System.Drawing.Font("IRANSans(Small)", 13F);
-			this.mS_Lable_Ex2.Location = new System.Drawing.Point(262, 12);
+			this.mS_Lable_Ex2.Location = new System.Drawing.Point(288, 15);
 			this.mS_Lable_Ex2.MS_BorderColor = System.Drawing.Color.Tan;
 			this.mS_Lable_Ex2.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.None;
 			this.mS_Lable_Ex2.MS_Color_End = System.Drawing.Color.Empty;
 			this.mS_Lable_Ex2.MS_Color_Start = System.Drawing.Color.Empty;
 			this.mS_Lable_Ex2.Name = "mS_Lable_Ex2";
-			this.mS_Lable_Ex2.Size = new System.Drawing.Size(214, 23);
+			this.mS_Lable_Ex2.Size = new System.Drawing.Size(197, 23);
 			this.mS_Lable_Ex2.TabIndex = 827;
-			this.mS_Lable_Ex2.Text = "قالب پیامک برای مانده حساب شخض :";
+			this.mS_Lable_Ex2.Text = "قالب پیامک برای ارسال به اشخاص :";
 			this.mS_Lable_Ex2.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
 			// 
 			// NsMessage
@@ -257,7 +323,9 @@
             | System.Windows.Forms.AnchorStyles.Right)));
 			this.uiGroupBox2.BackColor = System.Drawing.Color.Transparent;
 			this.uiGroupBox2.BorderColor = System.Drawing.Color.LightBlue;
+			this.uiGroupBox2.Controls.Add(this.NsLoading);
 			this.uiGroupBox2.Controls.Add(this.ms_Save);
+			this.uiGroupBox2.Controls.Add(this.NsLableCounter);
 			this.uiGroupBox2.Location = new System.Drawing.Point(3, 452);
 			this.uiGroupBox2.Margin = new System.Windows.Forms.Padding(2);
 			this.uiGroupBox2.Name = "uiGroupBox2";
@@ -293,62 +361,41 @@
 			this.ms_Save.UseThemes = false;
 			this.ms_Save.VisualStyle = Janus.Windows.UI.VisualStyle.Office2007;
 			this.ms_Save.WordWrap = false;
+			this.ms_Save.Click += new System.EventHandler(this.ms_Save_Click);
 			// 
-			// mS_Button_GridX1
+			// NsLableCounter
 			// 
-			this.mS_Button_GridX1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-			this.mS_Button_GridX1.Cursor = System.Windows.Forms.Cursors.Hand;
-			this.mS_Button_GridX1.FlatBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
-			this.mS_Button_GridX1.Font = new System.Drawing.Font("IRANSans(Small)", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(178)));
-			this.mS_Button_GridX1.Image = global::MS_Resource.GlobalResources.excel;
-			this.mS_Button_GridX1.ImageHorizontalAlignment = Janus.Windows.EditControls.ImageHorizontalAlignment.Far;
-			this.mS_Button_GridX1.Location = new System.Drawing.Point(251, 21);
-			this.mS_Button_GridX1.MS_BorderColor = System.Drawing.Color.SteelBlue;
-			this.mS_Button_GridX1.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
-			this.mS_Button_GridX1.MS_Change_Border_Color_On_Enter = false;
-			this.mS_Button_GridX1.MS_Change_Color_On_Enter = false;
-			this.mS_Button_GridX1.MS_Enter_Border_Color = System.Drawing.Color.Empty;
-			this.mS_Button_GridX1.MS_Enter_Color = System.Drawing.Color.Empty;
-			this.mS_Button_GridX1.Name = "mS_Button_GridX1";
-			this.mS_Button_GridX1.Office2007ColorScheme = Janus.Windows.UI.Office2007ColorScheme.Custom;
-			this.mS_Button_GridX1.Office2007CustomColor = System.Drawing.Color.CadetBlue;
-			this.mS_Button_GridX1.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-			this.mS_Button_GridX1.ShowFocusRectangle = false;
-			this.mS_Button_GridX1.Size = new System.Drawing.Size(230, 35);
-			this.mS_Button_GridX1.TabIndex = 2;
-			this.mS_Button_GridX1.Text = "دریافت از فایل اکسل یا فایل CSV";
-			this.mS_Button_GridX1.TextHorizontalAlignment = Janus.Windows.EditControls.TextAlignment.Near;
-			this.mS_Button_GridX1.UseThemes = false;
-			this.mS_Button_GridX1.VisualStyle = Janus.Windows.UI.VisualStyle.Office2007;
-			this.mS_Button_GridX1.WordWrap = false;
+			this.NsLableCounter.BackColor = System.Drawing.Color.Transparent;
+			this.NsLableCounter.Dock = System.Windows.Forms.DockStyle.Bottom;
+			this.NsLableCounter.Font = new System.Drawing.Font("IRANSans(Small)", 14F);
+			this.NsLableCounter.ForeColor = System.Drawing.Color.DarkGreen;
+			this.NsLableCounter.Location = new System.Drawing.Point(3, 8);
+			this.NsLableCounter.MS_BorderColor = System.Drawing.Color.Tan;
+			this.NsLableCounter.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.None;
+			this.NsLableCounter.MS_Color_End = System.Drawing.Color.Empty;
+			this.NsLableCounter.MS_Color_Start = System.Drawing.Color.Empty;
+			this.NsLableCounter.Name = "NsLableCounter";
+			this.NsLableCounter.Size = new System.Drawing.Size(481, 58);
+			this.NsLableCounter.TabIndex = 831;
+			this.NsLableCounter.Text = "0/0";
+			this.NsLableCounter.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
 			// 
-			// mS_Button_GridX2
+			// openFileDialog1
 			// 
-			this.mS_Button_GridX2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-			this.mS_Button_GridX2.Cursor = System.Windows.Forms.Cursors.Hand;
-			this.mS_Button_GridX2.FlatBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
-			this.mS_Button_GridX2.Font = new System.Drawing.Font("IRANSans(Small)", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(178)));
-			this.mS_Button_GridX2.Image = global::MS_Resource.GlobalResources.Negin__1_1;
-			this.mS_Button_GridX2.ImageHorizontalAlignment = Janus.Windows.EditControls.ImageHorizontalAlignment.Far;
-			this.mS_Button_GridX2.Location = new System.Drawing.Point(9, 21);
-			this.mS_Button_GridX2.MS_BorderColor = System.Drawing.Color.SteelBlue;
-			this.mS_Button_GridX2.MS_BorderStyle = System.Windows.Forms.ButtonBorderStyle.Solid;
-			this.mS_Button_GridX2.MS_Change_Border_Color_On_Enter = false;
-			this.mS_Button_GridX2.MS_Change_Color_On_Enter = false;
-			this.mS_Button_GridX2.MS_Enter_Border_Color = System.Drawing.Color.Empty;
-			this.mS_Button_GridX2.MS_Enter_Color = System.Drawing.Color.Empty;
-			this.mS_Button_GridX2.Name = "mS_Button_GridX2";
-			this.mS_Button_GridX2.Office2007ColorScheme = Janus.Windows.UI.Office2007ColorScheme.Custom;
-			this.mS_Button_GridX2.Office2007CustomColor = System.Drawing.Color.DodgerBlue;
-			this.mS_Button_GridX2.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-			this.mS_Button_GridX2.ShowFocusRectangle = false;
-			this.mS_Button_GridX2.Size = new System.Drawing.Size(170, 35);
-			this.mS_Button_GridX2.TabIndex = 2;
-			this.mS_Button_GridX2.Text = " دریافت لیست مشتریان ";
-			this.mS_Button_GridX2.TextHorizontalAlignment = Janus.Windows.EditControls.TextAlignment.Near;
-			this.mS_Button_GridX2.UseThemes = false;
-			this.mS_Button_GridX2.VisualStyle = Janus.Windows.UI.VisualStyle.Office2007;
-			this.mS_Button_GridX2.WordWrap = false;
+			this.openFileDialog1.Filter = "Excel Files|*.xls;*.csv;*.xlsx;";
+			this.openFileDialog1.Title = "انتخاب فایل اکسل";
+			// 
+			// NsLoading
+			// 
+			this.NsLoading.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+			this.NsLoading.Image = ((System.Drawing.Image)(resources.GetObject("NsLoading.Image")));
+			this.NsLoading.Location = new System.Drawing.Point(147, 22);
+			this.NsLoading.Name = "NsLoading";
+			this.NsLoading.Size = new System.Drawing.Size(31, 30);
+			this.NsLoading.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+			this.NsLoading.TabIndex = 832;
+			this.NsLoading.TabStop = false;
+			this.NsLoading.Visible = false;
 			// 
 			// FormSendSms
 			// 
@@ -357,13 +404,13 @@
 			this.Controls.Add(this.uiGroupBox2);
 			this.Controls.Add(this.uiGroupBox1);
 			this.Controls.Add(this.NsGroupBoxSmsInfo);
-			this.Controls.Add(this.mS_GridX1);
+			this.Controls.Add(this.NsGridPeople);
 			this.Font = new System.Drawing.Font("IRANSans(Small) Medium", 13F);
 			this.MaximizeBox = false;
 			this.MinimizeBox = false;
 			this.Name = "FormSendSms";
 			this.Text = "ارسال پیامک";
-			((System.ComponentModel.ISupportInitialize)(this.mS_GridX1)).EndInit();
+			((System.ComponentModel.ISupportInitialize)(this.NsGridPeople)).EndInit();
 			((System.ComponentModel.ISupportInitialize)(this.NsGroupBoxSmsInfo)).EndInit();
 			this.NsGroupBoxSmsInfo.ResumeLayout(false);
 			((System.ComponentModel.ISupportInitialize)(this.uiGroupBox1)).EndInit();
@@ -372,13 +419,14 @@
 			this.flowLayoutPanel1.ResumeLayout(false);
 			((System.ComponentModel.ISupportInitialize)(this.uiGroupBox2)).EndInit();
 			this.uiGroupBox2.ResumeLayout(false);
+			((System.ComponentModel.ISupportInitialize)(this.NsLoading)).EndInit();
 			this.ResumeLayout(false);
 
 		}
 
 		#endregion
 
-		private MS_Control.Controls.MS_GridX mS_GridX1;
+		private MS_Control.Controls.MS_GridX NsGridPeople;
 		private Janus.Windows.EditControls.UIGroupBox NsGroupBoxSmsInfo;
 		private Janus.Windows.EditControls.UIGroupBox uiGroupBox1;
 		private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel1;
@@ -389,7 +437,11 @@
 		private System.Windows.Forms.RichTextBox NsMessage;
 		private Janus.Windows.EditControls.UIGroupBox uiGroupBox2;
 		private MS_Control.Controls.MS_Button_GridX ms_Save;
-		private MS_Control.Controls.MS_Button_GridX mS_Button_GridX1;
-		private MS_Control.Controls.MS_Button_GridX mS_Button_GridX2;
+		private MS_Control.Controls.MS_Button_GridX NsExcel;
+		private MS_Control.Controls.MS_Button_GridX NsPeopleMobile;
+		private System.Windows.Forms.OpenFileDialog openFileDialog1;
+		private MS_Control.Controls.MS_Lable_Ex NsLableCounter;
+		private System.Windows.Forms.PictureBox NsLoading;
+		private MS_Control.Controls.MS_Notify mS_Notify1;
 	}
 }

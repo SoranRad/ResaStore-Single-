@@ -171,6 +171,8 @@
     <Compile Include="DataLayer\Migrations\202610170716078_InitialCreate.Designer.cs" />
     <Compile Include="DataLayer\Migrations\202610250739435_AddReceivedParts.cs" />
     <Compile Include="DataLayer\Migrations\202610250739435_AddReceivedParts.Designer.cs" />
+    <Compile Include="DataLayer\Migrations\202612160550129_AddPerformanceIndexes.cs" />
+    <Compile Include="DataLayer\Migrations\202612160550129_AddPerformanceIndexes.Designer.cs" />
     <!-- لایه‌ی مودم -->
     <Compile Include="Modem\ModemModels.cs" />
     <Compile Include="Modem\NativeModem.cs" />

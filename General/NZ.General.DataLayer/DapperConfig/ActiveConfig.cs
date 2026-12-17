@@ -8,7 +8,7 @@ using ShareLib.Models;
 
 namespace NZ.General.DataLayer.DapperConfig
 {
-    public class ActiveConfig: DapperEntityConfiguration<Activation>
+    public class ActiveConfig : DapperEntityConfiguration<Activation>
     {
         public ActiveConfig()
         {

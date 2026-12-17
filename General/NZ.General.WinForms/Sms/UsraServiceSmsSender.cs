@@ -1,4 +1,6 @@
-﻿using ShareLib.Interfaces;
+﻿using NZ.General.WinForms.Setting;
+using ShareLib.Interfaces;
+using ShareLib.Models.Report;
 using ShareLib.RestApi;
 using ShareLib.Sms;
 using ShareLib.Utils;
@@ -7,7 +9,6 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using NZ.General.WinForms.Setting;
 
 namespace NZ.General.WinForms.Sms
 {
@@ -282,6 +283,11 @@ namespace NZ.General.WinForms.Sms
 				log.Error(ex.Message, ex);
 				return false;
 			}
+		}
+
+		public async Task<bool> SendTemplatedMessageToMany(IEnumerable<PeopleMobile> Contacts, string TemplatedMessage)
+		{
+			return true;
 		}
 	}
 }
