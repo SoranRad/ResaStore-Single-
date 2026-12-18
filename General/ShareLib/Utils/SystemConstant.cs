@@ -35,7 +35,7 @@ namespace ShareLib.Utils
         public static bool          AllowMultipleDatabase= false;
 
         public static bool          LoadGeneralReport   = true;
-
+        public static bool          MultiFileGroup      = true;
 
         #endregion
     }

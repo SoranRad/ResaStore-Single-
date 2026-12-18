@@ -41,17 +41,17 @@ END
 
             Sql(@"
 
-IF NOT EXISTS (
-    SELECT 1 
-    FROM sys.schemas 
-    WHERE name = 'Bar'  
-)
-BEGIN
-    EXEC('CREATE SCHEMA [Bar]') 
-END
-GO
+            IF NOT EXISTS (
+                SELECT 1 
+                FROM sys.schemas 
+                WHERE name = 'Bar'  
+            )
+            BEGIN
+                EXEC('CREATE SCHEMA [Bar]') 
+            END
+            GO
 
-",true);
+            ",true);
 
             Sql(@"
 CREATE TABLE [Bar].[tbl_Car](

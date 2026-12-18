@@ -387,5 +387,12 @@
   <ItemGroup>
     <None Include="Resources\information1.png" />
   </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ShareLib\ShareLib.csproj">
+      <Project>{ee295af7-3238-4f98-b5fc-9f16c02391e8}</Project>
+      <Name>ShareLib</Name>
+      <Private>False</Private>
+    </ProjectReference>
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
