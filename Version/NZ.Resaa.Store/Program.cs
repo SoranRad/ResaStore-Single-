@@ -86,7 +86,7 @@ namespace NZ.Resaa.Store
             SystemConstant.OurAccount = true;
             // نمایش زیر منوهای گزارشات عمومی
             // برای بیمه ها لازم نیست
-            SystemConstant.LoadGeneralReport = false;
+            SystemConstant.LoadGeneralReport = true;
 
             var asm         = Assembly.LoadFrom("NZ.General.WinForms.dll");
             var i           = asm

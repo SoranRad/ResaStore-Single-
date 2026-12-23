@@ -105,9 +105,7 @@ SELECT
     Takhfif.OffAmount             AS Takhfif_Tasvieh,
     LTRIM(RTRIM(taVisitor.title)) AS VisitorTitle,
     LTRIM(RTRIM(taVisitor.mobile))AS VisitorMobile,
-    RTRIM(LTRIM(tbb.Title))       AS BasteBandiTitle,
-    tar.MeqdarKolBaste,
-    tar.MeqdarKhordBaste
+    RTRIM(LTRIM(tbb.Title))       AS BasteBandiTitle
 
 FROM                Anbar.tbl_Amaliat_Title         AS tat   
 INNER JOIN          General.DimDate                 AS dd           ON dd.GregorianDate = tat.tarikh
